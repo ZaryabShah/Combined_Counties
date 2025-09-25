@@ -1,0 +1,51 @@
+{
+  "case_number": "2025CV01937",
+  "filing_date": null,
+  "case_type": "FORECLOSURE",
+  "court": "COURT OF COMMON PLEAS OF STARK COUNTY, OHIO",
+  "county": "CUYAHOGA",
+  "plaintiff": "Citizens Bank, N.A.",
+  "primary_defendant": "The Estate of Eugene P. Steinman",
+  "all_defendants": [
+    "The Estate of Eugene P. Steinman",
+    "Thomas P. Semple",
+    "Jennifer Beggs",
+    "The Unknown Spouse, if any, of Jennifer Beggs",
+    "Eric Steinman",
+    "The Unknown Spouse, if any, of Eric Steinman",
+    "The Unknown Tenants/Occupants, if any,",
+    "The Unknown Spouse,",
+    "Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Devisees, Legatees, and/or Assigns, and their Spouses, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Legatees, Devisees, and/or Assigns, if any, of Beverly J. Steinman",
+    "The Unknown Spouse,",
+    "Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Devisees, Legatees, and/or Assigns, and their Spouses, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Legatees, Devisees, and/or Assigns, if any, of Eugene P. Steinman"
+  ],
+  "property_address": "1618 Oakmont Street NW, Canton, Ohio 44709",
+  "parcel_number": "300432",
+  "judgment_amount": "$33,707.85",
+  "attorneys": [
+    {
+      "name": "Johna Bella",
+      "bar_number": "0034567",
+      "email": "jbella@gpblaw.com",
+      "phone": "(419) 244-9500",
+      "office": "GORANSONPARKER & BELLA CO., L.P.A.",
+      "address": "485 Madison Ave., Ste-2200 Toledo, Ohio 43604"
+    }
+  ],
+  "document_type": "FORECLOSURE_COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:34:11.834201",
+  "folder_name": "2025CV01937_document_row2_20250918_201814",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row2_20250918_201814\\2025CV01937_document_row2_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": true,
+    "sheriff_sale": true,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": "Breach of contract and foreclosure"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

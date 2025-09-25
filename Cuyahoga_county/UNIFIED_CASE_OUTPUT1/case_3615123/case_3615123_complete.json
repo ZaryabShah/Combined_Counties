@@ -1,0 +1,64 @@
+{
+  "case_metadata": {
+    "case_id": "3615123",
+    "submission_title": "David K. Copley vs Intigral, Inc.",
+    "submission_date": "9/13/2025 8:31:58 AM",
+    "submission_category": "WORKERS COMPENSATION",
+    "submission_status": "Received",
+    "download_documents": "3615123_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800700"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.147821",
+    "extraction_completed_at": "2025-09-15T00:13:46.034953",
+    "parsing_completed_at": "2025-09-15T00:26:38.700763",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615123_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615123_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615123_Documents_09_15_2025\\COMPLAINT.PDF",
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615123_Documents_09_15_2025\\NOTICE OF APPEAL ADMIN APPEAL.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": "19-149389",
+    "filing_date": null,
+    "case_type": "PERSONAL_INJURY",
+    "court": "COURT OF COMMON PLEAS CUYAHOGA COUNTY, OHIO",
+    "county": "CUYAHOGA",
+    "plaintiff": "David K. Copley",
+    "primary_defendant": "INTIGRAL INC",
+    "all_defendants": [
+      "INTIGRAL INC",
+      "Stephanie McCloud",
+      "Bureau of Workers’ Compensation"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": null,
+    "attorneys": [
+      {
+        "name": "Stacy M. Stefanik",
+        "bar_number": "0086181",
+        "email": "stacy@stefanikiosue.com",
+        "phone": "(330) 327-3687",
+        "office": "Stefanik, Ilosue & Associates"
+      }
+    ],
+    "document_type": "PETITION AND COMPLAINT ON APPEAL",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 2/2 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615123_Documents_09_15_2025\\COMPLAINT.PDF",
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615123_Documents_09_15_2025\\NOTICE OF APPEAL ADMIN APPEAL.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.827204"
+}

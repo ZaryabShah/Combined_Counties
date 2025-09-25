@@ -1,0 +1,50 @@
+{
+  "case_number": "2025C0V01935",
+  "filing_date": null,
+  "case_type": "DEBT_COLLECTION",
+  "court": "STARK COUNTY COMMON PLEAS COURT",
+  "county": "CUYAHOGA",
+  "plaintiff": "LEASE CONSULTANTS CORPORATION",
+  "primary_defendant": "GUTTER NOW LLC",
+  "all_defendants": [
+    "GUTTER NOW LLC",
+    "NATHANIEL DAVIS"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": "$19,639.15",
+  "attorneys": [
+    {
+      "name": "Neil C. Sander",
+      "bar_number": "0077715",
+      "email": "nsander@sanderlawgroup.com",
+      "phone": "614-585-2525",
+      "office": "Sander Law, LLC",
+      "address": "1020 Dennison Ave., Suite 203\nColumbus, OH 43201"
+    },
+    {
+      "name": "Brian C. Menge",
+      "bar_number": "0096844",
+      "email": "bmenge@sanderlawgroup.com",
+      "phone": "614-585-2525",
+      "office": "Sander Law, LLC",
+      "address": "1020 Dennison Ave., Suite 203\nColumbus, OH 43201"
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:33:18.128234",
+  "folder_name": "2025CV01935_document_row2_20250918_201716",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01935_document_row2_20250918_201716\\2025CV01935_document_row2_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": "$19,639.15",
+    "foreclosure_sale_date": null,
+    "service_of_process": "Certified Mail",
+    "cause_of_action": "Breach of contract"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

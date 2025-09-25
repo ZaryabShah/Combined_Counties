@@ -1,0 +1,82 @@
+{
+  "basic_info": {
+    "case_caption": "WALTER L. HARRISON VS BARBERTON BUILDING DEPARTMENT",
+    "case_number": "CV-2025-08-3695",
+    "file_date": "08/08/2025",
+    "case_type": "ADMINISTRATIVE APPEAL",
+    "judge": "KELLY MCLAUGHLIN"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "09/05/2025",
+      "filed_by": "SUMMERS, ISABELLA",
+      "description": "DEFENDANT BARBERTON BUILDING DEPARTMENT'S AUTOMATIC LEAVE TO PLEAD",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00004221",
+      "document_id": "vola0000004800004221",
+      "raw_document_id": "vola00000048        00004221"
+    },
+    {
+      "date": "09/03/2025",
+      "filed_by": "SUMMERS, ISABELLA",
+      "description": "NOTICE OF APPEARANCE OF ATTORNEY ISABELLA R SUMMERS AS COUNSEL FOR DEFENDANT BARBERTON BUILDING DEPARTMENT",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        0000347E",
+      "document_id": "vola000000480000347E",
+      "raw_document_id": "vola00000048        0000347E"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "FedEx Service - Served BARBERTON BUILDING DEPARTMENT",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "HARRISON, WALTER",
+      "description": "NOTICE ISSUED BY FEDEX BARBERTON BUILDING DEPARTMENT",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000026C8",
+      "document_id": "vola00000046000026C8",
+      "raw_document_id": "vola00000046        000026C8"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "HARRISON, WALTER",
+      "description": "PRAECIPE FOR PREPARATION OF AND TRANSMISSION OF THE RECORD",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "HARRISON, WALTER",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00002973",
+      "document_id": "vola0000004600002973",
+      "raw_document_id": "vola00000046        00002973"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "HARRISON, WALTER",
+      "description": "COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00002976",
+      "document_id": "vola0000004600002976",
+      "raw_document_id": "vola00000046        00002976"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T01:12:32.460720",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3695&Suffix=&Type=",
+    "total_docket_entries": 7
+  }
+}

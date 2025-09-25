@@ -1,0 +1,117 @@
+PDF FILE: 2025CV01936_document_row3.pdf
+EXTRACTION TIMESTAMP: 2025-09-18T20:17:39.087542
+FILE SIZE: 43151 bytes
+PAGE COUNT: 2
+METHODS USED: PyPDF2, pdfplumber, OCR
+BEST METHOD: ocr
+================================================================================
+
+
+==================== OCR EXTRACTION ====================
+ws , CAN be.
+Cheat) Top ar,
+LE ie rh OAL
+STAR ASE CORR,
+STARK COUNTY COMMON PLEAS COURT _ “UNTY OHO
+CIVIL DESIGNATION FORM els
+PURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT exper’.
+IF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT ALY (2,
+OTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. ° 05
+CASE NUMBER 2025CV01 936
+LVNV FUNDING LLC
+-vs- .
+Forchione
+Michael Annen
+Has this case been previously filed and dismissed? Yes __X_No. If yes, list case no. and
+judge..
+List all related pending case(s) including case number and judge.
+{} A. Professional Tort {} E. Foreclosure
+{ } Medical Malpractice
+{} Dental Malpractice
+{ } Optometric Malpractice {} F. Administrative Appeal
+{} Chiropractic Malpractice
+{} Legal Malpractice {} G. Complex Litigation Classification Requested
+{ } Other Malpractice
+{} B. Product Liability ay
+{ X} H. Other Civil
+{} C. Other Tort { } Contract Case
+{} Personal Injury {X} Miscellaneous Civil
+{} Personal Injury- Auto { } Real Property
+{ } Miscellaneous { } Consumer Sales Practices Act .
+{} Credit Card Case
+{} D. Workers Compensation
+Brief Factual Summary: :
+Defendant owes to Plaintiff upon a contract the sum of $17,980.78. .
+Description of damages including all special damages to date:
+Damages in the amount of $17,980.78.
+Do you think this case should be referred to the Court Mediation Program at this time? __Yes X_ No
+Reasons:
+Is this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes X___No
+Javitch Block LLC Annemarie C. Wodzisz
+Firm Name (Print or Type) Attorney of Record,(Print or Type)
+1100 Superior Avenue, 19th Floor
+Cleveland, OH 44114-2521
+Address i re
+“i ‘
+‘NT ERED BY 26,
+
+(216) 623-0000 0103733
+Telephone Attorney Registration Number
+2335824 PLB
+
+
+
+
+--- OCR PAGE-BY-PAGE BREAKDOWN ---
+--- PAGE 1 (OCR) ---
+ws , CAN be.
+Cheat) Top ar,
+LE ie rh OAL
+STAR ASE CORR,
+STARK COUNTY COMMON PLEAS COURT _ “UNTY OHO
+CIVIL DESIGNATION FORM els
+PURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT exper’.
+IF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT ALY (2,
+OTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. ° 05
+CASE NUMBER 2025CV01 936
+LVNV FUNDING LLC
+-vs- .
+Forchione
+Michael Annen
+Has this case been previously filed and dismissed? Yes __X_No. If yes, list case no. and
+judge..
+List all related pending case(s) including case number and judge.
+{} A. Professional Tort {} E. Foreclosure
+{ } Medical Malpractice
+{} Dental Malpractice
+{ } Optometric Malpractice {} F. Administrative Appeal
+{} Chiropractic Malpractice
+{} Legal Malpractice {} G. Complex Litigation Classification Requested
+{ } Other Malpractice
+{} B. Product Liability ay
+{ X} H. Other Civil
+{} C. Other Tort { } Contract Case
+{} Personal Injury {X} Miscellaneous Civil
+{} Personal Injury- Auto { } Real Property
+{ } Miscellaneous { } Consumer Sales Practices Act .
+{} Credit Card Case
+{} D. Workers Compensation
+Brief Factual Summary: :
+Defendant owes to Plaintiff upon a contract the sum of $17,980.78. .
+Description of damages including all special damages to date:
+Damages in the amount of $17,980.78.
+Do you think this case should be referred to the Court Mediation Program at this time? __Yes X_ No
+Reasons:
+Is this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes X___No
+Javitch Block LLC Annemarie C. Wodzisz
+Firm Name (Print or Type) Attorney of Record,(Print or Type)
+1100 Superior Avenue, 19th Floor
+Cleveland, OH 44114-2521
+Address i re
+“i ‘
+‘NT ERED BY 26,
+
+--- PAGE 2 (OCR) ---
+(216) 623-0000 0103733
+Telephone Attorney Registration Number
+2335824 PLB

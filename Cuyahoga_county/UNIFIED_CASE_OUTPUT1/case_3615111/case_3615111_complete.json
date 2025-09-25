@@ -1,0 +1,70 @@
+{
+  "case_metadata": {
+    "case_id": "3615111",
+    "submission_title": "Samuel Staley, et al. vs Medical Mutual of Ohio, et al.",
+    "submission_date": "9/12/2025 10:05:58 PM",
+    "submission_category": "OTHER TORTS",
+    "submission_status": "Received",
+    "download_documents": "3615111_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800651"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.136632",
+    "extraction_completed_at": "2025-09-15T00:13:46.023475",
+    "parsing_completed_at": "2025-09-15T00:25:32.786983",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615111_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615111_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615111_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": null,
+    "filing_date": null,
+    "case_type": "PERSONAL_INJURY",
+    "court": "COURT OF COMMON PLEAS CUYAHOGA COUNTY, OHIO",
+    "county": "CUYAHOGA",
+    "plaintiff": "Samuel Staley, Caroline Kraszewski and Brittnee Edgar",
+    "primary_defendant": "Mulugeta Geleta",
+    "all_defendants": [
+      "Medical Mutual of Ohio",
+      "American Family Insurance",
+      "Anthem Blue Cross Blue Shield",
+      "Mulugeta Geleta",
+      "John Doe #1",
+      "John Doe #2",
+      "John Doe #3",
+      "John Doe #4",
+      "John Doe #5",
+      "614 Chiropractic LLC",
+      "Rawlings & Associates"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": null,
+    "attorneys": [
+      {
+        "name": "Michael G. Dobronos",
+        "bar_number": "0055351",
+        "email": "mike@mdvdlaw.com",
+        "phone": "440-740-1140",
+        "office": "Dobronos & Dyrda Law, LLC"
+      }
+    ],
+    "document_type": "COMPLAINT",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615111_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.795001"
+}

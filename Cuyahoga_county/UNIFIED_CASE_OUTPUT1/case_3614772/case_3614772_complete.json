@@ -1,0 +1,60 @@
+{
+  "case_metadata": {
+    "case_id": "3614772",
+    "submission_title": "CAPITAL ONE N.A. SUCCESSOR BY MERGER TO DISCOVER B vs BRITTANY NICHOLS",
+    "submission_date": "9/12/2025 3:45:20 PM",
+    "submission_category": "JUDGEMENT LIEN",
+    "submission_status": "Received",
+    "download_documents": "3614772_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800038"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:43.999969",
+    "extraction_completed_at": "2025-09-15T00:13:45.887003",
+    "parsing_completed_at": "2025-09-15T00:16:06.843797",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3614772_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614772_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614772_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": "CV-25-111888",
+    "filing_date": "2025-06-06",
+    "case_type": "GARNISHMENT",
+    "court": "Cuyahoga County Court of Common Pleas",
+    "county": "CUYAHOGA",
+    "plaintiff": "Capital One N.A.",
+    "primary_defendant": "BRITTANY NICHOLS",
+    "all_defendants": [
+      "BRITTANY NICHOLS"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$3,122.86",
+    "attorneys": [
+      {
+        "name": "KRIS VELAYUDHAN",
+        "bar_number": "0074606",
+        "email": null,
+        "phone": null,
+        "office": null
+      }
+    ],
+    "document_type": "GARNISHMENT_PACKET",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614772_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.422841"
+}

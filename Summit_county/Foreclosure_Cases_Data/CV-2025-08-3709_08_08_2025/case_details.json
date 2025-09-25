@@ -1,0 +1,126 @@
+{
+  "basic_info": {
+    "case_caption": "ROTISHA RATCHFORD VS SUMMIT COUNTY D.B.A. COUNTY OF SUMMIT",
+    "case_number": "CV-2025-08-3709",
+    "file_date": "08/08/2025",
+    "case_type": "WORKERS COMPENSATION",
+    "judge": "TAMMY O'BRIEN"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "09/04/2025",
+      "filed_by": "RAINONE, JAMES",
+      "description": "NOTICE OF APPEARANCE OF ATTORNEY JAMES N RAINONE AS COUNSEL FOR DEFENDANT ADMINISTRATOR, OHIO BUREAU OF WORKERS’ COMPENSATION",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        000036F8",
+      "document_id": "vola00000048000036F8",
+      "raw_document_id": "vola00000048        000036F8"
+    },
+    {
+      "date": "09/04/2025",
+      "filed_by": "RAINONE, JAMES",
+      "description": "ANSWER OF DEFENDANT, ADMINISTRATOR, OHIO BUREAU OF WORKERS’ COMPENSATION",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        000036F9",
+      "document_id": "vola00000048000036F9",
+      "raw_document_id": "vola00000048        000036F9"
+    },
+    {
+      "date": "09/04/2025",
+      "filed_by": "RAINONE, JAMES",
+      "description": "NOTICE OF SERVICE OF DISCOVERY TO PLAINTIFF OF DEFENDANT, ADMINISTRATOR, OHIO BUREAU OF WORKERS’ COMPENSATION",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        000036FA",
+      "document_id": "vola00000048000036FA",
+      "raw_document_id": "vola00000048        000036FA"
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "RATCHFORD, ROTISHA",
+      "description": "NOTIFICATION OF FAILURE TO OBTAIN SERVICE SUMMIT COUNTY D.B.A. COUNTY OF SUMMIT",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "RATCHFORD, ROTISHA",
+      "description": "FedEx Service - Attempt Made SUMMIT COUNTY D.B.A. COUNTY OF SUMMIT",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/19/2025",
+      "filed_by": "RATCHFORD, ROTISHA",
+      "description": "TERMINATION/TRANSFER FROM JUDGE MICHAEL TO JUDGE O'BRIEN: AEM",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        0000185F",
+      "document_id": "vola000000470000185F",
+      "raw_document_id": "vola00000047        0000185F"
+    },
+    {
+      "date": "08/19/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "FedEx Service - Served ADMINISTRATOR OF OHIO BUREAU OF WORKERS",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "RATCHFORD, ROTISHA",
+      "description": "SUMMONS ISSUED BY FEDEX SUMMIT COUNTY D.B.A. COUNTY OF SUMMIT",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003381",
+      "document_id": "vola0000004600003381",
+      "raw_document_id": "vola00000046        00003381"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "RATCHFORD, ROTISHA",
+      "description": "SUMMONS ISSUED BY FEDEX ADMINISTRATOR OF OHIO BUREAU OF WORKERS",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003374",
+      "document_id": "vola0000004600003374",
+      "raw_document_id": "vola00000046        00003374"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "MINEFF, GEORGE",
+      "description": "CIVIL COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000030A1",
+      "document_id": "vola00000046000030A1",
+      "raw_document_id": "vola00000046        000030A1"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "MINEFF, GEORGE",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000030A2",
+      "document_id": "vola00000046000030A2",
+      "raw_document_id": "vola00000046        000030A2"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "MINEFF, GEORGE",
+      "description": "NOTICE OF APPEAL",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000030A3",
+      "document_id": "vola00000046000030A3",
+      "raw_document_id": "vola00000046        000030A3"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T01:16:49.107757",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3709&Suffix=&Type=",
+    "total_docket_entries": 12
+  }
+}

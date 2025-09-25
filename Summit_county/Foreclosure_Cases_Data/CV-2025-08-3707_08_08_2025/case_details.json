@@ -1,0 +1,215 @@
+{
+  "basic_info": {
+    "case_caption": "CYNTHIA ROMAN VS DAVID LAMP",
+    "case_number": "CV-2025-08-3707",
+    "file_date": "08/08/2025",
+    "case_type": "PERSONAL INJURY",
+    "judge": "KELLY MCLAUGHLIN"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "09/16/2025",
+      "filed_by": "ROMAN, CYNTHIA",
+      "description": "ORDER FOR PRETRIAL HEARING SET FOR NOVEMBER 5, 2025 AT 1:00 P.M. KLM",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000049        00004558",
+      "document_id": "vola0000004900004558",
+      "raw_document_id": "vola00000049        00004558"
+    },
+    {
+      "date": "09/12/2025",
+      "filed_by": "MORWAY, PAUL",
+      "description": "NOTICE OF APPEARANCE OF ATTORNEY PAUL R MORWAY AS COUNSEL FOR DEFENDANT STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000049        00002792",
+      "document_id": "vola0000004900002792",
+      "raw_document_id": "vola00000049        00002792"
+    },
+    {
+      "date": "09/12/2025",
+      "filed_by": "MORWAY, PAUL",
+      "description": "DEF STATE FARM'S LEAVE TO PLEAD",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000049        00002793",
+      "document_id": "vola0000004900002793",
+      "raw_document_id": "vola00000049        00002793"
+    },
+    {
+      "date": "09/09/2025",
+      "filed_by": "PALIK, EVAN",
+      "description": "DEFENDANTS DAVID LAMP AND TRIDENT RESTORATION LLC'S ANSWER TO THE CROSS CLAIM WITH JURY DEMAND",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00006BCA",
+      "document_id": "vola0000004800006BCA",
+      "raw_document_id": "vola00000048        00006BCA"
+    },
+    {
+      "date": "09/09/2025",
+      "filed_by": "PALIK, EVAN",
+      "description": "NOTICE OF SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00006BCB",
+      "document_id": "vola0000004800006BCB",
+      "raw_document_id": "vola00000048        00006BCB"
+    },
+    {
+      "date": "09/09/2025",
+      "filed_by": "PALIK, EVAN",
+      "description": "NOTICE OF APPEARANCE OF ATTORNEY EVAN J PALIK AS COUNSEL FOR DEFENDANTS DAVID LAMP AND TRIDENT RESTORATION LLC",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00006633",
+      "document_id": "vola0000004800006633",
+      "raw_document_id": "vola00000048        00006633"
+    },
+    {
+      "date": "09/09/2025",
+      "filed_by": "PALIK, EVAN",
+      "description": "ANSWER OF DEFENDANTS DAVID LAMP AND TRIDENT RESTORATION LLC",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00006634",
+      "document_id": "vola0000004800006634",
+      "raw_document_id": "vola00000048        00006634"
+    },
+    {
+      "date": "09/09/2025",
+      "filed_by": "PALIK, EVAN",
+      "description": "MOTION TO BIFURCATE AND STAY OF DEFENDANTS",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00006635",
+      "document_id": "vola0000004800006635",
+      "raw_document_id": "vola00000048        00006635"
+    },
+    {
+      "date": "09/03/2025",
+      "filed_by": "AUSTRIA, ROBERT",
+      "description": "ANSWER AND CROSS CLAIM FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        000024F6",
+      "document_id": "vola00000048000024F6",
+      "raw_document_id": "vola00000048        000024F6"
+    },
+    {
+      "date": "09/03/2025",
+      "filed_by": "AUSTRIA, ROBERT",
+      "description": "NOTICE OF APPEARANCE OF ATTORNEY ROBERT L AUSTRIA AS COUNSEL FOR DEFENDANT FARMERS INSURANCE OF COLUMBUS INC",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        000024F8",
+      "document_id": "vola00000048000024F8",
+      "raw_document_id": "vola00000048        000024F8"
+    },
+    {
+      "date": "09/03/2025",
+      "filed_by": "AUSTRIA, ROBERT",
+      "description": "INITIAL DISCLOSURES",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        000024F7",
+      "document_id": "vola00000048000024F7",
+      "raw_document_id": "vola00000048        000024F7"
+    },
+    {
+      "date": "08/26/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served STATE FARM MUTUAL AUTOMOBILE INS CO",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/26/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served FARMERS INSURANCE",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served TRIDENT RESTORATION, LLC",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served MEDICAL MUTUAL OF OHIO",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "ROMAN, CYNTHIA",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail TRIDENT RESTORATION, LLC",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000032E3",
+      "document_id": "vola00000046000032E3",
+      "raw_document_id": "vola00000046        000032E3"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "ROMAN, CYNTHIA",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail STATE FARM MUTUAL AUTOMOBILE INS CO",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000032A7",
+      "document_id": "vola00000046000032A7",
+      "raw_document_id": "vola00000046        000032A7"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "ROMAN, CYNTHIA",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail MEDICAL MUTUAL OF OHIO",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000032A3",
+      "document_id": "vola00000046000032A3",
+      "raw_document_id": "vola00000046        000032A3"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "ROMAN, CYNTHIA",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail FARMERS INSURANCE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000032A1",
+      "document_id": "vola00000046000032A1",
+      "raw_document_id": "vola00000046        000032A1"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "ROMAN, CYNTHIA",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail LAMP, DAVID",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        0000329C",
+      "document_id": "vola000000460000329C",
+      "raw_document_id": "vola00000046        0000329C"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "SOMOS, TOM",
+      "description": "CIVIL COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003084",
+      "document_id": "vola0000004600003084",
+      "raw_document_id": "vola00000046        00003084"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "SOMOS, TOM",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003085",
+      "document_id": "vola0000004600003085",
+      "raw_document_id": "vola00000046        00003085"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T01:16:19.730295",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3707&Suffix=&Type=",
+    "total_docket_entries": 22
+  }
+}

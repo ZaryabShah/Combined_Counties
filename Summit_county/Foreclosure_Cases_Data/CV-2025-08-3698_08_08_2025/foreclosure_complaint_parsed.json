@@ -1,0 +1,71 @@
+{
+  "case_number": "CV-2025-08-3698",
+  "filing_date": "2025-08-08",
+  "case_type": "PERSONAL_INJURY",
+  "court": "COURT OF COMMON PLEAS SUMMIT COUNTY, OHIO",
+  "county": "SUMMIT",
+  "plaintiff": "Toni Marie Tell",
+  "primary_defendant": "Blair Michael Kopfstein",
+  "all_defendants": [
+    "Blair Michael Kopfstein"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "James R. Galla, III",
+      "prosecutor_name": null,
+      "office": "SCANLON & CO., LLC",
+      "assistant_name": null,
+      "bar_number": "0098748",
+      "title": null,
+      "address": "57 S. Broadway St., Third FloorAkron, Ohio 44308",
+      "phone": "(330) 376-1440",
+      "email": "JGalla@scanlon.law"
+    },
+    {
+      "name": "Lawrence J. Scanlon",
+      "prosecutor_name": null,
+      "office": "SCANLON & CO., LLC",
+      "assistant_name": null,
+      "bar_number": "0016763",
+      "title": null,
+      "address": "57 S. Broadway St., Third FloorAkron, Ohio 44308",
+      "phone": "(330) 376-1440",
+      "email": "LJScanlon@scanlon.law"
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T01:14:06.515945",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3698_08_08_2025\\vola0000004600002717_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "HIGH",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [
+    "R.C. § 4511.42",
+    "R.C. § 4511.42",
+    "R.C. 4511.202",
+    "R.C. 4511. 204",
+    "R.C. 4511.20"
+  ],
+  "relief_requested": [
+    "damages in an amount in excess of twenty -five thousand dollars ($25,000)",
+    "costs of bringing her action",
+    "all other relief to which Plaintiff is entitled whether in equity or at law",
+    "any other such relief as the Court deems just and proper",
+    "punitive damages",
+    "attorneys’ fees"
+  ],
+  "exhibits": []
+}

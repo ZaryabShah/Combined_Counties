@@ -1,0 +1,41 @@
+{
+  "case_number": "2025C0V01936",
+  "filing_date": null,
+  "case_type": "DEBT_COLLECTION",
+  "court": "STARK COUNTY COMMON PLEAS COURT OF STARK COUNTY, OHIO",
+  "county": "CUYAHOGA",
+  "plaintiff": "LVNV FUNDING LLC",
+  "primary_defendant": "Michael Annen",
+  "all_defendants": [
+    "Michael Annen"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": "17,980.78",
+  "attorneys": [
+    {
+      "name": "Annemarie C. Wodzisz",
+      "bar_number": "0103733",
+      "email": "CLE@blic.com",
+      "phone": "800-837-0109",
+      "office": "Javitch Block LLC",
+      "address": "1100 Superior Avenue, 19th Floor, Cleveland, OH 44114-2521"
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:33:42.582393",
+  "folder_name": "2025CV01936_document_row2_20250918_201739",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01936_document_row2_20250918_201739\\2025CV01936_document_row2_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": true,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": "Breach of contract"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

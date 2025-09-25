@@ -1,0 +1,107 @@
+{
+  "basic_info": {
+    "case_caption": "FORA FINANCIAL ASSET SECURITIZATION 2024 VS EQUAL CARE SERVICES LLC",
+    "case_number": "CV-2025-08-3712",
+    "file_date": "08/08/2025",
+    "case_type": "BREACH OF CONTRACT",
+    "judge": "JOY M OLDFIELD"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "09/16/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served EQUAL CARE SERVICES LLC",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "09/08/2025",
+      "filed_by": "FORA FINANCIAL ASSET SECURITIZATION 2024",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail EQUAL CARE SERVICES LLC",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        0000497F",
+      "document_id": "vola000000480000497F",
+      "raw_document_id": "vola00000048        0000497F"
+    },
+    {
+      "date": "09/05/2025",
+      "filed_by": "THOMAS, ERNEST",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        0000496D",
+      "document_id": "vola000000480000496D",
+      "raw_document_id": "vola00000048        0000496D"
+    },
+    {
+      "date": "08/22/2025",
+      "filed_by": "FORA FINANCIAL ASSET SECURITIZATION 2024",
+      "description": "NOTIFICATION OF FAILURE TO OBTAIN SERVICE EQUAL CARE SERVICES LLC",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/22/2025",
+      "filed_by": "FORA FINANCIAL ASSET SECURITIZATION 2024",
+      "description": "Certified Mail Service - Unable To Forward EQUAL CARE SERVICES LLC",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served EQUAL CARE SERVICES LLC",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "FORA FINANCIAL ASSET SECURITIZATION 2024",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail ANDERSON, HASSAN",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003403",
+      "document_id": "vola0000004600003403",
+      "raw_document_id": "vola00000046        00003403"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "FORA FINANCIAL ASSET SECURITIZATION 2024",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail EQUAL CARE SERVICES LLC",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000033E9",
+      "document_id": "vola00000046000033E9",
+      "raw_document_id": "vola00000046        000033E9"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "THOMAS, ERNEST",
+      "description": "CIVIL COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000030CD",
+      "document_id": "vola00000046000030CD",
+      "raw_document_id": "vola00000046        000030CD"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "THOMAS, ERNEST",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000030CE",
+      "document_id": "vola00000046000030CE",
+      "raw_document_id": "vola00000046        000030CE"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T03:24:02.919423",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3712&Suffix=&Type=",
+    "total_docket_entries": 10
+  }
+}

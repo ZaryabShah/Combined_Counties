@@ -1,0 +1,110 @@
+{
+  "basic_info": {
+    "case_caption": "TONI MARIE TELL VS BLAIR MICHAEL KOPFSTEIN",
+    "case_number": "CV-2025-08-3698",
+    "file_date": "08/08/2025",
+    "case_type": "PERSONAL INJURY",
+    "judge": "KELLY MCLAUGHLIN"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "09/15/2025",
+      "filed_by": "UTLEY, DAVID",
+      "description": "SEPARATE ANSWER OF DEFENDANT BLAIR MICHAEL KOPFSTEIN",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000049        00003BCC",
+      "document_id": "vola0000004900003BCC",
+      "raw_document_id": "vola00000049        00003BCC"
+    },
+    {
+      "date": "08/28/2025",
+      "filed_by": "UTLEY, DAVID",
+      "description": "NOTICE OF APPEARANCE OF ATTORNEY DAVID G UTLEY AS COUNSEL FOR DEFENDANT BLAIR MICHAEL KOPFSTEIN",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        00007A2E",
+      "document_id": "vola0000004700007A2E",
+      "raw_document_id": "vola00000047        00007A2E"
+    },
+    {
+      "date": "08/28/2025",
+      "filed_by": "UTLEY, DAVID",
+      "description": "STIPULATED LEAVE TO PLEAD",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        00007A2F",
+      "document_id": "vola0000004700007A2F",
+      "raw_document_id": "vola00000047        00007A2F"
+    },
+    {
+      "date": "08/26/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served BLAIR MICHAEL KOPFSTEIN",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "TELL, TONI",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail KOPFSTEIN, BLAIR MICHAEL",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000030E8",
+      "document_id": "vola00000046000030E8",
+      "raw_document_id": "vola00000046        000030E8"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "GALLA, JAMES",
+      "description": "CIVIL COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00002717",
+      "document_id": "vola0000004600002717",
+      "raw_document_id": "vola00000046        00002717"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "GALLA, JAMES",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00002718",
+      "document_id": "vola0000004600002718",
+      "raw_document_id": "vola00000046        00002718"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "GALLA, JAMES",
+      "description": "KOPFSTEIN ROGS 8-8-25",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        0000271A",
+      "document_id": "vola000000460000271A",
+      "raw_document_id": "vola00000046        0000271A"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "GALLA, JAMES",
+      "description": "KOPFSTEIN RFA 8-8-25",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00002719",
+      "document_id": "vola0000004600002719",
+      "raw_document_id": "vola00000046        00002719"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "GALLA, JAMES",
+      "description": "KOPFSTEIN RFPD 8-8-25",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        0000271B",
+      "document_id": "vola000000460000271B",
+      "raw_document_id": "vola00000046        0000271B"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T01:13:49.074219",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3698&Suffix=&Type=",
+    "total_docket_entries": 10
+  }
+}

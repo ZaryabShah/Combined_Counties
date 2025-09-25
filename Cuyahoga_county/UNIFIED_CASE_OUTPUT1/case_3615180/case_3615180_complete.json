@@ -1,0 +1,102 @@
+{
+  "case_metadata": {
+    "case_id": "3615180",
+    "submission_title": "Westlake Services, LLC dba Westlake Financial Serv vs Maribel Maldonado",
+    "submission_date": "9/14/2025 8:55:39 AM",
+    "submission_category": "OTHER CIVIL",
+    "submission_status": "Received",
+    "download_documents": "3615180_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800987"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.214728",
+    "extraction_completed_at": "2025-09-15T00:13:46.105954",
+    "parsing_completed_at": "2025-09-15T00:33:45.274848",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615180_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615180_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615180_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": "524579-01 JD",
+    "filing_date": null,
+    "case_type": "DEBT_COLLECTION",
+    "court": "CUYAHOGA COUNTY COMMON PLEAS COURT",
+    "county": "CUYAHOGA",
+    "plaintiff": "Westlake Services, LLC dba Westlake Financial Services",
+    "primary_defendant": "Maribel Maldonado",
+    "all_defendants": [
+      "Maribel Maldonado"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$10,062.05",
+    "attorneys": [
+      {
+        "name": "Anthony Barr",
+        "bar_number": "0074614",
+        "email": "collections@weinerlaw.com",
+        "phone": "(216) 771-6500",
+        "office": "Keith D. Weiner & Associates Co., LPA"
+      },
+      {
+        "name": "Hal Burke",
+        "bar_number": "0069015",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Nerissa Harvey",
+        "bar_number": "0098324",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Suzana Pastor",
+        "bar_number": "0073338",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Paul K. Rode",
+        "bar_number": "0080911",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Keith D. Weiner",
+        "bar_number": "0029000",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Michael S. Berkowitz",
+        "bar_number": "0083216",
+        "email": null,
+        "phone": null,
+        "office": null
+      }
+    ],
+    "document_type": "COMPLAINT",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615180_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:46.021765"
+}

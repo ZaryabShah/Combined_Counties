@@ -1,0 +1,58 @@
+{
+  "case_number": null,
+  "filing_date": null,
+  "case_type": "OTHER",
+  "court": "COURT OF COMMON PLEAS STARK COUNTY, OHIO",
+  "county": "CUYAHOGA",
+  "plaintiff": "State of Ohio",
+  "primary_defendant": "D&E Contracting LLC",
+  "all_defendants": [
+    "D&E Contracting LLC",
+    "Demarkus Williams"
+  ],
+  "property_address": "10450 Middlebranch Ave NE, Hartville, Stark County, Ohio 44632",
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Dave Yost",
+      "bar_number": null,
+      "email": null,
+      "phone": null,
+      "office": "Ohio Attorney General",
+      "address": "30 East Broad Street, 25th Floor, Columbus, Ohio 43215"
+    },
+    {
+      "name": "Nihal Olgun Cevik",
+      "bar_number": "0103035",
+      "email": "Nihal.OlgunCevik@OhioAGO.gov",
+      "phone": "(614) 644-2766",
+      "office": "Environmental Enforcement Section",
+      "address": "30 East Broad Street, 25th Floor, Columbus, Ohio 43215"
+    },
+    {
+      "name": "Casey Chapman",
+      "bar_number": "0086286",
+      "email": "Casey.Chapman@OhioAGO.gov",
+      "phone": "(614) 644-2766",
+      "office": "Environmental Enforcement Section",
+      "address": "30 East Broad Street, 25th Floor, Columbus, Ohio 43215"
+    }
+  ],
+  "document_type": "COMPLAINT FOR INJUNCTIVE RELIEF AND CIVIL PENALTIES",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:31:54.960119",
+  "folder_name": "2025CV01933_document_row1_20250918_201537",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01933_document_row1_20250918_201537\\2025CV01933_document_row1_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": "REGULAR MAIL SERVICE",
+    "cause_of_action": "Violation of asbestos removal regulations"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

@@ -1,0 +1,110 @@
+PDF FILE: 2025CV01939_document_row3.pdf
+EXTRACTION TIMESTAMP: 2025-09-18T20:19:20.081129
+FILE SIZE: 38756 bytes
+PAGE COUNT: 1
+METHODS USED: PyPDF2, pdfplumber, OCR
+BEST METHOD: ocr
+================================================================================
+
+
+==================== OCR EXTRACTION ====================
+pie TOD;
+sleagese ciRo
+STARK COUNTY COMMON PLEAS COURT COUNTY i
+CIVIL DESIGNATION FORM 025 : 0
+PURSUANT TO LOCAL RULE9.02, THIS FORM MUST BE FILLED OUT IN ITS 4 MAmy ,
+FORMIS NOT FILLED OUT IN ITS ENTIRETY, THECOMPLAINT AND ALL PY 2
+OTHER DOCUMENTS WILL BERETURNED BY THE CLERK WITHOUT FILING. 96
+CASE NUMBER.
+99 250901959
+Crown Asset Management, LLC
+PLAINTIFF
+~s- Forchione
+Daniel Peterson
+DEFENDANT
+Has this case been previously filed and dismissed? Yes _X__No. Ifyes, list case no.
+and judge.
+List all related pending case(s) including case number and judge.
+CIVIL CATEGORIES : PLACE (X) IN ONE CATEGORY ONLY
+{ } A. Professional Tort { } E Foreclosure
+{ } Medical Malpractice
+{ } Dental Malpractice
+{ } Optometric Malpractice { } F. Administrative Appeal
+{ } Chiropractic Malpractice
+{ } Legal Malpractice { } G Complex Litigation Classification Requested
+{ } Other Malpractice
+{ } B. Product Liability
+{X} H. Other Civil
+{ } C. Other Tort { } Contract Case
+{ } Personal Injury { } Miscellaneous Civil .
+{ } Personal Injury - Auto { } Real Property
+{ } Miscellaneous { } Consumer Sales Practices Act
+{X} Credit Card Case :
+{ } D. Workers Compensation
+Brief Factual Summary: Money owed
+Description of damages including alll special damages to date: $35,857.98 at 8% from
+Do you think this case should be referred to the Court Mediation Program at this time? ___ Yes _X__ No
+Reasons:
+Is this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes_X__No
+Levy & Associates, LLC Seen Saver
+FirmName (Print or Type) Attomey orn FS or Type)
+P.O. Box 182423 " x >
+Columbus, OH 43218-2423 —( AY Av ates so!
+Address Signature ra
+pangs t—~—<“i;‘s*é~s*™sés—s™*s*s tg’ =  tt—<“si‘“—s‘“‘<‘<‘<z
+Telephone ‘Attomey Registration Number Ss
+&
+=
+
+
+
+
+--- OCR PAGE-BY-PAGE BREAKDOWN ---
+--- PAGE 1 (OCR) ---
+pie TOD;
+sleagese ciRo
+STARK COUNTY COMMON PLEAS COURT COUNTY i
+CIVIL DESIGNATION FORM 025 : 0
+PURSUANT TO LOCAL RULE9.02, THIS FORM MUST BE FILLED OUT IN ITS 4 MAmy ,
+FORMIS NOT FILLED OUT IN ITS ENTIRETY, THECOMPLAINT AND ALL PY 2
+OTHER DOCUMENTS WILL BERETURNED BY THE CLERK WITHOUT FILING. 96
+CASE NUMBER.
+99 250901959
+Crown Asset Management, LLC
+PLAINTIFF
+~s- Forchione
+Daniel Peterson
+DEFENDANT
+Has this case been previously filed and dismissed? Yes _X__No. Ifyes, list case no.
+and judge.
+List all related pending case(s) including case number and judge.
+CIVIL CATEGORIES : PLACE (X) IN ONE CATEGORY ONLY
+{ } A. Professional Tort { } E Foreclosure
+{ } Medical Malpractice
+{ } Dental Malpractice
+{ } Optometric Malpractice { } F. Administrative Appeal
+{ } Chiropractic Malpractice
+{ } Legal Malpractice { } G Complex Litigation Classification Requested
+{ } Other Malpractice
+{ } B. Product Liability
+{X} H. Other Civil
+{ } C. Other Tort { } Contract Case
+{ } Personal Injury { } Miscellaneous Civil .
+{ } Personal Injury - Auto { } Real Property
+{ } Miscellaneous { } Consumer Sales Practices Act
+{X} Credit Card Case :
+{ } D. Workers Compensation
+Brief Factual Summary: Money owed
+Description of damages including alll special damages to date: $35,857.98 at 8% from
+Do you think this case should be referred to the Court Mediation Program at this time? ___ Yes _X__ No
+Reasons:
+Is this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes_X__No
+Levy & Associates, LLC Seen Saver
+FirmName (Print or Type) Attomey orn FS or Type)
+P.O. Box 182423 " x >
+Columbus, OH 43218-2423 —( AY Av ates so!
+Address Signature ra
+pangs t—~—<“i;‘s*é~s*™sés—s™*s*s tg’ =  tt—<“si‘“—s‘“‘<‘<‘<z
+Telephone ‘Attomey Registration Number Ss
+&
+=

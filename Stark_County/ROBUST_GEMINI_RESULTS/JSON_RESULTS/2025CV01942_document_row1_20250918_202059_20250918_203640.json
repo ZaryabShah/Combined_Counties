@@ -1,0 +1,49 @@
+{
+  "case_number": "24CVF00900",
+  "filing_date": "2024-10-10",
+  "case_type": "DEBT_COLLECTION",
+  "court": "Bowling Green Municipal Court, Wood County, Ohio",
+  "county": "CUYAHOGA",
+  "plaintiff": "CAPITAL ONE, N.A.",
+  "primary_defendant": "KELSEY L SAMPSEL",
+  "all_defendants": [
+    "KELSEY L SAMPSEL"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": "$0.00",
+  "attorneys": [
+    {
+      "name": "KATHLEEN M. SMITH",
+      "bar_number": "0090587",
+      "email": "DUBATTY@WELTMAN.COM",
+      "phone": "614-801-2600",
+      "office": "WELTMAN, WEINBERG & REIS CO., L.P.A.",
+      "address": "5475 RINGS ROAD, SUITE 200 DUBLIN, OH 43017"
+    },
+    {
+      "name": "TED M. TRAUT",
+      "bar_number": "0072514",
+      "email": "BROATTY@WELTMAN.COM",
+      "phone": "216-739-5100",
+      "office": "WELTMAN, WEINBERG & REIS CO., L.P.A.",
+      "address": "5990 WEST CREEK RD SUITE 200 INDEPENDENCE, OH 44131"
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:36:40.470565",
+  "folder_name": "2025CV01942_document_row1_20250918_202059",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01942_document_row1_20250918_202059\\2025CV01942_document_row1_ocr.txt",
+  "additional_info": {
+    "notes": "Case transferred to Stark County Court of Common Pleas due to defendant's new address being located within Stark County's jurisdiction.",
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": "Certified Mail (returned unclaimed), Ordinary Mail (returned undeliverable), Alternate Service",
+    "cause_of_action": "Breach of Contract (Credit Card Agreement)"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

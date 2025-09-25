@@ -1,0 +1,110 @@
+{
+  "case_metadata": {
+    "case_id": "3615120",
+    "submission_title": "Ford Motor Credit Company LLC dba Lincoln Automoti vs Erica Whitten and Shavon N Whitten",
+    "submission_date": "9/13/2025 7:29:05 AM",
+    "submission_category": "OTHER CIVIL",
+    "submission_status": "Received",
+    "download_documents": "3615120_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800668"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.140298",
+    "extraction_completed_at": "2025-09-15T00:13:46.027455",
+    "parsing_completed_at": "2025-09-15T00:26:00.448503",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615120_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615120_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615120_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": "554565-01 CG",
+    "filing_date": null,
+    "case_type": "DEBT_COLLECTION",
+    "court": "Cuyahoga County Common Pleas Court",
+    "county": "CUYAHOGA",
+    "plaintiff": "Ford Motor Credit Company LLC dba Lincoln Automotive Financial Services",
+    "primary_defendant": "Erica Whitten",
+    "all_defendants": [
+      "Erica Whitten",
+      "Shavon N. Whitten"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$1,031.53",
+    "attorneys": [
+      {
+        "name": "Anthony Barr",
+        "bar_number": "0074614",
+        "email": "collections@weinerlaw.com",
+        "phone": "(216) 771-6500",
+        "office": "Keith D. Weiner & Associates Co., LPA"
+      },
+      {
+        "name": "Joshua Blaha",
+        "bar_number": "83122",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Nerissa Harvey",
+        "bar_number": "0098324",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Michael S. Lewis",
+        "bar_number": "0079101",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Suzana Pastor",
+        "bar_number": "0073338",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Paul K. Rode",
+        "bar_number": "0080911",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Keith D. Weiner",
+        "bar_number": "0029000",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Michael S. Berkowitz",
+        "bar_number": "0083216",
+        "email": null,
+        "phone": null,
+        "office": null
+      }
+    ],
+    "document_type": "COMPLAINT",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615120_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.806221"
+}

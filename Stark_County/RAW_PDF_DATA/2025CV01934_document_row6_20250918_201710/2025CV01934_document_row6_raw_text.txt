@@ -1,0 +1,159 @@
+PDF FILE: 2025CV01934_document_row6.pdf
+EXTRACTION TIMESTAMP: 2025-09-18T20:17:08.983472
+FILE SIZE: 82283 bytes
+PAGE COUNT: 2
+METHODS USED: PyPDF2, pdfplumber, OCR
+BEST METHOD: ocr
+================================================================================
+
+
+==================== OCR EXTRACTION ====================
+a
+: : ASSIGNMENT NOTICE LYNN Ai 7
+f ; Glee el D4RO
+CASE NO. 2025CV01934 + STARK COURTS
+SUNTY Oe
+; TRIDENT RESTORATION LLC 2yp¢ 0 * VAIO
+Vv. EP ~9
+GREGORY A. DONAHUE AM I0: lo.
+TO: Attorney J. Alex Quay : :
+Attorney Richard Arnold
+‘ Attorney Shawn Wilson :
+Attorney Ann Wehener .
+FROM: Melanie John, Judicial Assistant to Judge Heath
+DATE: / September 8, 2025 .
+Please be advised that you are to be available by telephone in the above captioned matter for:
+1. ATelephonic Case Management Conference on September 30, 2025 at 9:30 a.m. before
+2. Magistrate Stephan P. Babik.
+3. Pursuant to Loc.R. 13 and Civ.R. 26(F), counsel for all parties, as well as all
+unrepresented parties, are jointly responsible for arranging and participating in a Civ.R.
+26(F) discovery planning meeting in preparation for the case management conference.
+Plaintiff(s) shall initiate arranging for the meeting in a timely fashion. A report of the
+planning meeting shall be jointly signed and filed with the Court, and emailed to
+Melanie John, Judicial Assistant, at mpjohn@starkcountyohio.gov, not less than three
+- (3) business days before the case management conference. The report shall be in
+. the same or similar form of the attached fillable .pdf document.
+4. Parties are to complete initial disclosures prior to this Court’s case management
+conference as set forth in Civ.R. 26(B)(3)(c).
+5. The Court orders the attorney* of record to be available at the time listed for the
+phone conference. If the attorney of record has a scheduling conflict, then that
+attorney must find another attorney to appear on his or her behalf. Please ensure that L
+the chosen representative has some background knowledge of the case and has your
+. calendar with the authority to set future pre-trial and trial dates. :
+6. If your case is set for a Non-Jury trial, your trial will be assigned to Magistrate
+‘Stephan P. Babik unless the Court orders otherwise.
+. - 7. For the telephone status conference, Plaintiff's counsel is directed to
+Initiate the call, contacting Magistrate Stephan P. Babik at 330.451.7716,
+after all other parties and/or necessary persons are on the phone.
+. 8. All “pro se” parties need to provide the Plaintiff's attorney with a direct telephone N
+number prior to the scheduled telephonic conference. The pre-trial is for scheduling a
+purposes only and clients are not required to participate. Pretrial statements are not 4
+required. e)
+*Attorney means a licensed attorney in the State of Ohio, not an assistant or paralegal. #
+ot
+. s
+aed
+
+- ' .
+°
+Melanie P. John
+a a el
+From: Melanie P. John ~
+Sent: : » Monday, September 8, 2025 10:28 AM
+To: aquay@bdblaw.com; awehener@aghattorneys.com .
+Subject: 2025CV01934 Trident v Donahue-AN . .
+Attachments: . _ 2025CV01934 Trident v Donahue-AN. pdf; 26(F) Planning Form.pdf
+Good Morning, .
+. Attached is an Assignment Notice and fillable 26(F) planning form. ,
+Very truly yours, ‘
++ Melanie John, Judicial Assistant
+pas Hon. Taryn L. Heath .
+AG Bry: Stark County Court of Common Pleas .
+‘ maf fal hee 416 Central Plaza North, Ste. 400,
+“f eae Canton, OH 44702 > oo, .
+Bethe Ph: 330.451.7708 ;
+iis Fax: 330.451.7161 . :
+Cade: Se mpiohn@starkcountyohio.gov \
+/
+7 ‘
+, .
+' :
+1 ‘ \
+
+
+
+
+--- OCR PAGE-BY-PAGE BREAKDOWN ---
+--- PAGE 1 (OCR) ---
+a
+: : ASSIGNMENT NOTICE LYNN Ai 7
+f ; Glee el D4RO
+CASE NO. 2025CV01934 + STARK COURTS
+SUNTY Oe
+; TRIDENT RESTORATION LLC 2yp¢ 0 * VAIO
+Vv. EP ~9
+GREGORY A. DONAHUE AM I0: lo.
+TO: Attorney J. Alex Quay : :
+Attorney Richard Arnold
+‘ Attorney Shawn Wilson :
+Attorney Ann Wehener .
+FROM: Melanie John, Judicial Assistant to Judge Heath
+DATE: / September 8, 2025 .
+Please be advised that you are to be available by telephone in the above captioned matter for:
+1. ATelephonic Case Management Conference on September 30, 2025 at 9:30 a.m. before
+2. Magistrate Stephan P. Babik.
+3. Pursuant to Loc.R. 13 and Civ.R. 26(F), counsel for all parties, as well as all
+unrepresented parties, are jointly responsible for arranging and participating in a Civ.R.
+26(F) discovery planning meeting in preparation for the case management conference.
+Plaintiff(s) shall initiate arranging for the meeting in a timely fashion. A report of the
+planning meeting shall be jointly signed and filed with the Court, and emailed to
+Melanie John, Judicial Assistant, at mpjohn@starkcountyohio.gov, not less than three
+- (3) business days before the case management conference. The report shall be in
+. the same or similar form of the attached fillable .pdf document.
+4. Parties are to complete initial disclosures prior to this Court’s case management
+conference as set forth in Civ.R. 26(B)(3)(c).
+5. The Court orders the attorney* of record to be available at the time listed for the
+phone conference. If the attorney of record has a scheduling conflict, then that
+attorney must find another attorney to appear on his or her behalf. Please ensure that L
+the chosen representative has some background knowledge of the case and has your
+. calendar with the authority to set future pre-trial and trial dates. :
+6. If your case is set for a Non-Jury trial, your trial will be assigned to Magistrate
+‘Stephan P. Babik unless the Court orders otherwise.
+. - 7. For the telephone status conference, Plaintiff's counsel is directed to
+Initiate the call, contacting Magistrate Stephan P. Babik at 330.451.7716,
+after all other parties and/or necessary persons are on the phone.
+. 8. All “pro se” parties need to provide the Plaintiff's attorney with a direct telephone N
+number prior to the scheduled telephonic conference. The pre-trial is for scheduling a
+purposes only and clients are not required to participate. Pretrial statements are not 4
+required. e)
+*Attorney means a licensed attorney in the State of Ohio, not an assistant or paralegal. #
+ot
+. s
+aed
+
+--- PAGE 2 (OCR) ---
+- ' .
+°
+Melanie P. John
+a a el
+From: Melanie P. John ~
+Sent: : » Monday, September 8, 2025 10:28 AM
+To: aquay@bdblaw.com; awehener@aghattorneys.com .
+Subject: 2025CV01934 Trident v Donahue-AN . .
+Attachments: . _ 2025CV01934 Trident v Donahue-AN. pdf; 26(F) Planning Form.pdf
+Good Morning, .
+. Attached is an Assignment Notice and fillable 26(F) planning form. ,
+Very truly yours, ‘
++ Melanie John, Judicial Assistant
+pas Hon. Taryn L. Heath .
+AG Bry: Stark County Court of Common Pleas .
+‘ maf fal hee 416 Central Plaza North, Ste. 400,
+“f eae Canton, OH 44702 > oo, .
+Bethe Ph: 330.451.7708 ;
+iis Fax: 330.451.7161 . :
+Cade: Se mpiohn@starkcountyohio.gov \
+/
+7 ‘
+, .
+' :
+1 ‘ \

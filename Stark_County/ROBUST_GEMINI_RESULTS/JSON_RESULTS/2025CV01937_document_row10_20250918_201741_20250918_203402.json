@@ -1,0 +1,43 @@
+{
+  "case_number": "2025 CV 01937",
+  "filing_date": null,
+  "case_type": "DEBT_COLLECTION",
+  "court": "COURT OF COMMON PLEAS OF STARK COUNTY, OHIO",
+  "county": "CUYAHOGA",
+  "plaintiff": "CITIZENS BANK, NA",
+  "primary_defendant": "THE ESTATE OF EUGENE P. STEINMAN",
+  "all_defendants": [
+    "THE ESTATE OF EUGENE P. STEINMAN",
+    "unknown spouse, creditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns",
+    "unknown spouse, creditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns of Beverly J. Steinman"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Johna M. Bella",
+      "bar_number": "0934567",
+      "email": null,
+      "phone": "(419) 244-9500",
+      "office": "ORANSON, PARKER & BELLA",
+      "address": "405 Madison Ave/ Suite 2200\nToledo, Ohio 43604"
+    }
+  ],
+  "document_type": "AFFIDAVIT FOR SERVICE",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:34:02.405039",
+  "folder_name": "2025CV01937_document_row10_20250918_201741",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row10_20250918_201741\\2025CV01937_document_row10_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": "publication",
+    "cause_of_action": null
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

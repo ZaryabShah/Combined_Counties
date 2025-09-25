@@ -1,0 +1,60 @@
+{
+  "case_metadata": {
+    "case_id": "3615055",
+    "submission_title": "CAPITAL ONE N.A. SUCCESSOR BY MERGER TO DISCOVER B vs DARSHAWN ANDERSON",
+    "submission_date": "9/12/2025 5:37:50 PM",
+    "submission_category": "JUDGEMENT LIEN",
+    "submission_status": "Received",
+    "download_documents": "3615055_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800317"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.059818",
+    "extraction_completed_at": "2025-09-15T00:13:45.947088",
+    "parsing_completed_at": "2025-09-15T00:22:51.235795",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615055_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615055_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615055_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": "CV-25-114366",
+    "filing_date": null,
+    "case_type": "GARNISHMENT",
+    "court": "Cuyahoga County Court of Common Pleas",
+    "county": "CUYAHOGA",
+    "plaintiff": "Capital One N.A. successor by merger to Discover Bank",
+    "primary_defendant": "DARSHAWN ANDERSON",
+    "all_defendants": [
+      "DARSHAWN ANDERSON"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$2,786.75",
+    "attorneys": [
+      {
+        "name": "KRIS VELAYUDHAN",
+        "bar_number": "0074606",
+        "email": null,
+        "phone": null,
+        "office": null
+      }
+    ],
+    "document_type": "GARNISHMENT_PACKET",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615055_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.578801"
+}

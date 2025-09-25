@@ -1,0 +1,131 @@
+PDF FILE: 2025CV01941_document_row3.pdf
+EXTRACTION TIMESTAMP: 2025-09-18T20:19:57.733318
+FILE SIZE: 45461 bytes
+PAGE COUNT: 2
+METHODS USED: PyPDF2, pdfplumber, OCR
+BEST METHOD: ocr
+================================================================================
+
+
+==================== OCR EXTRACTION ====================
+os ch Yay 2 F
+‘ CLEBL!L. TO,
+Sraga Ce DAR
+| * COUCURTs
+leg 5) * OHIO
+| STARK COUNTY COMMON PLEAS COURT Lp .2
+CIVIL DESIGNATION FORM Py 2:
+PURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTIRETY. . 96
+IF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALL
+OTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING.
+CASE NUMBER 2025C0V01941
+CAPITAL ONE, N.A., SUCCESSOR BY MERGER TO DISCOVER BANK
+PLAINTIFF
+~s- | Farmer |
+CONG CLE
+DEFENDANT
+Has this case been previously filed and dismissed? Yes _X__No. If yes, list case no. and
+judge..
+List all related pending case(s) including case number and judge.
+CIVIL CATEGORIES: PLACE (X) INONE CATEGORY ONLY
+{} A. Professional Tort {} E. Foreclosure
+{} Medical Malpractice
+{} Dental Malpractice
+{} Optometric Malpractice {} F. Administrative Appeal
+{} Chiropractic Malpractice
+{} Legal Malpractice {} G. Complex Litigation Classification Requested
+{} Other Malpractice
+{} B. Product Liability
+{X} H. Other Civil
+{} C. Other Tort {} Contract Case
+{} Personal Injury {} Miscellaneous Civil
+{} Personal Injury- Auto {} Real Property
+' {} Miscellaneous {} Consumer Sales Practices Act
+{X} Credit Card Case
+{} D. Workers Compensation
+Brief Factual Summary:
+Defendant applied for and received a CREDIT CARD from DISCOVER BANK.
+Defendant defaulted when he/she failed to make the required payments.
+Description of damages including all special damages to date:
+Wherefore, the Plaintiff prays for judgment against the Defendant in the amount of $16,175.75 together with interest
+from Date of Judgment at the rate of 8.00% per annum and court costs.
+Do you think this case should be referred to the Court Mediation Program at this time? ___Yes_X_No
+Reasons:
+
+Is this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes_X_No
+ALEXANDER WEINBERG, 0090421
+Attorney of Record
+Signature
+Weltman, Weinberg & Reis Co., L.P.A.
+5990 WEST CREEK ROAD — SUITE 200
+INDEPENDENCE, OHIO 44131
+Phone: 216-739-5100
+CONSUMER INQUIRIES: 800-334-0257
+Fax: 216-739-5072
+EMAIL: BROATTY@WELTMAN.COM
+WWR# 041815897
+'
+
+
+
+
+--- OCR PAGE-BY-PAGE BREAKDOWN ---
+--- PAGE 1 (OCR) ---
+os ch Yay 2 F
+‘ CLEBL!L. TO,
+Sraga Ce DAR
+| * COUCURTs
+leg 5) * OHIO
+| STARK COUNTY COMMON PLEAS COURT Lp .2
+CIVIL DESIGNATION FORM Py 2:
+PURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTIRETY. . 96
+IF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALL
+OTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING.
+CASE NUMBER 2025C0V01941
+CAPITAL ONE, N.A., SUCCESSOR BY MERGER TO DISCOVER BANK
+PLAINTIFF
+~s- | Farmer |
+CONG CLE
+DEFENDANT
+Has this case been previously filed and dismissed? Yes _X__No. If yes, list case no. and
+judge..
+List all related pending case(s) including case number and judge.
+CIVIL CATEGORIES: PLACE (X) INONE CATEGORY ONLY
+{} A. Professional Tort {} E. Foreclosure
+{} Medical Malpractice
+{} Dental Malpractice
+{} Optometric Malpractice {} F. Administrative Appeal
+{} Chiropractic Malpractice
+{} Legal Malpractice {} G. Complex Litigation Classification Requested
+{} Other Malpractice
+{} B. Product Liability
+{X} H. Other Civil
+{} C. Other Tort {} Contract Case
+{} Personal Injury {} Miscellaneous Civil
+{} Personal Injury- Auto {} Real Property
+' {} Miscellaneous {} Consumer Sales Practices Act
+{X} Credit Card Case
+{} D. Workers Compensation
+Brief Factual Summary:
+Defendant applied for and received a CREDIT CARD from DISCOVER BANK.
+Defendant defaulted when he/she failed to make the required payments.
+Description of damages including all special damages to date:
+Wherefore, the Plaintiff prays for judgment against the Defendant in the amount of $16,175.75 together with interest
+from Date of Judgment at the rate of 8.00% per annum and court costs.
+Do you think this case should be referred to the Court Mediation Program at this time? ___Yes_X_No
+Reasons:
+
+--- PAGE 2 (OCR) ---
+Is this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes_X_No
+ALEXANDER WEINBERG, 0090421
+Attorney of Record
+Signature
+Weltman, Weinberg & Reis Co., L.P.A.
+5990 WEST CREEK ROAD — SUITE 200
+INDEPENDENCE, OHIO 44131
+Phone: 216-739-5100
+CONSUMER INQUIRIES: 800-334-0257
+Fax: 216-739-5072
+EMAIL: BROATTY@WELTMAN.COM
+WWR# 041815897
+'

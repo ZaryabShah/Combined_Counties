@@ -1,0 +1,43 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01936\\2025CV01936_document_row3.pdf",
+  "pdf_filename": "2025CV01936_document_row3.pdf",
+  "file_size": 43151,
+  "extraction_timestamp": "2025-09-18T20:17:39.087542",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 2,
+  "total_characters": 3912,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n",
+        "--- PAGE 2 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n",
+        "--- PAGE 2 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "ws , CAN be.\nCheat) Top ar,\nLE ie rh OAL\nSTAR ASE CORR,\nSTARK COUNTY COMMON PLEAS COURT _ “UNTY OHO\nCIVIL DESIGNATION FORM els\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT exper’.\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT ALY (2,\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. ° 05\nCASE NUMBER 2025CV01 936\nLVNV FUNDING LLC\n-vs- .\nForchione\nMichael Annen\nHas this case been previously filed and dismissed? Yes __X_No. If yes, list case no. and\njudge..\nList all related pending case(s) including case number and judge.\n{} A. Professional Tort {} E. Foreclosure\n{ } Medical Malpractice\n{} Dental Malpractice\n{ } Optometric Malpractice {} F. Administrative Appeal\n{} Chiropractic Malpractice\n{} Legal Malpractice {} G. Complex Litigation Classification Requested\n{ } Other Malpractice\n{} B. Product Liability ay\n{ X} H. Other Civil\n{} C. Other Tort { } Contract Case\n{} Personal Injury {X} Miscellaneous Civil\n{} Personal Injury- Auto { } Real Property\n{ } Miscellaneous { } Consumer Sales Practices Act .\n{} Credit Card Case\n{} D. Workers Compensation\nBrief Factual Summary: :\nDefendant owes to Plaintiff upon a contract the sum of $17,980.78. .\nDescription of damages including all special damages to date:\nDamages in the amount of $17,980.78.\nDo you think this case should be referred to the Court Mediation Program at this time? __Yes X_ No\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes X___No\nJavitch Block LLC Annemarie C. Wodzisz\nFirm Name (Print or Type) Attorney of Record,(Print or Type)\n1100 Superior Avenue, 19th Floor\nCleveland, OH 44114-2521\nAddress i re\n“i ‘\n‘NT ERED BY 26,\n\n(216) 623-0000 0103733\nTelephone Attorney Registration Number\n2335824 PLB\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\nws , CAN be.\nCheat) Top ar,\nLE ie rh OAL\nSTAR ASE CORR,\nSTARK COUNTY COMMON PLEAS COURT _ “UNTY OHO\nCIVIL DESIGNATION FORM els\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT exper’.\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT ALY (2,\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. ° 05\nCASE NUMBER 2025CV01 936\nLVNV FUNDING LLC\n-vs- .\nForchione\nMichael Annen\nHas this case been previously filed and dismissed? Yes __X_No. If yes, list case no. and\njudge..\nList all related pending case(s) including case number and judge.\n{} A. Professional Tort {} E. Foreclosure\n{ } Medical Malpractice\n{} Dental Malpractice\n{ } Optometric Malpractice {} F. Administrative Appeal\n{} Chiropractic Malpractice\n{} Legal Malpractice {} G. Complex Litigation Classification Requested\n{ } Other Malpractice\n{} B. Product Liability ay\n{ X} H. Other Civil\n{} C. Other Tort { } Contract Case\n{} Personal Injury {X} Miscellaneous Civil\n{} Personal Injury- Auto { } Real Property\n{ } Miscellaneous { } Consumer Sales Practices Act .\n{} Credit Card Case\n{} D. Workers Compensation\nBrief Factual Summary: :\nDefendant owes to Plaintiff upon a contract the sum of $17,980.78. .\nDescription of damages including all special damages to date:\nDamages in the amount of $17,980.78.\nDo you think this case should be referred to the Court Mediation Program at this time? __Yes X_ No\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes X___No\nJavitch Block LLC Annemarie C. Wodzisz\nFirm Name (Print or Type) Attorney of Record,(Print or Type)\n1100 Superior Avenue, 19th Floor\nCleveland, OH 44114-2521\nAddress i re\n“i ‘\n‘NT ERED BY 26,\n",
+        "--- PAGE 2 (OCR) ---\n(216) 623-0000 0103733\nTelephone Attorney Registration Number\n2335824 PLB\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[3912 characters - see 2025CV01936_document_row3_raw_text.txt]",
+  "best_extraction": "ocr"
+}

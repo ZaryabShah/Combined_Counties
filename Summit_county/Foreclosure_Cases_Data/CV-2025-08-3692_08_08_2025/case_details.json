@@ -1,0 +1,108 @@
+{
+  "basic_info": {
+    "case_caption": "TONYA KING-AGUSTER VS SAMUEL HERRING",
+    "case_number": "CV-2025-08-3692",
+    "file_date": "08/08/2025",
+    "case_type": "PERSONAL INJURY",
+    "judge": "JENNIFER D. TOWELL"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "08/23/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "FedEx Service - Served SAMUEL HERRING",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/21/2025",
+      "filed_by": "KING-AGUSTER, TONYA",
+      "description": "SUMMONS ISSUED BY FEDEX HERRING, SAMUEL",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        00002AC3",
+      "document_id": "vola0000004700002AC3",
+      "raw_document_id": "vola00000047        00002AC3"
+    },
+    {
+      "date": "08/21/2025",
+      "filed_by": "KING-AGUSTER, TONYA",
+      "description": "INSTRUCTIONS FOR FED. EXPRESS MAIL SERVICE.",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        00002F34",
+      "document_id": "vola0000004700002F34",
+      "raw_document_id": "vola00000047        00002F34"
+    },
+    {
+      "date": "08/21/2025",
+      "filed_by": "KING-AGUSTER, TONYA",
+      "description": "NOTICE OF ADDRESS CHANGE FOR DEFENDANT SAMUEL HERRING",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        00002F35",
+      "document_id": "vola0000004700002F35",
+      "raw_document_id": "vola00000047        00002F35"
+    },
+    {
+      "date": "08/18/2025",
+      "filed_by": "KING-AGUSTER, TONYA",
+      "description": "NOTIFICATION OF FAILURE TO OBTAIN SERVICE SAMUEL HERRING",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/18/2025",
+      "filed_by": "KING-AGUSTER, TONYA",
+      "description": "Sheriff Service - Bad Address SAMUEL HERRING",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/12/2025",
+      "filed_by": "KING-AGUSTER, TONYA",
+      "description": "SUMMONS ISSUED BY SHERIFF HERRING, SAMUEL",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003FB6",
+      "document_id": "vola0000004600003FB6",
+      "raw_document_id": "vola00000046        00003FB6"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "KING-AGUSTER, TONYA",
+      "description": "POVERTY AFFIDAVIT. GRANTED. JT",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00004682",
+      "document_id": "vola0000004600004682",
+      "raw_document_id": "vola00000046        00004682"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "KING-AGUSTER, TONYA",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00002A0C",
+      "document_id": "vola0000004600002A0C",
+      "raw_document_id": "vola00000046        00002A0C"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "KING-AGUSTER, TONYA",
+      "description": "COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000022D7",
+      "document_id": "vola00000046000022D7",
+      "raw_document_id": "vola00000046        000022D7"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T01:11:56.393959",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3692&Suffix=&Type=",
+    "total_docket_entries": 10
+  }
+}

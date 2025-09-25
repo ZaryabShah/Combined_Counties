@@ -1,0 +1,188 @@
+{
+  "basic_info": {
+    "case_caption": "CHRISTOPHER SPECK VS SUMMA HEALTH SYSTEM",
+    "case_number": "CV-2025-08-3699",
+    "file_date": "08/08/2025",
+    "case_type": "MEDICAL MALPRACTICE",
+    "judge": "KELLY MCLAUGHLIN"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "09/02/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served SUMMA HEALTH MEDICAL GROUP",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "09/02/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served PHILLIP KHALIL",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/28/2025",
+      "filed_by": "OESCHGER, DAVID",
+      "description": "NOTICE OF FILING AFFIDAVIT OF MERIT OF URJEET PATEL, M.D.",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        00007614",
+      "document_id": "vola0000004700007614",
+      "raw_document_id": "vola00000047        00007614"
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "SPECK, CHRISTOPHER",
+      "description": "THEREFORE, FOR GOOD CAUSE SHOWN, PLAINTIFF IS GRANTED AN EXTENSION. PLAINTIFF SHALL HAVE 45 DAYS FROM THE DATE PLAINTIFF FILED THE COMPLAINT TO FILE\nAN AFFIDAVIT OF MERIT. KLM",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        000030FF",
+      "document_id": "vola00000047000030FF",
+      "raw_document_id": "vola00000047        000030FF"
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "SPECK, CHRISTOPHER",
+      "description": "ORDER FOR PRETRIAL HEARING SET FOR OCTOBER 1, 2025 AT 1:15 P.M. KLM",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        000030F7",
+      "document_id": "vola00000047000030F7",
+      "raw_document_id": "vola00000047        000030F7"
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served SUMMA AKRON CITY HOSPITAL",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served KELLY BRIGS GLAS",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/19/2025",
+      "filed_by": "STARCHER, STACY",
+      "description": "NOTICE OF APPEARANCE OF ATTORNEY STACY A STARCHER AS COUNSEL FOR DEFENDANTS SUMMA HEALTH SYSTEM, SUMMA AKRON CITY HOSPITAL, SUMMA PHYSICIANS INC, SUMMA HEALTH MEDICAL GROUP, PHILLIP KHALIL, D.O, AND KELLY BRIGGS GLAS MD",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        00001620",
+      "document_id": "vola0000004700001620",
+      "raw_document_id": "vola00000047        00001620"
+    },
+    {
+      "date": "08/19/2025",
+      "filed_by": "STARCHER, STACY",
+      "description": "ANSWER OF SUMMA HEALTH SYSTEM, SUMMA AKRON CITY HOSPITAL, SUMMA PHYSICIANS, INC., SUMMA HEALTH MEDICAL GROUP, PHILLIP KHALIL, D.O., AND KELLY BRIGGS GLAS, M.D.",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        0000161F",
+      "document_id": "vola000000470000161F",
+      "raw_document_id": "vola00000047        0000161F"
+    },
+    {
+      "date": "08/19/2025",
+      "filed_by": "STARCHER, STACY",
+      "description": "NOTICE OF SERVICE OF DISCOVERY UPON PLAINTIFF",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        00001621",
+      "document_id": "vola0000004700001621",
+      "raw_document_id": "vola00000047        00001621"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "SPECK, CHRISTOPHER",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail SUMMA PHYSICIANS, INC.",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003143",
+      "document_id": "vola0000004600003143",
+      "raw_document_id": "vola00000046        00003143"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "SPECK, CHRISTOPHER",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail SUMMA HEALTH SYSTEM",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        0000313E",
+      "document_id": "vola000000460000313E",
+      "raw_document_id": "vola00000046        0000313E"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "SPECK, CHRISTOPHER",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail SUMMA HEALTH MEDICAL GROUP",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003137",
+      "document_id": "vola0000004600003137",
+      "raw_document_id": "vola00000046        00003137"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "SPECK, CHRISTOPHER",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail SUMMA AKRON CITY HOSPITAL",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003134",
+      "document_id": "vola0000004600003134",
+      "raw_document_id": "vola00000046        00003134"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "SPECK, CHRISTOPHER",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail KHALIL, PHILLIP",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        0000312E",
+      "document_id": "vola000000460000312E",
+      "raw_document_id": "vola00000046        0000312E"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "SPECK, CHRISTOPHER",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail GLAS, M.D., KELLY BRIGS",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003129",
+      "document_id": "vola0000004600003129",
+      "raw_document_id": "vola00000046        00003129"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "OESCHGER, DAVID",
+      "description": "CIVIL COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00002722",
+      "document_id": "vola0000004600002722",
+      "raw_document_id": "vola00000046        00002722"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "OESCHGER, DAVID",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00002723",
+      "document_id": "vola0000004600002723",
+      "raw_document_id": "vola00000046        00002723"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "OESCHGER, DAVID",
+      "description": "MOTION FOR EXTENSION OF TIME TO FILE AFFIDAVIT OF MERIT",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00002724",
+      "document_id": "vola0000004600002724",
+      "raw_document_id": "vola00000046        00002724"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T01:14:14.088772",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3699&Suffix=&Type=",
+    "total_docket_entries": 19
+  }
+}

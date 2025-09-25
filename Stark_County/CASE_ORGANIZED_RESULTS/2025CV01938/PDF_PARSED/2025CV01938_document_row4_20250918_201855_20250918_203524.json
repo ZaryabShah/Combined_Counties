@@ -1,0 +1,30 @@
+{
+  "case_number": "2025CV01938",
+  "filing_date": null,
+  "case_type": "OTHER",
+  "court": null,
+  "county": "CUYAHOGA",
+  "plaintiff": null,
+  "primary_defendant": null,
+  "all_defendants": [],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [],
+  "document_type": "MAILING_RECEIPT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:35:24.312534",
+  "folder_name": "2025CV01938_document_row4_20250918_201855",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01938_document_row4_20250918_201855\\2025CV01938_document_row4_pdfplumber.txt",
+  "additional_info": {
+    "notes": "Certified Mail delivery receipt from Stark County Clerk of Courts mail room.  Delivered 09/08/2025 to Canton, OH.",
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": null
+  },
+  "ai_confidence": "LOW",
+  "processing_notes": []
+}

@@ -1,0 +1,40 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01939\\2025CV01939_document_row3.pdf",
+  "pdf_filename": "2025CV01939_document_row3.pdf",
+  "file_size": 38756,
+  "extraction_timestamp": "2025-09-18T20:19:20.081129",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 1,
+  "total_characters": 3877,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "pie TOD;\nsleagese ciRo\nSTARK COUNTY COMMON PLEAS COURT COUNTY i\nCIVIL DESIGNATION FORM 025 : 0\nPURSUANT TO LOCAL RULE9.02, THIS FORM MUST BE FILLED OUT IN ITS 4 MAmy ,\nFORMIS NOT FILLED OUT IN ITS ENTIRETY, THECOMPLAINT AND ALL PY 2\nOTHER DOCUMENTS WILL BERETURNED BY THE CLERK WITHOUT FILING. 96\nCASE NUMBER.\n99 250901959\nCrown Asset Management, LLC\nPLAINTIFF\n~s- Forchione\nDaniel Peterson\nDEFENDANT\nHas this case been previously filed and dismissed? Yes _X__No. Ifyes, list case no.\nand judge.\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES : PLACE (X) IN ONE CATEGORY ONLY\n{ } A. Professional Tort { } E Foreclosure\n{ } Medical Malpractice\n{ } Dental Malpractice\n{ } Optometric Malpractice { } F. Administrative Appeal\n{ } Chiropractic Malpractice\n{ } Legal Malpractice { } G Complex Litigation Classification Requested\n{ } Other Malpractice\n{ } B. Product Liability\n{X} H. Other Civil\n{ } C. Other Tort { } Contract Case\n{ } Personal Injury { } Miscellaneous Civil .\n{ } Personal Injury - Auto { } Real Property\n{ } Miscellaneous { } Consumer Sales Practices Act\n{X} Credit Card Case :\n{ } D. Workers Compensation\nBrief Factual Summary: Money owed\nDescription of damages including alll special damages to date: $35,857.98 at 8% from\nDo you think this case should be referred to the Court Mediation Program at this time? ___ Yes _X__ No\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes_X__No\nLevy & Associates, LLC Seen Saver\nFirmName (Print or Type) Attomey orn FS or Type)\nP.O. Box 182423 \" x >\nColumbus, OH 43218-2423 —( AY Av ates so!\nAddress Signature ra\npangs t—~—<“i;‘s*é~s*™sés—s™*s*s tg’ =  tt—<“si‘“—s‘“‘<‘<‘<z\nTelephone ‘Attomey Registration Number Ss\n&\n=\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\npie TOD;\nsleagese ciRo\nSTARK COUNTY COMMON PLEAS COURT COUNTY i\nCIVIL DESIGNATION FORM 025 : 0\nPURSUANT TO LOCAL RULE9.02, THIS FORM MUST BE FILLED OUT IN ITS 4 MAmy ,\nFORMIS NOT FILLED OUT IN ITS ENTIRETY, THECOMPLAINT AND ALL PY 2\nOTHER DOCUMENTS WILL BERETURNED BY THE CLERK WITHOUT FILING. 96\nCASE NUMBER.\n99 250901959\nCrown Asset Management, LLC\nPLAINTIFF\n~s- Forchione\nDaniel Peterson\nDEFENDANT\nHas this case been previously filed and dismissed? Yes _X__No. Ifyes, list case no.\nand judge.\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES : PLACE (X) IN ONE CATEGORY ONLY\n{ } A. Professional Tort { } E Foreclosure\n{ } Medical Malpractice\n{ } Dental Malpractice\n{ } Optometric Malpractice { } F. Administrative Appeal\n{ } Chiropractic Malpractice\n{ } Legal Malpractice { } G Complex Litigation Classification Requested\n{ } Other Malpractice\n{ } B. Product Liability\n{X} H. Other Civil\n{ } C. Other Tort { } Contract Case\n{ } Personal Injury { } Miscellaneous Civil .\n{ } Personal Injury - Auto { } Real Property\n{ } Miscellaneous { } Consumer Sales Practices Act\n{X} Credit Card Case :\n{ } D. Workers Compensation\nBrief Factual Summary: Money owed\nDescription of damages including alll special damages to date: $35,857.98 at 8% from\nDo you think this case should be referred to the Court Mediation Program at this time? ___ Yes _X__ No\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes_X__No\nLevy & Associates, LLC Seen Saver\nFirmName (Print or Type) Attomey orn FS or Type)\nP.O. Box 182423 \" x >\nColumbus, OH 43218-2423 —( AY Av ates so!\nAddress Signature ra\npangs t—~—<“i;‘s*é~s*™sés—s™*s*s tg’ =  tt—<“si‘“—s‘“‘<‘<‘<z\nTelephone ‘Attomey Registration Number Ss\n&\n=\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[3877 characters - see 2025CV01939_document_row3_raw_text.txt]",
+  "best_extraction": "ocr"
+}

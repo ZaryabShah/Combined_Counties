@@ -1,0 +1,61 @@
+{
+  "case_metadata": {
+    "case_id": "3615043",
+    "submission_title": "BEVERLY JACKSON vs CLEVELAND CLINIC FOUNDATION, et al.",
+    "submission_date": "9/12/2025 5:27:54 PM",
+    "submission_category": "OTHER TORTS",
+    "submission_status": "Received",
+    "download_documents": "3615043_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800264"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.048660",
+    "extraction_completed_at": "2025-09-15T00:13:45.935859",
+    "parsing_completed_at": "2025-09-15T00:22:16.107641",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615043_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615043_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615043_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": null,
+    "filing_date": null,
+    "case_type": "PERSONAL_INJURY",
+    "court": "COURT OF COMMON PLEAS CUYAHOGA COUNTY, OHIO",
+    "county": "CUYAHOGA",
+    "plaintiff": "Beverly Jackson",
+    "primary_defendant": "Cleveland Clinic Foundation",
+    "all_defendants": [
+      "Cleveland Clinic Foundation",
+      "John Doe Employees 1 THROUGH 3"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$25,000.00",
+    "attorneys": [
+      {
+        "name": "Edward P. Manuel",
+        "bar_number": "0090782",
+        "email": "epm@josephlawgrp.com",
+        "phone": "(216) 522-1600",
+        "office": "JOSEPH LAW GROUP, LLC"
+      }
+    ],
+    "document_type": "COMPLAINT",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615043_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.548290"
+}

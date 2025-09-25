@@ -1,0 +1,80 @@
+{
+  "case_number": "CV-2025-08-3706",
+  "filing_date": "2025-08-08",
+  "case_type": "PERSONAL_INJURY",
+  "court": "COURT OF COMMON PLEAS CIVIL DIVISION SUMMIT COUNTY",
+  "county": "SUMMIT",
+  "plaintiff": "LARRY MACON",
+  "primary_defendant": "SELECT SPECIALTY HOSPITAL – NORTHEAST OHIO, INC.",
+  "all_defendants": [
+    "SELECT SPECIALTY HOSPITAL – NORTHEAST OHIO, INC. D/B/A SELECT SPECIALTY HOSPITAL AKRON",
+    "SELECT MEDICAL CORPORATION",
+    "ADAM/ANNE DOE",
+    "DA VID/DIANE DOE",
+    "JOHN/JANE DOE RN 1 -10",
+    "JARVIS LEASING CO LLC d/b/a PEBBLE CREEK HEALTHCARE CENTER",
+    "FIRELANDS MSTR LSCO LLC",
+    "WILHEIM FAMILY INVESTMENT COMPANY",
+    "BROWN PATCH HOLDINGS LLC",
+    "C. R. STOLTZ I V LLC",
+    "HC REAL ESTATE HOLDINGS II LLC",
+    "ROSDALE FAMILY INVESTMENT COMPANY , INC.",
+    "RRW, LLC",
+    "HEALTH CARE FACILITY MANAGEMENT, LLC",
+    "PETER/PENNY  DOE",
+    "LARRY/LYDIA DOE",
+    "JOHN/JANE DOE RN 11 -20"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Robert E. Daniell",
+      "prosecutor_name": null,
+      "office": "Smith Clinesmith LLP",
+      "assistant_name": null,
+      "bar_number": "0098708",
+      "title": null,
+      "address": "325 N. St. Paul, 29th Floor Dallas, TX 75201",
+      "phone": "214-953-1900",
+      "email": "rdaniell@fightingelderabuse.com"
+    },
+    {
+      "name": "Bradley Needham",
+      "prosecutor_name": null,
+      "office": "Smith Clinesmith LLP",
+      "assistant_name": null,
+      "bar_number": "104477",
+      "title": null,
+      "address": "325 N. St. Paul, 29th Floor Dallas, TX 75201",
+      "phone": "214-953-1900",
+      "email": "bneedham@fightingelderabuse.com"
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T01:16:12.076490",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3706_08_08_2025\\vola000000460000306F_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "HIGH",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [
+    "O.R.C. 3722.01",
+    "O.R.C. 3721.10",
+    "ORC 2305.113",
+    "O.R.C. 3721.10 to 3721.17",
+    "42 C.F.R. Part 483"
+  ],
+  "relief_requested": [],
+  "exhibits": []
+}

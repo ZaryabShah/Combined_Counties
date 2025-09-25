@@ -1,0 +1,1545 @@
+PDF FILE: 2025CV01939_document_row2.pdf
+EXTRACTION TIMESTAMP: 2025-09-18T20:18:55.551838
+FILE SIZE: 1075626 bytes
+PAGE COUNT: 20
+METHODS USED: PyPDF2, pdfplumber, OCR
+BEST METHOD: ocr
+================================================================================
+
+
+==================== OCR EXTRACTION ====================
+LYAIN «
+ek Ge OAR
+AP, Ul
+OR COATS
+NOY
+STARK COUNTY COMMON PLEAS COURT. ees SEp HO
+CROWN ASSET MANAGEMENT, LLC Case # 2 Py 23
+C/O LEVY & ASSOCIATES, LLC 20 20CV0 1939 6
+P.O. BOX 182423 CO! F h
+COLUMBUS, OH 43218-2423 orchi
+OTHER CIVIL one
+PLAINTIFF,
+In accordance with Civil Rule 4.6(C) or
+v. (D), Ordinary Mail Waiver Requested .
+DANIEL PETERSON
+8037 GLENDEVAN ST NW UNIT NV
+MASSILLON OH 44646
+DEFENDANT(S).
+COMPLAINT
+
+1. Upon information and belief, Defendant(s) resides in Stark County, Ohio.
+
+2. Plaintiff is Crown Asset Management, LLC and is the party in interest.
+
+3. Defendant(s) had an Account with FinWise Bank having account #*****0718 ("Account").
+Defendant(s) used or authorized the use of the Account for the acquisition of goods, services,
+balance transfers or cash advances. Documents regarding the Account are attached.
+
+4. Defendant(s) has failed to pay the Account and is in default.
+
+5. After all payments, credits and/or adjustments have been made on the Account, which may
+have been made after the date of the document attached, there remains a balance due of
+$35,857.98.
+
+6. Plaintiff is the true party in interest with respect to the Account. Documentation related to the
+ownership of the Account is attached,
+
+WHEREFORE, Plaintiff demands judgment against Defendant(s), jointly and severally if more than
+
+one, in the sum of $35,857.98, plus interest at 8% per annum from the judgment date, court costs expended
+
+herein, and all other proper relief.
+D Erin End/rle (#0081407)
+OEden Sfiver (#0074919)
+O Frank Zemary (#0093443)
+OHal Burke (#0069015)
+Robert R Bamhom (#0079973)
+Levy & Associates, LLC .
+P.O. Box 182423
+
+SEE ROR AOS Se Sean SR SS SS Golub OHABLIERAIS|
+Tel: (866) 767-3538 y
+legal@levylawfirms com y
+S
+&
+SY
+<
+
+Attorneys for Plaintiff
+GK-09148
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+DocuSign
+Certificate Of Completion
+ee Status: Completed
+Subject: Please Review and Sign your Promissory Note
+ba:
+originator: FinWise Bank, Member FDIC
+Source Envelope:
+Document Pages: 10 Signatures: 2 Envelope Originator:
+Certificate Pages: 5 Initials: 0 Upstart
+AutoNav: Enabled 756 E Winchester Street
+Envelopeld Stamping: Enabled Suite 100
+Time Zone: (UTC-08:00) Pacific Time (US & Canada) Murray, UT 84107
+docusign@upstart.com
+IP Address: 3.233.25.188
+Record Tracking
+Status: Original Holder: Upstart Location: DocuSign
+11/29/2022 2:48:09 PM docusign@upstart.com
+Status: Authoritative Copy (2 of 2 documents) Holder: Upstart Location: DocuSign
+11/29/2022 2:48:46 PM docusign@upstart.com
+
+Signer Events Signature es!
+Daniel Peterson a 12912022 2:48:10 PM
+dptrsn3@live.com (0 Purryo bg! 11/29/2022 2:48:21 PM
+Security Level: A aad adel 4 22 2:48:45 PM
+
+Password
+
+Signature Adoption: Pre-sel ‘Style
+
+11/29/2022 2:46:50 PM Using IP Address: 24.142.128.170
+Electronic Record and Signature Disclosure:
+
+Accepted: 11/29/2022 2:48:21 PM
+
+1D: 2098fc2a-7b47-4852-8eb0-b5291288fe25
+
+(e) (e)
+In Person Signer Events Si at Timestam
+Editor Delivery Events Si ai tam|
+Agent Delivery Events jtatus imestamp
+Intermediary Delivery Events Status Timestamp
+Certified Delivery Events Status Timestamp
+Carbon Copy Events Status Timestamp
+Witness Events Signature Timestamp
+Notary Events Signature Timestamp
+Envelope Summary Events Status Timestamps
+Envelope Sent Hashed/Enerypted 11/29/2022 2:48:10 PM
+Certified Delivered Security Checked 11/29/2022 2:48:21 PM
+Signing Complete Security Checked 11/29/2022 2:48:45 PM
+Completed Security Checked 11/29/2022 2:48:45 PM
+Payment Events Status Timestamps
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+Electronic Record and Signature Disclosure
+O I ll
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+. . . Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+Electronic Record and Signature Disclosure created on: 9/11/2019 10:34:18 AM
+Parties agreed to: Daniel Peterson
+ELECTRONIC RECORD AND SIGNATURE DISCLOSURE
+From time to time, FinWise Bank dba Utah Community Bank (we, us or Company) may be
+required by law to provide to you certain written notices or disclosures. Described below are the
+terms and conditions for providing to you such notices and disclosures electronically through the
+DocuSign system. Please read the information below carefully and thoroughly, and if you can
+access this information electronically to your satisfaction and agree to this Electronic Record and
+Signature Disclosure (ERSD), please confirm your agreement by selecting the check-box next to
+‘I agree to use electronic records and signatures’ before clicking ‘CONTINUE’ within the
+DocuSign system.
+Getting paper copies
+At any time, you may request from us a paper copy of any record provided or made available
+electronically to youby-us. You will have the ability to download and print do; nts we send
+to you through the’) ocuSiay system during and immediately after the signing SesSion and, if you
+elect to create a DocuSign accoufit, yoummay-acse e documents fori eriod of time
+(usually 30 days) after such dq g are sent ju. After s time, iif/ you wish for us to
+send you paper coples of ap¥ such dgguments from ob Office to you, yo will be charged a
+$0.00 per-page fee. Yourmay request delivery Of such/paper copies from us by following the
+procedure described below.
+Withdrawing your consent
+If you decide to reG€ive notices and diSlosures from & electronically, you maly|at any time
+change your mind/and tell ‘us t YOuWwat recé}yé Pequi tices and disclosures
+only in paper fotmat. How) you injust ii yout decision to rece: notices and
+disclosure in paper\format'ahd w}thdraw your consent} tepaive lot djs¢losures
+electronically is described below. -)
+Consequences of changing your mind
+If you elect to receive required notices and disclosures only in paper format, it will slow the
+speed at which we can complete certain steps in transactions with you and delivering services to
+you because we will need first to send the required notices or disclosures to you in paper format,
+and then wait until we receive back from you your acknowledgment of your receipt of such
+paper notices or disclosures. Further, you will no longer be able to use the DocuSign system to
+receive required notices and consents electronically from us or to sign electronically documents
+from us.
+All notices and disclosures will be sent to you electronically
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+
+Unless you tell us otherwise in accordance with the procedures described herein, we will provide
+electronically to you through the DocuSign system all required notices, disclosures,
+authorizations, acknowledgements, and other documents that are required to be provided or made
+available to you during the course of our relationship with you. To reduce the chance of you
+inadvertently not receiving any notice or disclosure, we prefer to provide all of the required
+notices and disclosures to you by the same method and to the same address that you have given.
+us. Thus, you can receive all the disclosures and notices electronically or in paper format through
+the paper mail delivery system. If you do not agree with this process, please let us know as
+described below. Please also see the paragraph immediately above that describes the
+consequences of your electing not to receive delivery of the notices and disclosures
+electronically from us.
+How to contact FinWise Bank dba Utah Community Bank:
+You may contact us to letus know of your changes as to how we may contact, lectronically,
+to request paper cgpies of Certain information from us, and to withdraw your prior Consent to
+receive notices afid{disclosures sfectraniealfy-a Ss:
+To contact us by'erhail send wi fy por start.cor
+To advise FinWise Bank dba Utah Community k of your new email address
+To let us know of a change in your email address where we should send notices and disclosures
+electronically to you, you must send an email message to us at fw.support@upstart.com and in
+the body of such request you must states your previoug-¢mail address, your ney-email
+address. We do n6frequirdany other information fromi you to change your * | address.
+If you created a 'DocuSign jag it, you may Cle 'e it}with|your|new address through your
+account preferentes. Jt
+To request paper copies from FinWise Bank dba Utah Community Bank
+To request delivery from us of paper copies of the notices and disclosures previously provided
+by us to you electronically, you must send us an email to fw.support@upstart.com and in the
+body of such request you must state your email address, full name, mailing address, and
+telephone number. We will bill you for any fees at that time, if any.
+To withdraw your consent with Fin Wise Bank dba Utah Community Bank
+To inform us that you no longer wish to receive future notices and disclosures in electronic
+format you may:
+
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+i. decline to sign a document from within your signing session, and on the subsequent page,
+select the check-box indicating you wish to withdraw your consent, or you may;
+ii. send us an email to fw.support@upstart.com and in the body of such request you must state
+your email, full name, mailing address, and telephone number. We do not need any other
+information from you to withdraw consent.. The consequences of your withdrawing consent for
+online documents will be that transactions may take a longer time to process..
+Required hardware and software
+The minimum system requirements for using the DocuSign system may change over time. The
+current system requirements are found here: https://support.docusign.com/guides/signer-guide-
+signing-system-requirements.
+Acknowledging your accéss and consent to receive and sign documents electronically
+To confirm to us\that you can A¢ is|in ation el¢¢tronical c] be similar to
+other electronic notices and/isclosures that we will ide to you,\pledse confirm that you have
+read this ERSD, and at you are able|td print on paper or electromically save this ERSD for
+your future reference and access; or (ii)that.you le to email this ERSD to an email address
+where you will be able to print on paper or save it for your future reference and access. Further,
+if you consent to receiving notices and disclosures exclusively in electronic format as described
+herein, then select the check-box next to ‘I agree to use electronic records and signatures’ before
+clicking ‘CO) 2 within the DocaSign system. 6
+By selecting the/ck d ee i Is and Signatures’, you confirm
+that:
+« You can accessarid is 07 Disclosure; and
+« You can print on paper this Electro! rd and Signature Disclosure, or save or send
+this Electronic Record and Disclosure to a location where you can print it, for future
+reference and access; and
+« Until or unless you notify FinWise Bank dba Utah Community Bank as described above,
+you consent to receive exclusively through electronic means all notices, disclosures,
+authorizations, acknowledgements, and other documents that are required to be provided
+or made available to you by FinWise Bank dba Utah Community Bank during the course
+of your relationship with FinWise Bank dba Utah Community Bank.
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+é» Upstart
+BILL OF SALE
+For value received and pursuant to the terms and conditions of the Purchase and Sale
+Agreement dated Mar 31, 2023, Upstart Network, Inc as "Servicer", and on behalf of UP
+Saturn Trust ("Additional Seller"), hereby assigns effective as of Jun 27, 2024 (the
+“Closing Date”) all rights, title and interest in and to those certain charged-off loans and
+all related receivables, judgments or evidences of debt described in Schedule | attached
+hereto and made part hereof for all purposes to Crown Asset Management, LLC
+(“Purchaser”)
+UPSTART NETWORK, INC., as SERVICER on behalf of UP Saturn Trust.
+By: Sanjay Datta Date: Jun 24, 2024 Title: CFO
+ee SE
+
+fa 72022]
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+|
+
+Promissory Note
+tt
+Upstart Borrower ID: 19202243
+Lender:
+FinWise Bank
+756 E. Winchester Street Suite 100
+Murray, Utah 84107
+1. Promise to Pay or yalue received from FinWise Bank, a Utah state-chartered located in
+Murray, Utah (“Fin Wis6” of you”), I promise to pay to the.order of FinWise or any subgeqtent holder or
+assignee of this Profnjssory Nott (“Note’), the principal sunrof =$38 , 900 Aapeth interest thereon
+commencing on th¢ ofigination da ah (Sof 8-8 /pet anny ple\interest. I acknowledge
+that I have read andaftree to be pd agfeemdn} to dbigpate all clajnis in Segtion 17 below unless I
+have rejected the provision as-frovided inf Sec ‘ By coping and Submitfing an application,
+am requesting a loan on the terms described in| this Note. Ly derstand and agree that when you receive my
+application, and this signed Note you are not-agreeing to lend me money and you have the right not to make a
+loan to me. I understand that I am not bound by the terms and conditions set forth in this Note until you have
+funded a Loan. If you decide to make a Loan to me, I agree to be bound by the terms of this Note.
+2. Payments. This Note is payable in 60 monthly installments of $995.05 each,
+consisting of principal and interest, commenejng on __Jan_1,. 2023 , and _centinuing on the
+same day of each syceéssivementh thereat? until the final rament date of __bec 1;)2027 , which
+is the maturity dat¢ qf this Nol the-payment dne-date-is Oth 3ath, oe st of the month, and the
+following month dogs not hav¢ aj 29th, 30th\ gr 3 (aa the monthly/paymentwillbe du¢ on the last day of
+the month in which the paymgny/was flue urllgss otherwide notified In| writing. ti al payment will consist
+of the then-remainig\princigat, unpaid accsued inf{Grest-and other charges d Ldnge pis Note. All payments
+will be applied first to aniy unpaid fees incurred 9s(@ restiN)of failed automated payments or returned bank
+drafts or checks, as provided in Section 4 below. What G~ny late charges then due; then to any interest then
+due; and then to principal. Although the principal amount of my loan includes the origination fee, no unpaid
+interest or other charges will be added to principal.
+3. Interest. Periodic interest will be charged on unpaid principal until the full amount of principal has
+
+. been paid. Interest under this Note will accrue on a daily basis on the unpaid principal balance (including my
+origination fee) set forth above. Because of the accrual of interest on any late payments and the effect of
+rounding, my final payment may be more (or less) than my regular payment. I acknowledge that if I make my
+payments after the scheduled due date, this Note will not amortize as originally scheduled, which may result in
+a substantially higher final payment amount. The interest rate I will pay will be the rate I will pay both before
+and after any default unless and until my loan is charged off.
+
+1
+‘The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+—
+4, Fees. I agree to pay the following fees to the extent permitted by applicable law:
+ee
+Originati 10.0% One time | This is a one-time fee and, except as provided in Section 10, is
+on Fee of the non-refundable. You will deduct from the loan proceeds
+Loan before they are delivered to me.
+Amount
+Late The Per If I do not pay you the full amount of any monthly payment
+Payment | greater of | occurrence | within 10 calendar days of its due date, you may charge me a
+Fee 5% of late fee. Any payment received after 3:00 PM Pacific time on
+past due a business day is deemed received on the next business day.
+amount or
+$15
+ACH 5 If Automated Clearing House ("ACH") trangferS\pr checks are
+Return or Ni rejected or returned for any reason, or fail dye to insufficient
+Check fondsin mybank ddgount, the tinay charge this fee. Each
+Refund ) atte o\coNekt ¢payment f iddred|a|separate
+Fee |J a gh, so'aiVACH returk or check refund fee will be
+assessed for cachy failed attemp!
+2 or,
+Tauthorize you to collect these fees using ACH transfers initiated by you from my designated bank account if I
+have chosen this method of payment (see Section 6). Any fees you assess are immediately due. I
+acknowledge and agree that the origination fee is part of my loan principal.
+Members of the Armed Forces: Federal lewpyovides important protection to members of the Armed Forces
+and their dependents fefatingyts the extension of consumer crédit. In general, the cost o! sumer credit to a
+member of the Armed Forces ‘and isjor | er- dependentuna ex entage rate of 36
+percent. This rate fniist include, ds applicable ko or sactign/or Actoulat: Tha costs associated with
+credit insurance premiums; fe¢sfor|ancillary prodysts gold in|cpnn¢ction with, it transaction; any
+application fee charsed (othet than certain gpplicdtfon for specified credit ors pr accounts); and
+any participation fee charged (other than certain p eticipay lon fees for a credit card account).
+5. Proceeds. I agree that the proceeds of my loan will be paid via an electronic fund transfer into the
+deposit account I have identified in my loan application, or in such other manner as you determine. I
+acknowledge that the timeliness of crediting proceeds to this account is dependent on the accuracy of the
+information I provide, when I complete all origination activities, and prompt crediting by the financial
+institution that holds my account. You are not responsible for the actions of the financial institution that holds
+my account.
+6. Method of Payment. I agree to pay the principal, periodic interest and any fees on this Note when
+due. You have given me the choice of making my monthly payments by (i) an ACH or other electronic fund
+transfer from my bank account that I have authorized to automatically recur, (ii) by an ACH transfer initiated
+by me each month, or (ii) personal check by regular mail to Upstart Loan Operations, PO Box 1503, San
+Carlos, CA 94070 or any subsequent creditor that I am notified of. If I have completed an ACH bank transfer
+authorization, then you will automatically transfer my first payment in the amount specified in the
+2
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+|
+
+authorization from my bank account, unless I cancel or modify this payment at least 3 business days before its
+scheduled date by contacting you, as described in Section 14, or your bank. If my ACH bank transfers are
+rejected or returned for any reason, I understand and agree that you may try to debit my account two more
+times. I also agree you may apply the ACH return/check refund fee described in Section 4, subject to
+applicable law, each time an ACH transfer is returned or rejected. I acknowledge that my financial institution
+may also charge a fee in addition to your fee and you are not responsible for any such fees. All written
+communications concerning disputed amounts, including any check or other payment instrument that (i) is
+postdated and accompanied by adequate notice, (ii) indicates that the payment constitutes “payment in full” of
+the amount owed, (iii) is tendered with other conditions or limitations or (iv) is otherwise tendered as full
+satisfaction of a disputed amount, must be marked for special handling and mailed or delivered to us at Upstart
+Loan Operations, PO Box 1503, San Carlos, CA 94070.
+
+7. Waiver of Defenses. Unless I am a “covered borrower” under the Military Lending Act, 10 U.S.C
+
+§ 987, or except as otherwise provided in this Note or as required by applicable law, you are not responsible or
+liable to me for the quality, safety, legality or any other aspect of any property or services purchased with the
+proceeds of my loan. If I have a dispute with any person from whom I have purchased such property or
+services, I agree to settle the dispute directly with that person.
+
+8. Certificati agred that the proceeds of my loan will not be applied (i) in whole drin part to
+postsecondary educational expehses fie>Ltuitio jaized equipment or-supplies;toom and board, or
+other miscellaneous personal expeyises Hy an) studyifig) at a o6 \iversity/vocational school,
+as the term “postsecondary educatjohal expgnses defined ih Regulation A C.F R.|§}1026.46 (b)(3), or
+(ii) for any home pur inante.
+
+9. Default and Remedies. Subject to the limitatiot applicable state law and any right to notice and
+to cure under applicable state law, I will be deemed in default (each, an "Event of Default") of my obligations
+under this Note if I: (i) fail to pay timely any amount due under this Note; (ii) file or have instituted against me
+any bankruptcy or insolvency proceedings or make any assignment for the benefit of creditors; (iii) die; (iv)
+commit fraud or make any material misrepresentation in this Note or in my loan application; or (v) fail to abide
+by the terms of this Neté—Upgn the occurrdfite of an Event of Default, you may exerciseyall remedies
+available to you undef applicable law, including demand that I immediately pay all amounts due under this
+Note. You reserve the right td répért Joan payment /dehinqdefcies Of bO-days a¢ fone to one or more
+consumer reporting agencies in accordance with le law, I acknowledge thes may be reflected in my
+credit report. I agrse\o pay all Costs pf collectin; elinqueht payments, i scluae reasonable attorneys'
+fees, to the greatest exténtsfot prohibited i .
+
+10. Prepayments; Partial Payments; Forbe: ice. I may prepay this Note in full or in part at any time
+without penalty. Any partial prepayment is to be applied against outstanding principal and does not postpone
+the due date of any subsequent monthly installments, unless you otherwise agree in writing. If I prepay this
+Note in part, I agree to continue to make regularly scheduled payments until all amounts due under this Note
+are paid, In the event that I prepay my loan in full prior to its maturity date, any origination fee amount in
+excess of 5% of the loan amount will be refunded to me on a pro-rated basis depending on the remaining term
+of my loan. A partial pre-payment will not result in the refund of any origination fee amount,
+
+Farther, I understand I may request forbearance in accordance with your reasonable procedures and
+requirements, and the decision to grant my request for forbearance shall be solely at your discretion. During
+any period of forbearance, my regularly scheduled payments of principal and interest on my loan may be
+deferred to the extent permitted by applicable law. Except as described above, I understand that I will remain
+responsible for all interest accruing during any period of forbearance. I understand that any periods of
+‘forbearance may increase my monthly payments during my loan term or, in limited cases, may extend my
+
+3
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+|
+repayment period unless prohibited by applicable law.
+ll. Waivers. Unless I am a “covered borrower” under the Military Lending Act, 10 U.S.C § 987, even if,
+at a time when I am in default, you do not require me to pay immediately in full, you will still have the right to
+do so if I am in default at a later time. Neither your failure to exercise any of your rights, nor your delay in
+enforcing or exercising any of your rights, wil] waive those rights. Furthermore, if you waive any right under
+this Note on one occasion, that waiver will not operate as a waiver as to any other occasion. Subject to
+applicable laws, I waive presentment, notice of dishonor, protest and all other demands and notices in
+connection with the delivery, acceptance, performance or enforcement of this Note.
+12. Assignment. I am not allowed to assign any of my obligations under this Note without your written
+permission. I understand that you do not have to give me permission. J agree that you may assign or transfer
+this Note or any of your rights to another person or entity. You may take these actions without notice or
+consent from me. Any sale or transfer of my Note does not affect my rights and duties under this Note.
+13. Registration. You and I appoint Upstart Network, Inc., (“Upstart”) to act as a non-fiduciary agent.
+Upstart will keep at its offices an electronic register of any transfer, assignment or sale of this Note (the
+“Register”). The names and address of any person entitled to payments on my Note will b oe corded in the
+Register. Any assigpriént, participation or transfer of this Note or any of its rights shall/he registered in the
+Register and only if Upstart recives ¢-signed assignment or-similas agreement-ina fornh leasonably acceptable
+to the Register. Yqu and I agree tha bentficial vm ip\of all Payments Notd as reflected in the
+Register will be conclusive. Upstart\ giye of ge in ownership] of my Note reflected in the
+Register if required by law. Upstalt will 4)40 give mé Aotice if 1 pay by chick and the tlaksfer changes the
+address to which I must make payments. The name of the owpier in the Register shall be available to me upon
+written request to Upstart. This Section is intended to re: in this Note being maintained at all times in
+“registered form” as defined by U.S. Treasury Regulations Section 1.871-14(c) and Sections 163(f), 871(h)
+and 881(c) of the Internal Revenue Code of 1986, as amended, and will be interpreted and applied in a way
+that is consistent with these laws.
+14. —_ Electronic Communications; Notices; Contacting You. When I applied for 240hn from you, I
+expressly agreed ii ronically all communications, agreements, documents, notices, and disclosures
+(collectively, "Communica thaYyolrprovide in CoRReEfian With~his Noté ang Upstart’s servicing of my
+payment obligatio} ote. | All Comamy ea hs given td me by emajlto my registered email
+address or posted dy pstart.com are deemegtotiave been duly; given a es ctive jupon transmission or
+when they were postéd—kagrée that-you (iriclhding any Other owner or servicer OF fhylean}may contact me
+for any lawful reason, including for the collectiot ef amot ints owed to you. No such contact will be deemed
+unsolicited. You may contact me at such addresses Or numbers (including cell phone numbers and landlines)
+as I may provide to you from time to time and you may use any means of communication, including regular
+mail, electronic mail, telephone, text message, or other technology, to reach me. I agree that you may use
+automatic dialing and announcing devices which may play recorded messages. I represent that I have the
+authority to provide this consent because I am either the subscriber of the telephone number(s) or the
+customary user of each of the telephone numbers that I have provided to you who has the authority to provide
+consent. I may contact you at any time to ask that you not contact me using any one or more methods or
+technologies. I acknowledge that communications from you may contain sensitive, confidential, and
+collections-related communications. If my information changes, such as my email address, my mailing
+address or my telephone number, J agree to notify you promptly of the change.
+Ican contact you by logging into www.upstart.com. I may contact you by emailing fw.support@upstart.com,
+by calling (833)-205-5437 during your operating hours 6:00 AM Pacific time to 5:00 PM Pacific time, each
+Monday through Friday that are business days, or by writing via regular mail care of Upstart Loan Operations,
+4
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+rs
+PO Box 1503, San Carlos, CA 94070.
+15. Credit Inquiries, Loan Information; Inaccurate Information. I authorize you to obtain a credit
+report on me for any legal purpose in connection with this Note, including any update, extension of credit,
+review, or collection of this loan. If I request, you will tell me whether any credit report was requested, and if
+so, the name and address of the credit bureau furnishing the report. If I believe that you have information
+about me that is inaccurate or that you have reported or may report inaccurate information about me to a credit
+bureau, I will notify you of the specific information that I believe is inaccurate by writing to you care of
+Upstart Loan Operations, PO Box 1503, San Carlos, CA 94070. In doing so, I will identify the inaccurate
+information and tell you why I believe it is incorrect. If I have a copy of the credit report that includes the
+inaccurate information, I will send a copy of that report to you as well.
+16. Governing Law. I understand and agree that FinWise is an FDIC-insured institution located in Utah.
+Consequently, the provisions of this Note (except for Section 17) will be governed by federal law and (to the
+extent not preempted by federal law) the laws of the State of Utah, without regard to conflict of law rules,
+except as noted above. Section 17 (Arbitration Agreement) is governed by the Federal Arbitration Act, and not
+by any state law concerning arbitration. If any provision of this Note cannot be enforced, the rest of the
+provisions of this Note wil in effect. No amendment of this Note will be valid unlessinwriting and
+signed by both you ‘fe. Note represents the entire agreement between you and/rhe tegarding my loan.
+17. Complaints; Disputes; Ayipitratig
+NOTICE: IF I co’ Pont px DE! MILI o ENDING ACT, 10 U.S.C.
+§ 987, THE FOLL TRATION RROVISION POES NOTAPRPLY TO ME.
+
+A. Governing Law: 1 acknowledge and agi fat the Note involves interstate commerce, and
+that this arbitration clause will be construed, applied and governed by the Federal Arbitration Act, 9 U.S.C. § 1
+et seq., ("EAA"), as amended. The Arbitrator (defined below) shall apply applicable law and applicable
+statutes of limitation consistent with the FAA and shall honor claims of privilege recognized at law.
+
+B. Dispute: “Dispute” means any action, dispute, claim, or controversy of any kind arising out
+of, in connection with-pFimany way related(@ven indirectly, (the Note or the extension(f credit set forth in
+the Note. For example, “Dispute” includes claims related to: any relationship resulting frpm, or activities
+connected to this Nofe; my applibatiokin eer atiofyT have lided to-yeuk infgfmation dnd disclosures you
+have provided to any priof agreements dee yh and ine; extensidns; renewals; refinancings; payment
+plans; underwriting; Servicing, ¢olléctions; privacy and custamer infprmatior (nd erm|"Dispute" also
+includes: claims undérfedefaf or stateconsunter fission claims-n tertorConifact;tlaims under
+statutes or common law; claims at law or in equi Gfothery ast, present or future claims, counterclaims, cross-
+claims, third-party claims, interpleaders or otherwise; and any claim relating to the interpretation, applicability,
+enforceability or formation of this arbitration clause, including, any claim that all or any part of this arbitration
+clause, except paragraph G below, is void, voidable, or unconscionable.
+
+Cc. Mandatory Arbitration: Unless otherwise stated in this arbitration clause, any "Dispute"
+between the Parties shall, at your or my election or the election of any of our respective heirs, successors,
+assignees or related third parties, including Upstart, any other subsequent holder of my Note, and their
+affiliates, subsidiaries, and parents, (the “Parties"), be resolved by a neutral, binding arbitration, and not by a
+court of law. This procedure includes any Dispute over the interpretation, scope, or validity of this Note, this
+arbitration clause or the arbitrability of any issue, with the sole exception of the Parties' waiver of any right to
+bring a class action or to participate in a class action as provided for under paragraph G below shall be solely
+determined by the appropriate court, if necessary. This arbitration clause applies to the Parties, including their
+respective employees or agents, as to all matters which arise out of or relate to this Note or are in any way
+connected with the extension of credit set forth in this Note, or any resulting transaction or relationship.
+
+5
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+ee ed of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+
+D. Facts About Arbitration: In arbitration, a neutral third party (“Arbitrator”) resolves Disputes,
+instead of a judge or jury. I, with you, waive the right to go to court. The Arbitrator will conduct a hearing,
+which is private and less formal than a court trial. Each side will have the opportunity to present some
+evidence to the Arbitrator. The Arbitrator may limit the Parties’ ability to conduct fact-finding prior to the
+hearing, called “discovery.” Other rights that the Parties might have in court might not be available in
+arbitration. Following the hearing, the Arbitrator will issue an award. The Arbitrator’s decision is final, and a
+court may then enforce the award like a court judgment. Courts rarely overturn an Arbitrator’s award.
+
+E. Pre-Arbitration Resolution: Prior to starting arbitration, I can call you at (650) 204-1000 or
+write to you at Upstart Loan Operations, PO Box 1503, San Carlos, CA 94070 to attempt to resolve the
+Dispute. We will try to resolve the Dispute. If you make a written offer (“Settlement Offer”), I may reject it
+and arbitrate. If we do not resolve the Dispute, either party may start arbitration. No party will disclose
+settlement proposals, including a Settlement Offer, to the Arbitrator.
+
+F. Rules and Procedures: Either party may start arbitration by mailing a notice of arbitration,
+even if a lawsuit has been filed. Such notice shall be given by certified mail, return receipt requested. Notice
+to me shall be sent to the email address I provided to you in my loan application, as updated. Notice to you,
+your assignees or related third parties shall be sent to Upstart Loan Operations, PO Box 1503, San Carlos, CA
+94070. The Party initiating ¢ arbitration shall set forth in the notice the nature and factual-basis of the
+Dispute, the names arf cadreSe¢s of all other Parties, the amount involved, and the speciffc iellef requested.
+The responding Party /must mail’a response within45dar id also set forth any-eointer-Disputes. The
+American Arbitratibn|Association (YAAA” sHalf conduct aay arbitration aGgordina\to thib arbitration clause,
+The AAA arbitratidn kules in effed vier) diaim is filed pp “AAA Rul cept jwhere those rules
+conflict with this Arbittatio Cause dc any/of b gtetments with you. I cahget/gopies of the AAA Rules at
+the AAA’s website (wwW.adr.org) or By calling 800-778-7879. You or I may choose to have a hearing, appear
+at any hearing by phone or other electronic means, and/okbe‘represented by counsel.
+
+G. Class Action Waiver: The Parties agree to give up any right they may have to bring a class
+action lawsuit or class arbitration, or to participate in either as a claimant. The Parties agree to give up any
+right to consolidate or join any arbitration proceeding with the arbitration of others. The Parties give up the
+right to serve as a private attorney general pany jurisdiction Bywhich such procedure might be permitted. To
+the extent the Parties“afe petmitted to file sthdll claims under Paragraph K below, the Parties agree that any
+small claim may oflly be broug individual basis.and no-smalt-clain, may.be bropight on a class or
+representative bas(s.| The Partjes|fukther agves th: (ita aor larbitrétor\dbcides this Parhgraph G is void or
+unenforceable, this atbitration/cJause shall he|void And Avithout bffet
+
+H. — Puiitive-DathageAWaiver: (Cri right-to Seck DF tec6 nitive and/or
+exemplary damages in any Dispute. No Arbitrat f shall ve the power or authority to award punitive and/or
+exemplary damages.
+
+I. Fees and Costs: If I request, you shall advance all of the Arbitrator’s fees and expenses, as
+well as all administrative and filing fees, up to an amount of $1000. The Parties shall be responsible for their
+own attorneys’ fees associated with any arbitration, unless otherwise allowed for under applicable substantive
+law and awarded by the Arbitrator. If the Arbitrator awards me funds, I will not have to reimburse any
+arbitration fees and expenses you have advanced. If the Arbitrator does not award me funds, I agree to
+reimburse you for any arbitration fees and expenses you have advanced. Any such reimbursement shall not
+exceed the filings fees and costs I would have incurred had I filed a lawsuit in court.
+
+J. Self-Help: Notwithstanding this arbitration clause, the Parties retain the right to exercise self-
+help remedies and to seek provisional remedies from a court, pending final determination of the Dispute by the
+arbitrator. No Party waives the right to elect arbitration of a Dispute by exercising self-help remedies, filing
+suit, or seeking or obtaining provisional remedies from a court.
+
+6
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+|
+
+K, Exceptions: The Parties agree that this arbitration clause is not applicable to "small
+claims" meaning those claims that either Party is entitled to file and maintain in an appropriate small claims
+court or any action where the total amount in controversy is no greater than $10,000, including any claims for
+attorney's fees and non-monetary relief. The Parties agree that any appeal from a judgment obtained pursuant
+to this paragraph shall be appealable only by arbitration according to the procedures set forth in this arbitration
+clause.
+
+L. Severability: If itis determined that any paragraph or provision in this arbitration clause is
+illegal, invalid, or unenforceable, such illegality, invalidity or unenforceability shall not affect the other
+paragraphs and provisions of this arbitration clause. The remainder of this arbitration clause shall continue in
+full force and effect as if the severed paragraph or provision had not been included. Notwithstanding this
+severability provision, if a court of competent jurisdiction determines paragraph G to be void, illegal, invalid,
+or unenforceable, the Parties agree that paragraph G above shall not be severed and that this arbitration clause
+shall be void in its entirety.
+
+M. Right to Opt Out: If 1 do not want this arbitration clause to apply, I may reject it by mailing a
+written notice to you that lists my name, address and account number and states that I am opting out of the
+arbitration clause. An opt out notice is only effective if it is signed by me, and the envelope that the opt out
+notice is sent in is postmarked no more than 30 calendar days after the date I sign this No! T opt out of this
+arbitration clause, it wiHnot aff¢ct any other provisions of the Note or my obligations uy(der tht Note. If I do
+not properly opt ouf af set forth ‘aboye-itwwill beyeffective-as-of the-date of thi ie. out of this
+arbitration clause, guch election sh4 only, is) and/Mot to at t, ent or future
+agreements I have With you. y,
+
+FOR ALL DISPUTES-COYERED-BY THIS RROVISION/THE PAR’ ‘REED TO
+WAIVE THEIR RIGHT TO A TRIAL BY JURY, T RIGHT TO PARTICIPATE IN CLASS
+ACTIONS OR CLASS ARBITRATIONS, AND THEIR RIGHT TO SEEK PUNITIVE AND/OR
+EXEMPLARY DAMAGES. EXCEPT FOR DISPUTES AND CLAIMS NOT SUBJECT TO THIS
+PROVISION, ARBITRATION SHALL BE IN PLACE OF ANY CIVIL LITIGATION IN ANY
+COURT AND IN PLACE OF ANY TRIAL BY JURY.
+THE TERMS OF THIS ROVISION AKEECT MY LEGAL RIGHTS. IF IDO UNDERSTAND
+ANY TERMS OF/THIS PROVISION OR THE COST, ADVANTAGES OR DIS. NTAGES OF
+ARBITRATION; i DERST AND © E ‘ORE SIGNING
+THIS NOTE. BY $ fr (IS INOTE,|I At 1G: I 5
+UNDERSTAND A ND REE aro Bi ‘ACH OF INS} COVENANTS
+AND STIPULATIONS-SET FORTH E,
+18. | NO WARRANTIES; LIMITATION ILITY. EXCEPT AS EXPRESSLY SET FORTH
+IN THIS NOTE, I UNDERSTAND YOU HAVE MADE NO REPRESENTATIONS OR WARRANTIES TO
+ME, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A
+PARTICULAR PURPOSE.
+IN NO EVENT WILL YOU BE LIABLE TO ME FOR ANY LOST PROFITS OR SPECIAL, EXEMPLARY,
+CONSEQUENTIAL OR PUNITIVE DAMAGES, EVEN IF ] INFORM YOU OF THE POSSIBILITY OF
+SUCH DAMAGES. FURTHERMORE, I UNDERSTAND YOU MAKE NO REPRESENTATION OR
+WARRANTY TO ME REGARDING THE EFFECT THAT THE NOTE MAY HAVE UPON YOUR
+FOREIGN, FEDERAL, STATE OR LOCAL TAX LIABILITY.
+19. Entire Agreement. The Upstart® application, and loan disclosures are incorporated into this Note by
+reference. This Note represents the entire agreement between FinWise and me.
+20. Miscellaneous. To the greatest extent not prohibited by applicable law, I am liable to you for your
+7
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+rs
+legal costs if you refer collection of my Joan to a lawyer who is not your salaried employee. These costs may
+include reasonable attorneys’ fees as well as costs and expenses of any legal action. If a law that applies to my
+loan and sets maximum loan charges is finally interpreted so that the interest or other loan charges collected or
+to be collected in connection with my loan exceed the permitted limits then: (a) any such loan charge will be
+reduced by the amount necessary to reduce the charge to the permitted limit; and (b) any sums already
+collected from me that exceeded permitted limits will be refunded to me. You may choose to make this refund
+by reducing the principal I owe under this Note or by making a direct payment to me. No provision of this
+Note may be modified or limited except by a written agreement signed by both you and me. The
+unenforceability of any provision of this Note will not affect the enforceability or validity of any other
+provision of this Note.
+21. State Law Notices. Each of the following notices apply only to the residents of the states indicated.
+For purposes of this section only, “you” means the borrower and “us,” “we,” or “our” means FinWise Bank.
+For California residents: As required by law, you are hereby notified that a negative credit report reflecting
+on your credit record may be submitted to a credit reporting agency if you fail to fulfill the terms of your
+credit obligations.
+For Iowa residents: NQF EGO CONSUMER: 1. Do not sign this paper before yofi/réad it. 2. You
+are entitled to a copy of this paper, 3.You Di e ‘id balance-at an, without penalty
+and may be entitled to receive a i dof u) charges ji accord: vith lay
+Towa Residents only\(on Loang/n agtounts grey $20,000): IMPORTANT;/READ BEFORE
+SIGNING. THE TERMS OF THIS AGRE) SHO) BE READ CARE) Y BECAUSE
+ONLY THOSE TERMS IN WRITING A) 'ORCEABLE. NO OTHER TERMS OR ORAL
+PROMISES NOT CONTAINED IN THIS WRITTEN CONTRACT MAY BE LEGALLY ENFORCED.
+YOU OR I MAY CHANGE THE TERMS OF THIS AGREEMENT ONLY BY ANOTHER WRITTEN
+AGREEMENT.
+For Kansas residents; NOFICE TO CONSUMER: 1.Do not sign this agreement b you read it: 2.
+‘You are entitled to’9/copy of this agreement. 3. You may prepay the unpaid balance at any time
+without penalty. Oy
+For Missouri residgntg: Oral/o neal me? al ! me a |, extend credit
+or to forbear from enfercisig re] nt adr ated Hg promises to-extend or such debt are
+not enforceable. To protect you (borrower(s) {ud us} reditor) from misunderstanding or
+disappointment, any agreements we reach covéring stich matters are contained in this writing, which is
+the complete and exclusive statement of the agreement between us, except as we may later agree in
+writing to modify it.
+For Nebraska residents: A credit agreement must be in writing to be enforceable under Nebraska law. To
+protect you and us from any misunderstandings or disappointments, any contract, promise, undertaking, or
+offer to forebear repayment of money or to make any other financial accommodation in connection with this
+loan of money or grant or extension of credit, or any amendment of, cancellation of, waiver of, or
+substitution for any or all of the terms or provisions of any instrument or document executed in connection
+with this loan of money or grant or extension of credit, must be in writing to be effective.
+For New Hampshire residents: This Loan Agreement provides for reasonable attorneys’ fees to be awarded
+to us in an action against you involving this Loan Agreement. Reasonable attorney's fees will be awarded to
+you if you prevail in any action, suit or proceeding brought by us; or an action brought by you. If you
+8
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+|
+successfully assert a partial defense or set-off, recoupment or counterclaim to an action brought by us the
+court may withhold from us the entire amount or such portion of the attorney fees as the court considers
+equitable.
+For New Jersey residents: The section headings of the Note are a table of contents and not contract terms.
+Because certain provisions of this Agreement are subject to applicable law, they may be void, unenforceable
+or inapplicable in some jurisdictions. None of these provisions, however, is void, unenforceable or
+inapplicable in New Jersey.
+For Utah residents: As required by Utah law, you are hereby notified that a negative credit report reflecting
+on your credit record may be submitted to a credit reporting agency if you fail to fulfill the terms of your
+credit obligations. This written agreement is a final expression of the agreement between you and us and the
+written agreement may not be contradicted by evidence of any alleged oral agreement.
+* * *
+By signing this Note electronically, I acknowledge that I (i) have read and understand all terms and conditions
+of this Note, (ii) agree t is set forth herein, and (iii) acknowledge receipt of a cor ly filled-in copy
+of this Note. I und \d this\Note is executed in, and loan proceeds are distributed frof, ls
+CAUTION - IT Is wwii ey UGA THE er ORE YOU SIGN
+IT.
+NOTICE TO CUSTOMER: (1) DO NOT SIGN THIS IF ITACONTAINS ANY BLANK SPACES. (2) YOU
+ARE ENTITLED TO AN EXACT COPY O1 AGI INT YOU SIGN. (3) YOU HAVE THE
+RIGHT AT ANY TIME TO PAY IN ADVANCE THE UNPAID BALANCE DUE UNDER THIS
+AGREEMENT.
+Date: 11/29/2022
+Doeisigned by fo) O
+By: | Dani LON aD.
+(Signed BIE \ ‘Afly) })
+Florida documentary Stamp tax requtitted b; fi-be-paid to the Florida Nepal enue. The
+Last Updated: July 5, 2022
+9
+‘The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+Department of Defense Manpower Data Center Resuts as of Aug-14-2025 11:34:27 AM EDT
+SCRA 5.25,
+stn
+Seales ie
+Or
+ei
+Bye ee 4 Status Report
+ey Pursuant to Servicemembers Civil Relief Act
+SSN: XXX-XX-5658
+Birth Date:
+Last Name: PETERSON
+First Name: DANIEL
+Middle Name:
+Status As Of: Aug-14-2025
+Certificate ID: | KPJMYDH5DNZCK2B
+a
+a a
+a 1
+[____ Order Woinenon State | "Ont NotifeatonndDate [Sats Seen Component |
+aS A
+Upon searching the data banks of the Department of Defense Manpower Data Center, based on the information that you provided, the above is the status of
+the individual on the active duty status date as to all branches of the Uniformed Services (Army, Navy, Marine Corps, Air Force, Space Force, NOAA, Public
+Health, and Coast Guard). This status includes information on a Servicemember or his/her unit receiving notification of future orders to report for Active Duty.
+Sam Yousefzadeh, Director
+Department of Defense - Manpower Data Center
+4800 Mark Center Drive, Suite 04£25
+Alexandria, VA 22350
+
+The Defense Manpower Data Center (DMDC) is an organization of the Department of Defense (DoD) that maintains the Defense Enrollment and Eligibility
+Reporting System (DEERS) database which is the official source of data on eligibility for military medical care and other eligibility systems.
+
+The DoD strongly supports the enforcement of the Servicemembers Civil Relief Act (60 USC App. § 3901 et seq, as amended) (SCRA) (formerly known as
+the Soldiers’ and Sailors’ Civil Relief Act of 1940). DMDC has issued hundreds of thousands of "does not possess any information indicating that the
+individual is currently on active duty" responses, and has experienced only a small error rate. In the event the individual referenced above, or any family
+member, friend, or representative asserts in any manner that the individual was on active duty for the active duty status date, or is otherwise entitled to the
+protections of the SCRA, you are strongly encouraged to obtain further verification of the person's status by contacting that person's Service. Service contact
+information can be found on the SCRA website's FAQ page (Q35) via this URL: https://scra.dmdc.osd.mil/scra/#/faqs. If you have evidence the person
+‘was on active duty for the active duty status date and you fail to obtain this additional Service verification, punitive provisions of the SCRA may be invoked
+against you. See 50 USC App. § 3921(c).
+
+This response reflects the following information: (1) The individual's Active Duty status on the Active Duty Status Date (2) Whether the individual left Active
+Duty status within 367 days preceding the Active Duty Status Date (3) Whether the individual or his/her unit received early notification to report for active
+duty on the Active Duty Status Date.
+
+More information on "Active Duty Status"
+
+Active duty status as reported in this certificate is defined in accordance with 10 USC § 101(d) (1). Prior to 2010 only some of the active duty periods less
+than 30 consecutive days in length were available. In the case of a member of the National Guard, this includes service under a call to active service
+authorized by the President or the Secretary of Defense under 32 USC § 502(f) for purposes of responding to a national emergency declared by the
+President and supported by Federal funds. Alll Active Guard Reserve (AGR) members must be assigned against an authorized mobilization position in the
+unit they support. This includes Navy Training and Administration of the Reserves (TARs), Marine Corps Active Reserve (ARs) and Coast Guard Reserve
+Program Administrator (RPAs). Active Duty status also applies to a Uniformed Service member who is an active duty commissioned officer of the U.S.
+Public Health Service or the National Oceanic and Atmospheric Administration (NOAA Commissioned Corps).
+
+Coverage Under the SCRA is Broader in Some Cases
+
+Coverage under the SCRA is broader in some cases and includes some categories of persons on active duty for purposes of the SCRA who would not be
+reported as on Active Duty under this certificate. SCRA protections are for Titie 10 and Title 14 active duty records for all the Uniformed Services periods.
+Title 32 periods of Active Duty are not covered by SCRA, as defined in accordance with 10 USC § 101(4)(1).
+
+Many times orders are amended to extend the period of active duty, which would extend SCRA protections. Persons seeking to rely on this website
+certification should check to make sure the orders on which SCRA protections are based have not been amended to extend the inclusive dates of service.
+Furthermore, some protections of the SCRA may extend to persons who have received orders to report for active duty or to be inducted, but who have not
+actually begun active duty or actually reported for induction. The Last Date on Active Duty entry is important because a number of protections of the SCRA
+extend beyond the last dates of active duty.
+
+Those who could rely on this certificate are urged to seek qualified legal counsel to ensure that ail rights guaranteed to Service members under the SCRA
+are protected
+
+WARNING: This certificate was provided based on a last name, SSN/date of birth, and active duty status date provided by the requester. Providing
+erroneous information will cause an erroneous certificate to be provided.
+
+
+
+
+--- OCR PAGE-BY-PAGE BREAKDOWN ---
+--- PAGE 1 (OCR) ---
+LYAIN «
+ek Ge OAR
+AP, Ul
+OR COATS
+NOY
+STARK COUNTY COMMON PLEAS COURT. ees SEp HO
+CROWN ASSET MANAGEMENT, LLC Case # 2 Py 23
+C/O LEVY & ASSOCIATES, LLC 20 20CV0 1939 6
+P.O. BOX 182423 CO! F h
+COLUMBUS, OH 43218-2423 orchi
+OTHER CIVIL one
+PLAINTIFF,
+In accordance with Civil Rule 4.6(C) or
+v. (D), Ordinary Mail Waiver Requested .
+DANIEL PETERSON
+8037 GLENDEVAN ST NW UNIT NV
+MASSILLON OH 44646
+DEFENDANT(S).
+COMPLAINT
+
+1. Upon information and belief, Defendant(s) resides in Stark County, Ohio.
+
+2. Plaintiff is Crown Asset Management, LLC and is the party in interest.
+
+3. Defendant(s) had an Account with FinWise Bank having account #*****0718 ("Account").
+Defendant(s) used or authorized the use of the Account for the acquisition of goods, services,
+balance transfers or cash advances. Documents regarding the Account are attached.
+
+4. Defendant(s) has failed to pay the Account and is in default.
+
+5. After all payments, credits and/or adjustments have been made on the Account, which may
+have been made after the date of the document attached, there remains a balance due of
+$35,857.98.
+
+6. Plaintiff is the true party in interest with respect to the Account. Documentation related to the
+ownership of the Account is attached,
+
+WHEREFORE, Plaintiff demands judgment against Defendant(s), jointly and severally if more than
+
+one, in the sum of $35,857.98, plus interest at 8% per annum from the judgment date, court costs expended
+
+herein, and all other proper relief.
+D Erin End/rle (#0081407)
+OEden Sfiver (#0074919)
+O Frank Zemary (#0093443)
+OHal Burke (#0069015)
+Robert R Bamhom (#0079973)
+Levy & Associates, LLC .
+P.O. Box 182423
+
+SEE ROR AOS Se Sean SR SS SS Golub OHABLIERAIS|
+Tel: (866) 767-3538 y
+legal@levylawfirms com y
+S
+&
+SY
+<
+
+--- PAGE 2 (OCR) ---
+Attorneys for Plaintiff
+GK-09148
+
+--- PAGE 3 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+DocuSign
+Certificate Of Completion
+ee Status: Completed
+Subject: Please Review and Sign your Promissory Note
+ba:
+originator: FinWise Bank, Member FDIC
+Source Envelope:
+Document Pages: 10 Signatures: 2 Envelope Originator:
+Certificate Pages: 5 Initials: 0 Upstart
+AutoNav: Enabled 756 E Winchester Street
+Envelopeld Stamping: Enabled Suite 100
+Time Zone: (UTC-08:00) Pacific Time (US & Canada) Murray, UT 84107
+docusign@upstart.com
+IP Address: 3.233.25.188
+Record Tracking
+Status: Original Holder: Upstart Location: DocuSign
+11/29/2022 2:48:09 PM docusign@upstart.com
+Status: Authoritative Copy (2 of 2 documents) Holder: Upstart Location: DocuSign
+11/29/2022 2:48:46 PM docusign@upstart.com
+
+Signer Events Signature es!
+Daniel Peterson a 12912022 2:48:10 PM
+dptrsn3@live.com (0 Purryo bg! 11/29/2022 2:48:21 PM
+Security Level: A aad adel 4 22 2:48:45 PM
+
+Password
+
+Signature Adoption: Pre-sel ‘Style
+
+11/29/2022 2:46:50 PM Using IP Address: 24.142.128.170
+Electronic Record and Signature Disclosure:
+
+Accepted: 11/29/2022 2:48:21 PM
+
+1D: 2098fc2a-7b47-4852-8eb0-b5291288fe25
+
+(e) (e)
+In Person Signer Events Si at Timestam
+Editor Delivery Events Si ai tam|
+Agent Delivery Events jtatus imestamp
+Intermediary Delivery Events Status Timestamp
+Certified Delivery Events Status Timestamp
+Carbon Copy Events Status Timestamp
+Witness Events Signature Timestamp
+Notary Events Signature Timestamp
+Envelope Summary Events Status Timestamps
+Envelope Sent Hashed/Enerypted 11/29/2022 2:48:10 PM
+Certified Delivered Security Checked 11/29/2022 2:48:21 PM
+Signing Complete Security Checked 11/29/2022 2:48:45 PM
+Completed Security Checked 11/29/2022 2:48:45 PM
+Payment Events Status Timestamps
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 4 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+Electronic Record and Signature Disclosure
+O I ll
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 5 (OCR) ---
+. . . Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+Electronic Record and Signature Disclosure created on: 9/11/2019 10:34:18 AM
+Parties agreed to: Daniel Peterson
+ELECTRONIC RECORD AND SIGNATURE DISCLOSURE
+From time to time, FinWise Bank dba Utah Community Bank (we, us or Company) may be
+required by law to provide to you certain written notices or disclosures. Described below are the
+terms and conditions for providing to you such notices and disclosures electronically through the
+DocuSign system. Please read the information below carefully and thoroughly, and if you can
+access this information electronically to your satisfaction and agree to this Electronic Record and
+Signature Disclosure (ERSD), please confirm your agreement by selecting the check-box next to
+‘I agree to use electronic records and signatures’ before clicking ‘CONTINUE’ within the
+DocuSign system.
+Getting paper copies
+At any time, you may request from us a paper copy of any record provided or made available
+electronically to youby-us. You will have the ability to download and print do; nts we send
+to you through the’) ocuSiay system during and immediately after the signing SesSion and, if you
+elect to create a DocuSign accoufit, yoummay-acse e documents fori eriod of time
+(usually 30 days) after such dq g are sent ju. After s time, iif/ you wish for us to
+send you paper coples of ap¥ such dgguments from ob Office to you, yo will be charged a
+$0.00 per-page fee. Yourmay request delivery Of such/paper copies from us by following the
+procedure described below.
+Withdrawing your consent
+If you decide to reG€ive notices and diSlosures from & electronically, you maly|at any time
+change your mind/and tell ‘us t YOuWwat recé}yé Pequi tices and disclosures
+only in paper fotmat. How) you injust ii yout decision to rece: notices and
+disclosure in paper\format'ahd w}thdraw your consent} tepaive lot djs¢losures
+electronically is described below. -)
+Consequences of changing your mind
+If you elect to receive required notices and disclosures only in paper format, it will slow the
+speed at which we can complete certain steps in transactions with you and delivering services to
+you because we will need first to send the required notices or disclosures to you in paper format,
+and then wait until we receive back from you your acknowledgment of your receipt of such
+paper notices or disclosures. Further, you will no longer be able to use the DocuSign system to
+receive required notices and consents electronically from us or to sign electronically documents
+from us.
+All notices and disclosures will be sent to you electronically
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 6 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+
+Unless you tell us otherwise in accordance with the procedures described herein, we will provide
+electronically to you through the DocuSign system all required notices, disclosures,
+authorizations, acknowledgements, and other documents that are required to be provided or made
+available to you during the course of our relationship with you. To reduce the chance of you
+inadvertently not receiving any notice or disclosure, we prefer to provide all of the required
+notices and disclosures to you by the same method and to the same address that you have given.
+us. Thus, you can receive all the disclosures and notices electronically or in paper format through
+the paper mail delivery system. If you do not agree with this process, please let us know as
+described below. Please also see the paragraph immediately above that describes the
+consequences of your electing not to receive delivery of the notices and disclosures
+electronically from us.
+How to contact FinWise Bank dba Utah Community Bank:
+You may contact us to letus know of your changes as to how we may contact, lectronically,
+to request paper cgpies of Certain information from us, and to withdraw your prior Consent to
+receive notices afid{disclosures sfectraniealfy-a Ss:
+To contact us by'erhail send wi fy por start.cor
+To advise FinWise Bank dba Utah Community k of your new email address
+To let us know of a change in your email address where we should send notices and disclosures
+electronically to you, you must send an email message to us at fw.support@upstart.com and in
+the body of such request you must states your previoug-¢mail address, your ney-email
+address. We do n6frequirdany other information fromi you to change your * | address.
+If you created a 'DocuSign jag it, you may Cle 'e it}with|your|new address through your
+account preferentes. Jt
+To request paper copies from FinWise Bank dba Utah Community Bank
+To request delivery from us of paper copies of the notices and disclosures previously provided
+by us to you electronically, you must send us an email to fw.support@upstart.com and in the
+body of such request you must state your email address, full name, mailing address, and
+telephone number. We will bill you for any fees at that time, if any.
+To withdraw your consent with Fin Wise Bank dba Utah Community Bank
+To inform us that you no longer wish to receive future notices and disclosures in electronic
+format you may:
+
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 7 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+i. decline to sign a document from within your signing session, and on the subsequent page,
+select the check-box indicating you wish to withdraw your consent, or you may;
+ii. send us an email to fw.support@upstart.com and in the body of such request you must state
+your email, full name, mailing address, and telephone number. We do not need any other
+information from you to withdraw consent.. The consequences of your withdrawing consent for
+online documents will be that transactions may take a longer time to process..
+Required hardware and software
+The minimum system requirements for using the DocuSign system may change over time. The
+current system requirements are found here: https://support.docusign.com/guides/signer-guide-
+signing-system-requirements.
+Acknowledging your accéss and consent to receive and sign documents electronically
+To confirm to us\that you can A¢ is|in ation el¢¢tronical c] be similar to
+other electronic notices and/isclosures that we will ide to you,\pledse confirm that you have
+read this ERSD, and at you are able|td print on paper or electromically save this ERSD for
+your future reference and access; or (ii)that.you le to email this ERSD to an email address
+where you will be able to print on paper or save it for your future reference and access. Further,
+if you consent to receiving notices and disclosures exclusively in electronic format as described
+herein, then select the check-box next to ‘I agree to use electronic records and signatures’ before
+clicking ‘CO) 2 within the DocaSign system. 6
+By selecting the/ck d ee i Is and Signatures’, you confirm
+that:
+« You can accessarid is 07 Disclosure; and
+« You can print on paper this Electro! rd and Signature Disclosure, or save or send
+this Electronic Record and Disclosure to a location where you can print it, for future
+reference and access; and
+« Until or unless you notify FinWise Bank dba Utah Community Bank as described above,
+you consent to receive exclusively through electronic means all notices, disclosures,
+authorizations, acknowledgements, and other documents that are required to be provided
+or made available to you by FinWise Bank dba Utah Community Bank during the course
+of your relationship with FinWise Bank dba Utah Community Bank.
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 8 (OCR) ---
+é» Upstart
+BILL OF SALE
+For value received and pursuant to the terms and conditions of the Purchase and Sale
+Agreement dated Mar 31, 2023, Upstart Network, Inc as "Servicer", and on behalf of UP
+Saturn Trust ("Additional Seller"), hereby assigns effective as of Jun 27, 2024 (the
+“Closing Date”) all rights, title and interest in and to those certain charged-off loans and
+all related receivables, judgments or evidences of debt described in Schedule | attached
+hereto and made part hereof for all purposes to Crown Asset Management, LLC
+(“Purchaser”)
+UPSTART NETWORK, INC., as SERVICER on behalf of UP Saturn Trust.
+By: Sanjay Datta Date: Jun 24, 2024 Title: CFO
+ee SE
+
+--- PAGE 9 (OCR) ---
+fa 72022]
+
+--- PAGE 10 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+|
+
+Promissory Note
+tt
+Upstart Borrower ID: 19202243
+Lender:
+FinWise Bank
+756 E. Winchester Street Suite 100
+Murray, Utah 84107
+1. Promise to Pay or yalue received from FinWise Bank, a Utah state-chartered located in
+Murray, Utah (“Fin Wis6” of you”), I promise to pay to the.order of FinWise or any subgeqtent holder or
+assignee of this Profnjssory Nott (“Note’), the principal sunrof =$38 , 900 Aapeth interest thereon
+commencing on th¢ ofigination da ah (Sof 8-8 /pet anny ple\interest. I acknowledge
+that I have read andaftree to be pd agfeemdn} to dbigpate all clajnis in Segtion 17 below unless I
+have rejected the provision as-frovided inf Sec ‘ By coping and Submitfing an application,
+am requesting a loan on the terms described in| this Note. Ly derstand and agree that when you receive my
+application, and this signed Note you are not-agreeing to lend me money and you have the right not to make a
+loan to me. I understand that I am not bound by the terms and conditions set forth in this Note until you have
+funded a Loan. If you decide to make a Loan to me, I agree to be bound by the terms of this Note.
+2. Payments. This Note is payable in 60 monthly installments of $995.05 each,
+consisting of principal and interest, commenejng on __Jan_1,. 2023 , and _centinuing on the
+same day of each syceéssivementh thereat? until the final rament date of __bec 1;)2027 , which
+is the maturity dat¢ qf this Nol the-payment dne-date-is Oth 3ath, oe st of the month, and the
+following month dogs not hav¢ aj 29th, 30th\ gr 3 (aa the monthly/paymentwillbe du¢ on the last day of
+the month in which the paymgny/was flue urllgss otherwide notified In| writing. ti al payment will consist
+of the then-remainig\princigat, unpaid accsued inf{Grest-and other charges d Ldnge pis Note. All payments
+will be applied first to aniy unpaid fees incurred 9s(@ restiN)of failed automated payments or returned bank
+drafts or checks, as provided in Section 4 below. What G~ny late charges then due; then to any interest then
+due; and then to principal. Although the principal amount of my loan includes the origination fee, no unpaid
+interest or other charges will be added to principal.
+3. Interest. Periodic interest will be charged on unpaid principal until the full amount of principal has
+
+. been paid. Interest under this Note will accrue on a daily basis on the unpaid principal balance (including my
+origination fee) set forth above. Because of the accrual of interest on any late payments and the effect of
+rounding, my final payment may be more (or less) than my regular payment. I acknowledge that if I make my
+payments after the scheduled due date, this Note will not amortize as originally scheduled, which may result in
+a substantially higher final payment amount. The interest rate I will pay will be the rate I will pay both before
+and after any default unless and until my loan is charged off.
+
+1
+‘The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 11 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+—
+4, Fees. I agree to pay the following fees to the extent permitted by applicable law:
+ee
+Originati 10.0% One time | This is a one-time fee and, except as provided in Section 10, is
+on Fee of the non-refundable. You will deduct from the loan proceeds
+Loan before they are delivered to me.
+Amount
+Late The Per If I do not pay you the full amount of any monthly payment
+Payment | greater of | occurrence | within 10 calendar days of its due date, you may charge me a
+Fee 5% of late fee. Any payment received after 3:00 PM Pacific time on
+past due a business day is deemed received on the next business day.
+amount or
+$15
+ACH 5 If Automated Clearing House ("ACH") trangferS\pr checks are
+Return or Ni rejected or returned for any reason, or fail dye to insufficient
+Check fondsin mybank ddgount, the tinay charge this fee. Each
+Refund ) atte o\coNekt ¢payment f iddred|a|separate
+Fee |J a gh, so'aiVACH returk or check refund fee will be
+assessed for cachy failed attemp!
+2 or,
+Tauthorize you to collect these fees using ACH transfers initiated by you from my designated bank account if I
+have chosen this method of payment (see Section 6). Any fees you assess are immediately due. I
+acknowledge and agree that the origination fee is part of my loan principal.
+Members of the Armed Forces: Federal lewpyovides important protection to members of the Armed Forces
+and their dependents fefatingyts the extension of consumer crédit. In general, the cost o! sumer credit to a
+member of the Armed Forces ‘and isjor | er- dependentuna ex entage rate of 36
+percent. This rate fniist include, ds applicable ko or sactign/or Actoulat: Tha costs associated with
+credit insurance premiums; fe¢sfor|ancillary prodysts gold in|cpnn¢ction with, it transaction; any
+application fee charsed (othet than certain gpplicdtfon for specified credit ors pr accounts); and
+any participation fee charged (other than certain p eticipay lon fees for a credit card account).
+5. Proceeds. I agree that the proceeds of my loan will be paid via an electronic fund transfer into the
+deposit account I have identified in my loan application, or in such other manner as you determine. I
+acknowledge that the timeliness of crediting proceeds to this account is dependent on the accuracy of the
+information I provide, when I complete all origination activities, and prompt crediting by the financial
+institution that holds my account. You are not responsible for the actions of the financial institution that holds
+my account.
+6. Method of Payment. I agree to pay the principal, periodic interest and any fees on this Note when
+due. You have given me the choice of making my monthly payments by (i) an ACH or other electronic fund
+transfer from my bank account that I have authorized to automatically recur, (ii) by an ACH transfer initiated
+by me each month, or (ii) personal check by regular mail to Upstart Loan Operations, PO Box 1503, San
+Carlos, CA 94070 or any subsequent creditor that I am notified of. If I have completed an ACH bank transfer
+authorization, then you will automatically transfer my first payment in the amount specified in the
+2
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 12 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+|
+
+authorization from my bank account, unless I cancel or modify this payment at least 3 business days before its
+scheduled date by contacting you, as described in Section 14, or your bank. If my ACH bank transfers are
+rejected or returned for any reason, I understand and agree that you may try to debit my account two more
+times. I also agree you may apply the ACH return/check refund fee described in Section 4, subject to
+applicable law, each time an ACH transfer is returned or rejected. I acknowledge that my financial institution
+may also charge a fee in addition to your fee and you are not responsible for any such fees. All written
+communications concerning disputed amounts, including any check or other payment instrument that (i) is
+postdated and accompanied by adequate notice, (ii) indicates that the payment constitutes “payment in full” of
+the amount owed, (iii) is tendered with other conditions or limitations or (iv) is otherwise tendered as full
+satisfaction of a disputed amount, must be marked for special handling and mailed or delivered to us at Upstart
+Loan Operations, PO Box 1503, San Carlos, CA 94070.
+
+7. Waiver of Defenses. Unless I am a “covered borrower” under the Military Lending Act, 10 U.S.C
+
+§ 987, or except as otherwise provided in this Note or as required by applicable law, you are not responsible or
+liable to me for the quality, safety, legality or any other aspect of any property or services purchased with the
+proceeds of my loan. If I have a dispute with any person from whom I have purchased such property or
+services, I agree to settle the dispute directly with that person.
+
+8. Certificati agred that the proceeds of my loan will not be applied (i) in whole drin part to
+postsecondary educational expehses fie>Ltuitio jaized equipment or-supplies;toom and board, or
+other miscellaneous personal expeyises Hy an) studyifig) at a o6 \iversity/vocational school,
+as the term “postsecondary educatjohal expgnses defined ih Regulation A C.F R.|§}1026.46 (b)(3), or
+(ii) for any home pur inante.
+
+9. Default and Remedies. Subject to the limitatiot applicable state law and any right to notice and
+to cure under applicable state law, I will be deemed in default (each, an "Event of Default") of my obligations
+under this Note if I: (i) fail to pay timely any amount due under this Note; (ii) file or have instituted against me
+any bankruptcy or insolvency proceedings or make any assignment for the benefit of creditors; (iii) die; (iv)
+commit fraud or make any material misrepresentation in this Note or in my loan application; or (v) fail to abide
+by the terms of this Neté—Upgn the occurrdfite of an Event of Default, you may exerciseyall remedies
+available to you undef applicable law, including demand that I immediately pay all amounts due under this
+Note. You reserve the right td répért Joan payment /dehinqdefcies Of bO-days a¢ fone to one or more
+consumer reporting agencies in accordance with le law, I acknowledge thes may be reflected in my
+credit report. I agrse\o pay all Costs pf collectin; elinqueht payments, i scluae reasonable attorneys'
+fees, to the greatest exténtsfot prohibited i .
+
+10. Prepayments; Partial Payments; Forbe: ice. I may prepay this Note in full or in part at any time
+without penalty. Any partial prepayment is to be applied against outstanding principal and does not postpone
+the due date of any subsequent monthly installments, unless you otherwise agree in writing. If I prepay this
+Note in part, I agree to continue to make regularly scheduled payments until all amounts due under this Note
+are paid, In the event that I prepay my loan in full prior to its maturity date, any origination fee amount in
+excess of 5% of the loan amount will be refunded to me on a pro-rated basis depending on the remaining term
+of my loan. A partial pre-payment will not result in the refund of any origination fee amount,
+
+Farther, I understand I may request forbearance in accordance with your reasonable procedures and
+requirements, and the decision to grant my request for forbearance shall be solely at your discretion. During
+any period of forbearance, my regularly scheduled payments of principal and interest on my loan may be
+deferred to the extent permitted by applicable law. Except as described above, I understand that I will remain
+responsible for all interest accruing during any period of forbearance. I understand that any periods of
+‘forbearance may increase my monthly payments during my loan term or, in limited cases, may extend my
+
+3
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 13 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+|
+repayment period unless prohibited by applicable law.
+ll. Waivers. Unless I am a “covered borrower” under the Military Lending Act, 10 U.S.C § 987, even if,
+at a time when I am in default, you do not require me to pay immediately in full, you will still have the right to
+do so if I am in default at a later time. Neither your failure to exercise any of your rights, nor your delay in
+enforcing or exercising any of your rights, wil] waive those rights. Furthermore, if you waive any right under
+this Note on one occasion, that waiver will not operate as a waiver as to any other occasion. Subject to
+applicable laws, I waive presentment, notice of dishonor, protest and all other demands and notices in
+connection with the delivery, acceptance, performance or enforcement of this Note.
+12. Assignment. I am not allowed to assign any of my obligations under this Note without your written
+permission. I understand that you do not have to give me permission. J agree that you may assign or transfer
+this Note or any of your rights to another person or entity. You may take these actions without notice or
+consent from me. Any sale or transfer of my Note does not affect my rights and duties under this Note.
+13. Registration. You and I appoint Upstart Network, Inc., (“Upstart”) to act as a non-fiduciary agent.
+Upstart will keep at its offices an electronic register of any transfer, assignment or sale of this Note (the
+“Register”). The names and address of any person entitled to payments on my Note will b oe corded in the
+Register. Any assigpriént, participation or transfer of this Note or any of its rights shall/he registered in the
+Register and only if Upstart recives ¢-signed assignment or-similas agreement-ina fornh leasonably acceptable
+to the Register. Yqu and I agree tha bentficial vm ip\of all Payments Notd as reflected in the
+Register will be conclusive. Upstart\ giye of ge in ownership] of my Note reflected in the
+Register if required by law. Upstalt will 4)40 give mé Aotice if 1 pay by chick and the tlaksfer changes the
+address to which I must make payments. The name of the owpier in the Register shall be available to me upon
+written request to Upstart. This Section is intended to re: in this Note being maintained at all times in
+“registered form” as defined by U.S. Treasury Regulations Section 1.871-14(c) and Sections 163(f), 871(h)
+and 881(c) of the Internal Revenue Code of 1986, as amended, and will be interpreted and applied in a way
+that is consistent with these laws.
+14. —_ Electronic Communications; Notices; Contacting You. When I applied for 240hn from you, I
+expressly agreed ii ronically all communications, agreements, documents, notices, and disclosures
+(collectively, "Communica thaYyolrprovide in CoRReEfian With~his Noté ang Upstart’s servicing of my
+payment obligatio} ote. | All Comamy ea hs given td me by emajlto my registered email
+address or posted dy pstart.com are deemegtotiave been duly; given a es ctive jupon transmission or
+when they were postéd—kagrée that-you (iriclhding any Other owner or servicer OF fhylean}may contact me
+for any lawful reason, including for the collectiot ef amot ints owed to you. No such contact will be deemed
+unsolicited. You may contact me at such addresses Or numbers (including cell phone numbers and landlines)
+as I may provide to you from time to time and you may use any means of communication, including regular
+mail, electronic mail, telephone, text message, or other technology, to reach me. I agree that you may use
+automatic dialing and announcing devices which may play recorded messages. I represent that I have the
+authority to provide this consent because I am either the subscriber of the telephone number(s) or the
+customary user of each of the telephone numbers that I have provided to you who has the authority to provide
+consent. I may contact you at any time to ask that you not contact me using any one or more methods or
+technologies. I acknowledge that communications from you may contain sensitive, confidential, and
+collections-related communications. If my information changes, such as my email address, my mailing
+address or my telephone number, J agree to notify you promptly of the change.
+Ican contact you by logging into www.upstart.com. I may contact you by emailing fw.support@upstart.com,
+by calling (833)-205-5437 during your operating hours 6:00 AM Pacific time to 5:00 PM Pacific time, each
+Monday through Friday that are business days, or by writing via regular mail care of Upstart Loan Operations,
+4
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 14 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+rs
+PO Box 1503, San Carlos, CA 94070.
+15. Credit Inquiries, Loan Information; Inaccurate Information. I authorize you to obtain a credit
+report on me for any legal purpose in connection with this Note, including any update, extension of credit,
+review, or collection of this loan. If I request, you will tell me whether any credit report was requested, and if
+so, the name and address of the credit bureau furnishing the report. If I believe that you have information
+about me that is inaccurate or that you have reported or may report inaccurate information about me to a credit
+bureau, I will notify you of the specific information that I believe is inaccurate by writing to you care of
+Upstart Loan Operations, PO Box 1503, San Carlos, CA 94070. In doing so, I will identify the inaccurate
+information and tell you why I believe it is incorrect. If I have a copy of the credit report that includes the
+inaccurate information, I will send a copy of that report to you as well.
+16. Governing Law. I understand and agree that FinWise is an FDIC-insured institution located in Utah.
+Consequently, the provisions of this Note (except for Section 17) will be governed by federal law and (to the
+extent not preempted by federal law) the laws of the State of Utah, without regard to conflict of law rules,
+except as noted above. Section 17 (Arbitration Agreement) is governed by the Federal Arbitration Act, and not
+by any state law concerning arbitration. If any provision of this Note cannot be enforced, the rest of the
+provisions of this Note wil in effect. No amendment of this Note will be valid unlessinwriting and
+signed by both you ‘fe. Note represents the entire agreement between you and/rhe tegarding my loan.
+17. Complaints; Disputes; Ayipitratig
+NOTICE: IF I co’ Pont px DE! MILI o ENDING ACT, 10 U.S.C.
+§ 987, THE FOLL TRATION RROVISION POES NOTAPRPLY TO ME.
+
+A. Governing Law: 1 acknowledge and agi fat the Note involves interstate commerce, and
+that this arbitration clause will be construed, applied and governed by the Federal Arbitration Act, 9 U.S.C. § 1
+et seq., ("EAA"), as amended. The Arbitrator (defined below) shall apply applicable law and applicable
+statutes of limitation consistent with the FAA and shall honor claims of privilege recognized at law.
+
+B. Dispute: “Dispute” means any action, dispute, claim, or controversy of any kind arising out
+of, in connection with-pFimany way related(@ven indirectly, (the Note or the extension(f credit set forth in
+the Note. For example, “Dispute” includes claims related to: any relationship resulting frpm, or activities
+connected to this Nofe; my applibatiokin eer atiofyT have lided to-yeuk infgfmation dnd disclosures you
+have provided to any priof agreements dee yh and ine; extensidns; renewals; refinancings; payment
+plans; underwriting; Servicing, ¢olléctions; privacy and custamer infprmatior (nd erm|"Dispute" also
+includes: claims undérfedefaf or stateconsunter fission claims-n tertorConifact;tlaims under
+statutes or common law; claims at law or in equi Gfothery ast, present or future claims, counterclaims, cross-
+claims, third-party claims, interpleaders or otherwise; and any claim relating to the interpretation, applicability,
+enforceability or formation of this arbitration clause, including, any claim that all or any part of this arbitration
+clause, except paragraph G below, is void, voidable, or unconscionable.
+
+Cc. Mandatory Arbitration: Unless otherwise stated in this arbitration clause, any "Dispute"
+between the Parties shall, at your or my election or the election of any of our respective heirs, successors,
+assignees or related third parties, including Upstart, any other subsequent holder of my Note, and their
+affiliates, subsidiaries, and parents, (the “Parties"), be resolved by a neutral, binding arbitration, and not by a
+court of law. This procedure includes any Dispute over the interpretation, scope, or validity of this Note, this
+arbitration clause or the arbitrability of any issue, with the sole exception of the Parties' waiver of any right to
+bring a class action or to participate in a class action as provided for under paragraph G below shall be solely
+determined by the appropriate court, if necessary. This arbitration clause applies to the Parties, including their
+respective employees or agents, as to all matters which arise out of or relate to this Note or are in any way
+connected with the extension of credit set forth in this Note, or any resulting transaction or relationship.
+
+5
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 15 (OCR) ---
+ee ed of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+
+D. Facts About Arbitration: In arbitration, a neutral third party (“Arbitrator”) resolves Disputes,
+instead of a judge or jury. I, with you, waive the right to go to court. The Arbitrator will conduct a hearing,
+which is private and less formal than a court trial. Each side will have the opportunity to present some
+evidence to the Arbitrator. The Arbitrator may limit the Parties’ ability to conduct fact-finding prior to the
+hearing, called “discovery.” Other rights that the Parties might have in court might not be available in
+arbitration. Following the hearing, the Arbitrator will issue an award. The Arbitrator’s decision is final, and a
+court may then enforce the award like a court judgment. Courts rarely overturn an Arbitrator’s award.
+
+E. Pre-Arbitration Resolution: Prior to starting arbitration, I can call you at (650) 204-1000 or
+write to you at Upstart Loan Operations, PO Box 1503, San Carlos, CA 94070 to attempt to resolve the
+Dispute. We will try to resolve the Dispute. If you make a written offer (“Settlement Offer”), I may reject it
+and arbitrate. If we do not resolve the Dispute, either party may start arbitration. No party will disclose
+settlement proposals, including a Settlement Offer, to the Arbitrator.
+
+F. Rules and Procedures: Either party may start arbitration by mailing a notice of arbitration,
+even if a lawsuit has been filed. Such notice shall be given by certified mail, return receipt requested. Notice
+to me shall be sent to the email address I provided to you in my loan application, as updated. Notice to you,
+your assignees or related third parties shall be sent to Upstart Loan Operations, PO Box 1503, San Carlos, CA
+94070. The Party initiating ¢ arbitration shall set forth in the notice the nature and factual-basis of the
+Dispute, the names arf cadreSe¢s of all other Parties, the amount involved, and the speciffc iellef requested.
+The responding Party /must mail’a response within45dar id also set forth any-eointer-Disputes. The
+American Arbitratibn|Association (YAAA” sHalf conduct aay arbitration aGgordina\to thib arbitration clause,
+The AAA arbitratidn kules in effed vier) diaim is filed pp “AAA Rul cept jwhere those rules
+conflict with this Arbittatio Cause dc any/of b gtetments with you. I cahget/gopies of the AAA Rules at
+the AAA’s website (wwW.adr.org) or By calling 800-778-7879. You or I may choose to have a hearing, appear
+at any hearing by phone or other electronic means, and/okbe‘represented by counsel.
+
+G. Class Action Waiver: The Parties agree to give up any right they may have to bring a class
+action lawsuit or class arbitration, or to participate in either as a claimant. The Parties agree to give up any
+right to consolidate or join any arbitration proceeding with the arbitration of others. The Parties give up the
+right to serve as a private attorney general pany jurisdiction Bywhich such procedure might be permitted. To
+the extent the Parties“afe petmitted to file sthdll claims under Paragraph K below, the Parties agree that any
+small claim may oflly be broug individual basis.and no-smalt-clain, may.be bropight on a class or
+representative bas(s.| The Partjes|fukther agves th: (ita aor larbitrétor\dbcides this Parhgraph G is void or
+unenforceable, this atbitration/cJause shall he|void And Avithout bffet
+
+H. — Puiitive-DathageAWaiver: (Cri right-to Seck DF tec6 nitive and/or
+exemplary damages in any Dispute. No Arbitrat f shall ve the power or authority to award punitive and/or
+exemplary damages.
+
+I. Fees and Costs: If I request, you shall advance all of the Arbitrator’s fees and expenses, as
+well as all administrative and filing fees, up to an amount of $1000. The Parties shall be responsible for their
+own attorneys’ fees associated with any arbitration, unless otherwise allowed for under applicable substantive
+law and awarded by the Arbitrator. If the Arbitrator awards me funds, I will not have to reimburse any
+arbitration fees and expenses you have advanced. If the Arbitrator does not award me funds, I agree to
+reimburse you for any arbitration fees and expenses you have advanced. Any such reimbursement shall not
+exceed the filings fees and costs I would have incurred had I filed a lawsuit in court.
+
+J. Self-Help: Notwithstanding this arbitration clause, the Parties retain the right to exercise self-
+help remedies and to seek provisional remedies from a court, pending final determination of the Dispute by the
+arbitrator. No Party waives the right to elect arbitration of a Dispute by exercising self-help remedies, filing
+suit, or seeking or obtaining provisional remedies from a court.
+
+6
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 16 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+|
+
+K, Exceptions: The Parties agree that this arbitration clause is not applicable to "small
+claims" meaning those claims that either Party is entitled to file and maintain in an appropriate small claims
+court or any action where the total amount in controversy is no greater than $10,000, including any claims for
+attorney's fees and non-monetary relief. The Parties agree that any appeal from a judgment obtained pursuant
+to this paragraph shall be appealable only by arbitration according to the procedures set forth in this arbitration
+clause.
+
+L. Severability: If itis determined that any paragraph or provision in this arbitration clause is
+illegal, invalid, or unenforceable, such illegality, invalidity or unenforceability shall not affect the other
+paragraphs and provisions of this arbitration clause. The remainder of this arbitration clause shall continue in
+full force and effect as if the severed paragraph or provision had not been included. Notwithstanding this
+severability provision, if a court of competent jurisdiction determines paragraph G to be void, illegal, invalid,
+or unenforceable, the Parties agree that paragraph G above shall not be severed and that this arbitration clause
+shall be void in its entirety.
+
+M. Right to Opt Out: If 1 do not want this arbitration clause to apply, I may reject it by mailing a
+written notice to you that lists my name, address and account number and states that I am opting out of the
+arbitration clause. An opt out notice is only effective if it is signed by me, and the envelope that the opt out
+notice is sent in is postmarked no more than 30 calendar days after the date I sign this No! T opt out of this
+arbitration clause, it wiHnot aff¢ct any other provisions of the Note or my obligations uy(der tht Note. If I do
+not properly opt ouf af set forth ‘aboye-itwwill beyeffective-as-of the-date of thi ie. out of this
+arbitration clause, guch election sh4 only, is) and/Mot to at t, ent or future
+agreements I have With you. y,
+
+FOR ALL DISPUTES-COYERED-BY THIS RROVISION/THE PAR’ ‘REED TO
+WAIVE THEIR RIGHT TO A TRIAL BY JURY, T RIGHT TO PARTICIPATE IN CLASS
+ACTIONS OR CLASS ARBITRATIONS, AND THEIR RIGHT TO SEEK PUNITIVE AND/OR
+EXEMPLARY DAMAGES. EXCEPT FOR DISPUTES AND CLAIMS NOT SUBJECT TO THIS
+PROVISION, ARBITRATION SHALL BE IN PLACE OF ANY CIVIL LITIGATION IN ANY
+COURT AND IN PLACE OF ANY TRIAL BY JURY.
+THE TERMS OF THIS ROVISION AKEECT MY LEGAL RIGHTS. IF IDO UNDERSTAND
+ANY TERMS OF/THIS PROVISION OR THE COST, ADVANTAGES OR DIS. NTAGES OF
+ARBITRATION; i DERST AND © E ‘ORE SIGNING
+THIS NOTE. BY $ fr (IS INOTE,|I At 1G: I 5
+UNDERSTAND A ND REE aro Bi ‘ACH OF INS} COVENANTS
+AND STIPULATIONS-SET FORTH E,
+18. | NO WARRANTIES; LIMITATION ILITY. EXCEPT AS EXPRESSLY SET FORTH
+IN THIS NOTE, I UNDERSTAND YOU HAVE MADE NO REPRESENTATIONS OR WARRANTIES TO
+ME, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A
+PARTICULAR PURPOSE.
+IN NO EVENT WILL YOU BE LIABLE TO ME FOR ANY LOST PROFITS OR SPECIAL, EXEMPLARY,
+CONSEQUENTIAL OR PUNITIVE DAMAGES, EVEN IF ] INFORM YOU OF THE POSSIBILITY OF
+SUCH DAMAGES. FURTHERMORE, I UNDERSTAND YOU MAKE NO REPRESENTATION OR
+WARRANTY TO ME REGARDING THE EFFECT THAT THE NOTE MAY HAVE UPON YOUR
+FOREIGN, FEDERAL, STATE OR LOCAL TAX LIABILITY.
+19. Entire Agreement. The Upstart® application, and loan disclosures are incorporated into this Note by
+reference. This Note represents the entire agreement between FinWise and me.
+20. Miscellaneous. To the greatest extent not prohibited by applicable law, I am liable to you for your
+7
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 17 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+rs
+legal costs if you refer collection of my Joan to a lawyer who is not your salaried employee. These costs may
+include reasonable attorneys’ fees as well as costs and expenses of any legal action. If a law that applies to my
+loan and sets maximum loan charges is finally interpreted so that the interest or other loan charges collected or
+to be collected in connection with my loan exceed the permitted limits then: (a) any such loan charge will be
+reduced by the amount necessary to reduce the charge to the permitted limit; and (b) any sums already
+collected from me that exceeded permitted limits will be refunded to me. You may choose to make this refund
+by reducing the principal I owe under this Note or by making a direct payment to me. No provision of this
+Note may be modified or limited except by a written agreement signed by both you and me. The
+unenforceability of any provision of this Note will not affect the enforceability or validity of any other
+provision of this Note.
+21. State Law Notices. Each of the following notices apply only to the residents of the states indicated.
+For purposes of this section only, “you” means the borrower and “us,” “we,” or “our” means FinWise Bank.
+For California residents: As required by law, you are hereby notified that a negative credit report reflecting
+on your credit record may be submitted to a credit reporting agency if you fail to fulfill the terms of your
+credit obligations.
+For Iowa residents: NQF EGO CONSUMER: 1. Do not sign this paper before yofi/réad it. 2. You
+are entitled to a copy of this paper, 3.You Di e ‘id balance-at an, without penalty
+and may be entitled to receive a i dof u) charges ji accord: vith lay
+Towa Residents only\(on Loang/n agtounts grey $20,000): IMPORTANT;/READ BEFORE
+SIGNING. THE TERMS OF THIS AGRE) SHO) BE READ CARE) Y BECAUSE
+ONLY THOSE TERMS IN WRITING A) 'ORCEABLE. NO OTHER TERMS OR ORAL
+PROMISES NOT CONTAINED IN THIS WRITTEN CONTRACT MAY BE LEGALLY ENFORCED.
+YOU OR I MAY CHANGE THE TERMS OF THIS AGREEMENT ONLY BY ANOTHER WRITTEN
+AGREEMENT.
+For Kansas residents; NOFICE TO CONSUMER: 1.Do not sign this agreement b you read it: 2.
+‘You are entitled to’9/copy of this agreement. 3. You may prepay the unpaid balance at any time
+without penalty. Oy
+For Missouri residgntg: Oral/o neal me? al ! me a |, extend credit
+or to forbear from enfercisig re] nt adr ated Hg promises to-extend or such debt are
+not enforceable. To protect you (borrower(s) {ud us} reditor) from misunderstanding or
+disappointment, any agreements we reach covéring stich matters are contained in this writing, which is
+the complete and exclusive statement of the agreement between us, except as we may later agree in
+writing to modify it.
+For Nebraska residents: A credit agreement must be in writing to be enforceable under Nebraska law. To
+protect you and us from any misunderstandings or disappointments, any contract, promise, undertaking, or
+offer to forebear repayment of money or to make any other financial accommodation in connection with this
+loan of money or grant or extension of credit, or any amendment of, cancellation of, waiver of, or
+substitution for any or all of the terms or provisions of any instrument or document executed in connection
+with this loan of money or grant or extension of credit, must be in writing to be effective.
+For New Hampshire residents: This Loan Agreement provides for reasonable attorneys’ fees to be awarded
+to us in an action against you involving this Loan Agreement. Reasonable attorney's fees will be awarded to
+you if you prevail in any action, suit or proceeding brought by us; or an action brought by you. If you
+8
+The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 18 (OCR) ---
+Copy of the Electronic Original® document managed by the eCore® On Demand (EOD™) Service.
+|
+successfully assert a partial defense or set-off, recoupment or counterclaim to an action brought by us the
+court may withhold from us the entire amount or such portion of the attorney fees as the court considers
+equitable.
+For New Jersey residents: The section headings of the Note are a table of contents and not contract terms.
+Because certain provisions of this Agreement are subject to applicable law, they may be void, unenforceable
+or inapplicable in some jurisdictions. None of these provisions, however, is void, unenforceable or
+inapplicable in New Jersey.
+For Utah residents: As required by Utah law, you are hereby notified that a negative credit report reflecting
+on your credit record may be submitted to a credit reporting agency if you fail to fulfill the terms of your
+credit obligations. This written agreement is a final expression of the agreement between you and us and the
+written agreement may not be contradicted by evidence of any alleged oral agreement.
+* * *
+By signing this Note electronically, I acknowledge that I (i) have read and understand all terms and conditions
+of this Note, (ii) agree t is set forth herein, and (iii) acknowledge receipt of a cor ly filled-in copy
+of this Note. I und \d this\Note is executed in, and loan proceeds are distributed frof, ls
+CAUTION - IT Is wwii ey UGA THE er ORE YOU SIGN
+IT.
+NOTICE TO CUSTOMER: (1) DO NOT SIGN THIS IF ITACONTAINS ANY BLANK SPACES. (2) YOU
+ARE ENTITLED TO AN EXACT COPY O1 AGI INT YOU SIGN. (3) YOU HAVE THE
+RIGHT AT ANY TIME TO PAY IN ADVANCE THE UNPAID BALANCE DUE UNDER THIS
+AGREEMENT.
+Date: 11/29/2022
+Doeisigned by fo) O
+By: | Dani LON aD.
+(Signed BIE \ ‘Afly) })
+Florida documentary Stamp tax requtitted b; fi-be-paid to the Florida Nepal enue. The
+Last Updated: July 5, 2022
+9
+‘The original document is owned by Crown Asset Management, LLC with Upstart Network Inc as Master Servicer and this copy was created on Aug 27, 2024 08:04:59 AM.
+
+--- PAGE 19 (OCR) ---
+Department of Defense Manpower Data Center Resuts as of Aug-14-2025 11:34:27 AM EDT
+SCRA 5.25,
+stn
+Seales ie
+Or
+ei
+Bye ee 4 Status Report
+ey Pursuant to Servicemembers Civil Relief Act
+SSN: XXX-XX-5658
+Birth Date:
+Last Name: PETERSON
+First Name: DANIEL
+Middle Name:
+Status As Of: Aug-14-2025
+Certificate ID: | KPJMYDH5DNZCK2B
+a
+a a
+a 1
+[____ Order Woinenon State | "Ont NotifeatonndDate [Sats Seen Component |
+aS A
+Upon searching the data banks of the Department of Defense Manpower Data Center, based on the information that you provided, the above is the status of
+the individual on the active duty status date as to all branches of the Uniformed Services (Army, Navy, Marine Corps, Air Force, Space Force, NOAA, Public
+Health, and Coast Guard). This status includes information on a Servicemember or his/her unit receiving notification of future orders to report for Active Duty.
+Sam Yousefzadeh, Director
+Department of Defense - Manpower Data Center
+4800 Mark Center Drive, Suite 04£25
+Alexandria, VA 22350
+
+--- PAGE 20 (OCR) ---
+The Defense Manpower Data Center (DMDC) is an organization of the Department of Defense (DoD) that maintains the Defense Enrollment and Eligibility
+Reporting System (DEERS) database which is the official source of data on eligibility for military medical care and other eligibility systems.
+
+The DoD strongly supports the enforcement of the Servicemembers Civil Relief Act (60 USC App. § 3901 et seq, as amended) (SCRA) (formerly known as
+the Soldiers’ and Sailors’ Civil Relief Act of 1940). DMDC has issued hundreds of thousands of "does not possess any information indicating that the
+individual is currently on active duty" responses, and has experienced only a small error rate. In the event the individual referenced above, or any family
+member, friend, or representative asserts in any manner that the individual was on active duty for the active duty status date, or is otherwise entitled to the
+protections of the SCRA, you are strongly encouraged to obtain further verification of the person's status by contacting that person's Service. Service contact
+information can be found on the SCRA website's FAQ page (Q35) via this URL: https://scra.dmdc.osd.mil/scra/#/faqs. If you have evidence the person
+‘was on active duty for the active duty status date and you fail to obtain this additional Service verification, punitive provisions of the SCRA may be invoked
+against you. See 50 USC App. § 3921(c).
+
+This response reflects the following information: (1) The individual's Active Duty status on the Active Duty Status Date (2) Whether the individual left Active
+Duty status within 367 days preceding the Active Duty Status Date (3) Whether the individual or his/her unit received early notification to report for active
+duty on the Active Duty Status Date.
+
+More information on "Active Duty Status"
+
+Active duty status as reported in this certificate is defined in accordance with 10 USC § 101(d) (1). Prior to 2010 only some of the active duty periods less
+than 30 consecutive days in length were available. In the case of a member of the National Guard, this includes service under a call to active service
+authorized by the President or the Secretary of Defense under 32 USC § 502(f) for purposes of responding to a national emergency declared by the
+President and supported by Federal funds. Alll Active Guard Reserve (AGR) members must be assigned against an authorized mobilization position in the
+unit they support. This includes Navy Training and Administration of the Reserves (TARs), Marine Corps Active Reserve (ARs) and Coast Guard Reserve
+Program Administrator (RPAs). Active Duty status also applies to a Uniformed Service member who is an active duty commissioned officer of the U.S.
+Public Health Service or the National Oceanic and Atmospheric Administration (NOAA Commissioned Corps).
+
+Coverage Under the SCRA is Broader in Some Cases
+
+Coverage under the SCRA is broader in some cases and includes some categories of persons on active duty for purposes of the SCRA who would not be
+reported as on Active Duty under this certificate. SCRA protections are for Titie 10 and Title 14 active duty records for all the Uniformed Services periods.
+Title 32 periods of Active Duty are not covered by SCRA, as defined in accordance with 10 USC § 101(4)(1).
+
+Many times orders are amended to extend the period of active duty, which would extend SCRA protections. Persons seeking to rely on this website
+certification should check to make sure the orders on which SCRA protections are based have not been amended to extend the inclusive dates of service.
+Furthermore, some protections of the SCRA may extend to persons who have received orders to report for active duty or to be inducted, but who have not
+actually begun active duty or actually reported for induction. The Last Date on Active Duty entry is important because a number of protections of the SCRA
+extend beyond the last dates of active duty.
+
+Those who could rely on this certificate are urged to seek qualified legal counsel to ensure that ail rights guaranteed to Service members under the SCRA
+are protected
+
+WARNING: This certificate was provided based on a last name, SSN/date of birth, and active duty status date provided by the requester. Providing
+erroneous information will cause an erroneous certificate to be provided.

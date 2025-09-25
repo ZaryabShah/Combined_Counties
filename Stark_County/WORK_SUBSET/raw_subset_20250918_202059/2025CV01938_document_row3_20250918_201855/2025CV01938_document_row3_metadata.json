@@ -1,0 +1,40 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01938\\2025CV01938_document_row3.pdf",
+  "pdf_filename": "2025CV01938_document_row3.pdf",
+  "file_size": 46553,
+  "extraction_timestamp": "2025-09-18T20:18:54.466731",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 1,
+  "total_characters": 3883,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "STRANGE CANO\n0) vA COR\nSTARK COUNTY COMMON PLEAS COURT Les 5) ‘ OHIO >\nCIVIL DESIGNATION FORM EP ~ . rT\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTIRETYS Py\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALL & 37\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. :\nCASE NUMBER 9025CV01938\nnaam Sof, (onl, NA |\nDEFENDANT Vi C Aa e\\ Al yeh ey i\nHas this case been previously filed and dismissed? ___Yes tee Ifyes, list case no. and i\njudge i\nList all related pending case(s) including case number and judge. :\nCIVIL CATEGORIES: PLACE (X) IN ONE CATEGORY ONLY '\n{} A. Professional Tort {} E. Foreclosure :\n{} Medical Malpractice i\n{ } Dental Malpractice |\n{} Optometric Malpractice {} F. Administrative Appeal i\n{ }Chiropractic Malpractice i\n{} Legal Malpractice { } G. Complex Litigation Classification Requested . i\n{ } Other Malpractice i\n{ } B. Product Liability\not HL tren Civil\n{} C. Other Tort {vf Contract Case\n{} Personal Injury {} Miscellaneous Civil\n{ } Personal Injury- Auto {} Real Property :\n{ } Miscellaneous { } Consumer Sales Practices Act\n{} Credit Card Case\n{} D. Workers Compensation i\nBrief Factual St %\nrenaisemme: Long, Qqccannny\nDescription of damages including al special damages to date: 4, (p , S00 Q Y, p lug CoSSS\nDo you think this case should be referred to the Court Mediation Program at this time? __ Yes. Ne\nReasons: :\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)?___ Yes. VA i\nnal :\nShevara (aw G youp A IC ¥ > Kimberly A. Klemenok\nFirm Name (Print or hip Attorney of Record (Print or Type) :\n96 PKS. achedewmt “WE Kinberty A. Kbunanok\nAddress t . Signature i\nDY E-SI4-12 OC 0069046\n‘elephone Attorney Registration Number\nREV. 9/09\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\nSTRANGE CANO\n0) vA COR\nSTARK COUNTY COMMON PLEAS COURT Les 5) ‘ OHIO >\nCIVIL DESIGNATION FORM EP ~ . rT\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTIRETYS Py\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALL & 37\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. :\nCASE NUMBER 9025CV01938\nnaam Sof, (onl, NA |\nDEFENDANT Vi C Aa e\\ Al yeh ey i\nHas this case been previously filed and dismissed? ___Yes tee Ifyes, list case no. and i\njudge i\nList all related pending case(s) including case number and judge. :\nCIVIL CATEGORIES: PLACE (X) IN ONE CATEGORY ONLY '\n{} A. Professional Tort {} E. Foreclosure :\n{} Medical Malpractice i\n{ } Dental Malpractice |\n{} Optometric Malpractice {} F. Administrative Appeal i\n{ }Chiropractic Malpractice i\n{} Legal Malpractice { } G. Complex Litigation Classification Requested . i\n{ } Other Malpractice i\n{ } B. Product Liability\not HL tren Civil\n{} C. Other Tort {vf Contract Case\n{} Personal Injury {} Miscellaneous Civil\n{ } Personal Injury- Auto {} Real Property :\n{ } Miscellaneous { } Consumer Sales Practices Act\n{} Credit Card Case\n{} D. Workers Compensation i\nBrief Factual St %\nrenaisemme: Long, Qqccannny\nDescription of damages including al special damages to date: 4, (p , S00 Q Y, p lug CoSSS\nDo you think this case should be referred to the Court Mediation Program at this time? __ Yes. Ne\nReasons: :\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)?___ Yes. VA i\nnal :\nShevara (aw G youp A IC ¥ > Kimberly A. Klemenok\nFirm Name (Print or hip Attorney of Record (Print or Type) :\n96 PKS. achedewmt “WE Kinberty A. Kbunanok\nAddress t . Signature i\nDY E-SI4-12 OC 0069046\n‘elephone Attorney Registration Number\nREV. 9/09\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[3883 characters - see 2025CV01938_document_row3_raw_text.txt]",
+  "best_extraction": "ocr"
+}

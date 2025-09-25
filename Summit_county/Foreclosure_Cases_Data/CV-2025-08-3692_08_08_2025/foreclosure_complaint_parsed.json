@@ -1,0 +1,39 @@
+{
+  "case_number": "2025-08-3692",
+  "filing_date": null,
+  "case_type": "PERSONAL_INJURY",
+  "court": "THE COURT OF COMMON PLEAS SUMMIT COUNTY, OHIO",
+  "county": "SUMMIT",
+  "plaintiff": null,
+  "primary_defendant": "Samuel Herring",
+  "all_defendants": [
+    "Samuel Herring"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": null,
+  "judgment_amount": "THREE HUNDRED THOUSAND DOLLARS",
+  "attorneys": [],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T01:12:24.780530",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3692_08_08_2025\\vola00000046000022D7_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "MEDIUM",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [],
+  "relief_requested": [
+    "pay the $325 dollars required to file this civil lawsuit",
+    "jail him the same amount of time; equal to my time spent recovering from the injuries he inflicted upon me",
+    "THREE HUNDRED THOUSAND DOLLARS for my pain and suffering"
+  ],
+  "exhibits": []
+}

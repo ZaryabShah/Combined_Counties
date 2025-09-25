@@ -1,0 +1,1280 @@
+METHOD: OCR
+==================================================
+
+NE Se AOURIS
+CLERKO! COL :
+FARK COUNT, O81
+IN THE COURT OF COMMORyPEIEAS2 AHO: "
+STARK COUNTY, OHIO
+STATE OF OHIO, ex rel. CASE NO. 0 ie
+ATTORNEY GENERAL JUDGE
+Environmental Enforcement Section Hartnett
+30 East Broad Street, 25th Floor
+Columbus, Ohio 43215-3400
+Plaintiff, COMPLAINT
+FOR INJUNCTIVE RELIEF
+AND CIVIL PENALTIES
+v.
+D&E CONTRACTING LLC
+c/o Demarkus Williams, Statutory Agent
+3383 Beachwood Ave,
+Cleveland Heights, Ohio 44118
+and
+DEMARKUS WILLIAMS .
+3383 Beachwood Ave,
+Cleveland Heights, Ohio 44118
+Defendants.
+NATURE OF THE ACTION
+Defendants D&E Contracting, LLC (asbestos hazard abatement contractor) and
+Demarkus Willliams (asbestos hazard abatement specialist) failed to follow safe procedures and
+regulatory requirements governing the removal, handling, and disposal of asbestos-containing
+material at a vacant house, intended to be used for fire training purposes, located at 10450
+Middlebranch Ave NE, Hartville, Stark County, Ohio 44632. Even though Defendants certified
+that the House was ready for fire training activities by claiming that they removed asbestos
+1
+
+containing material, an inspection by the Canton City Health Department revealed significant
+amount of friable asbestos—containing material remaining in the house. ,
+
+Defendants endangered the environment and the health and safety of the citizens of Stark
+County and the State of Ohio. Accordingly, the Plaintiff, the State of Ohio (“State”), on relation
+of the Attorney General Dave Yost and at the written request of the Director of Ohio
+Environmental Protection Agency (“Director”), files this action to enforce Revised Code Chapter
+3704 and 3710, and the rules adopted thereunder. Specifically, the Plaintiff alleges as follows:
+
+GENERAL ALLEGATIONS
+
+1. Asbestos is a known carcinogen and can cause irreversible and progressive
+damage to the lungs of those exposed. :
+
+2. Asbestos was commonly used as building material until the 1970s and continued
+to be used in some applications thereafter, and as a result, buildings often have components that
+contain asbestos.
+
+3. Ohio’s asbestos rules in Adm.Code 3745-20 regulate all activity that might
+disturb asbestos in any regulated building, from planning renovation or demolition activity
+through execution and final disposal of regulated asbestos-containing material.
+
+4. Adm.Code 3745-22 regulates asbestos hazard abatement activities and projects
+conducted by asbestos hazard abatement specialists and asbestos hazard abatement contractors.
+
+5. As described in more detail below, the regulations require all asbestos hazard
+abatement contractors and specialists to comply with certain requirements while engaging in any
+asbestos hazard abatement activity or project as defined in Adm.Code 3745-22-01.
+
+6. The regulations also require proper removal, lowering, handling, and packaging
+of asbestos—containing materials from regulated facilities.
+
+2
+
+7. The Division of Air Pollution Control of the Canton City Public Health (“Canton
+Air’) is Ohio Environmental Protection Agency’s (“Ohio EPA”) contractual representative in
+Stark County for administering Ohio’s asbestos emission control rules under Adm.Code Chs.
+3745-20 and 3745-22.
+
+Defendants
+
+8. Defendant D&E Contracting LLC (“D&E Contracting”) is a company registered
+with the Ohio Secretary of State whose principal business address is 3383 Beachwood Avenue,
+Cleveland Heights, Ohio 44118.
+
+9. Defendant Demarkus Williams (“Mr. Williams”) is an individual having a
+residential address of 3383 Beachwood Avenue, Cleveland Heights, Ohio 44118, and, on
+information and belief, is believed to be the owner of D&E Contracting.
+
+10. Each defendant is a “person” as defined in R.C. 1.59(C), 3704.01(O), and
+3710.01(K).
+
+11. Each defendant is an “owner or operator” under Adm.Code 3745-20-01(O)(3)(a).
+
+12. D&E Contracting is a business entity as defined in R.C. 3710.01(G) and
+Adm.Code 3745-22-01(B).
+
+13. An asbestos hazard abatement contractor is a business entity that engages in or
+intends to engage in asbestos hazard abatement projects. An asbestos hazard abatement
+contractor must hold a license issued by Ohio EPA. Adm.Code 3745-22-02.
+
+14. D&E Contracting is an asbestos hazard abatement contractor as defined in
+Adm.Code 3745-22-01(A)(5).
+
+15. | Adm.Code 3745-22-04(C)(1) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to comply with Adm.Code Ch. 3745-20.
+
+3
+
+16. An asbestos hazard abatement specialist is a person responsible for the oversight
+or supervision of asbestos hazard abatement activities. Asbestos hazard abatement specialists
+must hold a certification issued by Ohio EPA. Adm.Code 3745-22-02.
+
+17. Mr. Williams is a certified asbestos hazard abatement specialist as -defined in
+Adm.Code 3745-22-01(A)(8).
+
+18. Adm.Code 3745-22-05(C)(1) requires an asbestos hazard abatement specialist
+engaging in any asbestos hazard abatement activity to conduct each activity in compliance with
+the methods established by Adm.Code 3745-20.
+
+Facts Giving Rise to This Action
+
+19. During all relevant times, Neal Sternberg owned a vacant residential house
+located at 10450 Middlebranch Ave NE, Hartville, Stark County, Ohio 44632 (the “House”).
+
+20. Mr. Sternberg intended to allow the building to be burned as a training exercise
+by the Hartville Fire Department.
+
+21. The base plaster in the House contained 5% chrysotile asbestos, and the drywall
+joint compound contained 3-5% chrysotile asbestos. Both the base plaster and the drywall joint
+compound contained regulated amounts of “asbestos” as defined in Adm.Code 3745-20-01(A)(4)
+and 3745-22-01(A)(2).
+
+22. Mr. Stemberg hired D&E Contracting to perform an asbestos hazard abatement
+project at the House.
+
+23. D&E Contracting employed Mr. Williams as its asbestos hazard abatement ,
+specialist in carrying out the asbestos hazard abatement project at the House.
+
+4
+
+24. The activities at the House constituted “asbestos hazard abatement activity” as
+defined in Adm.Code 3745-22-01(A)(3) and an “asbestos hazard abatement project” as defined
+in Adm.Code 3745-22-01(A)(6). :
+
+25. Because asbestos is a hazardous air pollutant, contracts for performance of
+asbestos hazard abatement projects must contain certain terms required by Adm.Code 3745-22-
+ll.
+
+26. D&E Contracting’s contract with Mr. Sternberg failed to contain all terms
+required by Adm.Code 3745-22-11.
+
+27. Adm.Code 3745-20-03 requires any asbestos hazard abatement contractor to
+submit a notification to Ohio EPA with all required information in advance of beginning an
+asbestos hazard abatement project.
+
+28. Mr. Williams, on April 3, 2024, submitted an Ohio EPA Notification of
+Demolition and Renovation/Abatement Form, indicating that D&E Contracting would be
+performing asbestos abatement at the House from April 18, 2024, through April 24, 2024.
+
+29. That notification, however, did not contain the complete and accurate information
+required by Adm.Code 3745-20-03.
+
+30. In a letter to Mr. Sternberg dated April 29, 2024, D&E Contracting certified that
+all asbestos containing plaster materials were removed and cleaned up inside the House. It was
+also certified that “[a]ll [asbestos containing material] activities were conducted in accordance
+with the requirement governing this removal work.”
+
+31. In fact, Defendants failed to fully abate the asbestos-containing materials within
+the House.
+
+5
+
+32. Photos | and 2 show significant quantities of friable asbestos-containing material
+remaining in the House after D&E Contracting assured Mr. Sternberg all asbestos containing
+plaster materials were removed. ‘
+
+wee ee ee my
+a SSS j : f"
+. Rae i: “4. é i;
+Kel = i eee he
+2 EB aN on “oaaeeg ing
+Se Sng REN Dea re | Ven, eee ;
+Comat Oe ORE hag |
+a 3 a eR " gd OS, eg Ro!
+Photo 1: Drywall asbestos containing material Photo 2: Plaster debris in a closet, concealed behind
+and plaster debris taped poly sheets
+
+33. After becoming aware of the Defendants’ failure to fully abate the asbestos at the
+House, Canton Air and Ohio EPA requested that Defendants return to the House to re-contain
+and complete the deficient asbestos hazard abatement project.
+
+34, In addition, Canton Air and Ohio EPA instructed Defendants to revise the
+inaccurate project Notification Form to include complete and accurate information.
+
+35. Defendants sent a new Notification Form on July 18, 2024, but the form and
+revisions again contained missing and/or inaccurate information.
+
+6
+
+36. Ultimately, Defendants failed to complete the asbestos abatement project, and
+upon information and belief the House was demolished on or around December 13, 2024, by
+another contractor retained by the property owner.
+
+Enforcement Authority
+
+37. Revised Code 3704.05(G) states that no person shall violate any order, rule, or
+determination of the Director issued, adopted, or made under R.C. Ch. 3704.
+
+38. All rules referenced in this Complaint were adopted by the Director under R.C.
+Chs. 3704 or 3710 and were authorized by R.C.3704.03 or R.C. 3710.02. .
+
+39. Pursuant to R.C. 3704.06(A) and R.C. 3710.14, the Attorney General, upon
+request of the Director of Ohio EPA, has authority to bring an action for an injunction and civil
+penalties against any person who violates rules adopted pursuant to R.C. Chs. 3704 and 3710 and
+the statutes contained in those chapters.
+
+Jurisdiction and Venue
+40. This Court has jurisdiction over the subject matter of this action, personal
+_jurisdiction over Defendants, and authority to grant the relief requested pursuant to R.C. 3704.06.
+
+41. | Venue is proper in the Stark County Court of Common Pleas pursuant to
+Civ.R.3(C).
+
+42. Pursuant to Civ. R. 8(A), the State informs the Court that the amount sought is in
+excess of twenty-five thousand dollars ($25,000.00).
+
+43. The allegations contained in the preceding paragraphs are incorporated into each
+Count of this Complaint as if fully restated therein.
+
+. 7
+
+CLAIMS FOR RELIEF
+COUNT ONE
+Failure to Submit an Accurate and Complete Notification
+Before Asbestos Abatement Work
+
+44.  Adm.Code 3745-20-03(A)(4) requires each owner or operator to include in the
+required notification, among other things, the quantity of regulated asbestos-containing material
+to be removed from the facility, scheduled starting and completion dates of asbestos removal
+work and a certification that at least one person trained as required by Adm.Code 3745-20-
+04(B) will supervise the work.
+
+45. The April 3, 2024 Notification Form and following two revisions to that form for
+the asbestos hazard abatement project conducted on or around April 18, 2024 failed to list the
+quantity of regulated asbestos containing drywall, correct work dates and work hours, and/or the
+correct name for onsite asbestos hazard abatement specialist.
+
+46. The July 18, 2024 Notification Form and following four revisions to that form for
+the completion of the unfinished asbestos removal project failed to list the correct work dates and
+hours and/or the correct quantity of asbestos—containing material.
+
+47. The acts or omissions alleged in this count constitute violations of R.C.
+3704.05(G) and Adm.Code 3745-20-03(A)(4) for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3704.06(B) and, and for which Defendants D&E and Demarkus Williams are
+jointly and severally liable to the State of Ohio for civil penalties of up to twenty-five thousand
+dollars ($25,000.00) for each day of each violation, pursuant to R.C. 3704.06(C).
+
+COUNT TWO
+8
+
+Failure to Properly Remove Regulated
+Asbestos-Containing Materials Before Burning
+
+48. Adm.Code 3745-20-04(E) provides that “[i]f a facility is demolished by
+intentional burning, or if demolition debris is to be burned, all regulated asbestos-containing
+material including category I and category II nonfriable asbestos-containing material shall be
+removed in accordance with Adm.Code 3745-20 before burning.
+
+49. Starting on or about April 18, 2024, until the demolishment of the House by
+another contractor on or about December 13, 2024, Defendants failed to remove all regulated
+asbestos-containing material from the House, which prevented its burning for fire training
+purposes.
+
+50. The acts or omissions alleged in this count constitute violations of R.C.
+3704.05(G) and Adm.Code 3745-20-04(E), for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3704.06(B), and for which Defendants D&E and Demarkus Williams are jointly
+
+. and severally liable to the State of Ohio for civil penalties of up to twenty-five thousand dollars
+($25,000.00) for each day of each violation, pursuant to R.C. 3704.06(C).
+COUNT THREE
+Failure to Properly Handle and Package Asbestos-Containing Materials
+
+51. | Adm.Code 3745-20-05(B)(1)(c) provides that each owner and operator shall seal
+all the asbestos-containing waste material “in durable leak- tight containers or wrapping,” after
+wetting and while materials remain wet.
+
+52. | Adm.Code 3745-20-01(A)(5) defines “‘asbestos-containing waste materials” as
+“waste that contains commercial asbestos and is generated by a source subject to the provisions
+of this chapter.”
+
+9
+
+53. During the June 18, 2024 inspection Canton Air identified “asbestos-containing .
+: waste material” in the House as that term is defined in Adm.Code 3745-20-01(A)(5).
+
+54, Starting on or about April 18, 2024, until the demolishment of the House on or
+about December 13, 2024, Defendants failed to ensure that the asbestos-containing waste
+materials from the House were properly wetted and sealed in durable leak-tight containers or
+rapping. ,
+
+55. Instead, asbestos containing waste material that is neither wetted nor bagged
+remained in the House until the demolishment of the House by another contractor.
+
+56. The acts or omissions alleged in this count constitute violations of R.C.
+3704.05(G) and Adm.Code 3745-20-05(B)(1)(c) for which Plaintiff is entitled to injunctive relief
+
+~ pursuant to R.C. 3704.06(B), and for which Defendants D&E and Demarkus Williams are liable
+to the State of Ohio for civil penalties of up to twenty-five thousand dollars ($25,000.00) for
+each day of each violation, pursuant to R.C. 3704.06(C).
+COUNT FOUR
+Failure to Deposit Asbestos-Containing Waste Material as soon as
+Practical at an Approved Waste Disposal Site
+
+57. | Adm.Code 3745-20-05(A) requires, in part, all asbestos-containing waste material
+shall be deposited as soon as is practical at an approved waste disposal site as identified in the
+Rule.
+
+. 58. On or about September 17, 2024, Mr. Williams submitted one waste shipment
+record: to Canton Air showing that 40 cubic yards of asbestos containing waste material was
+disposed of on September 5, 2024. Mr. Williams stated that the waste was removed from the
+
+10
+
+House on April 24, 2024; however, the waste shipment record was not signed by Defendants
+until September 4, 2024.
+
+59. From at least April 24, 2024 to September 4, 2024, Defendants did not deposit
+ACWM as soon as practicable at any of the waste disposal sites identified in Adm.Code 3745-
+20-05(A).
+
+60. The acts or omissions alleged in this Count constitute a violation of R.C.
+3704.05(G) and Adm.Code 3745-20-05(A), for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3704.06(B), and for which Defendants D&E and Demarkus Williams are liable
+to the State of Ohio for civil penalties of up to twenty-five thousand dollars ($25,000.00) for
+each day of each violation, pursuant to R.C. 3704.06(C).
+
+COUNT FIVE
+
+Failure to Conduct Asbestos Hazard Abatement Project in Compliance with
+Procedures and Methods Established by Asbestos Emission Control Rules and Regulations
+
+61. | Adm.Code 3745-22-04(C)(1) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to “{c]onduct each project in compliance with
+the decontamination procedures, project containment procedures, and asbestos fiber containment
+methods established by Chapter 3745-20 of the Administrative Code ....”
+
+62. From at least April 18, 2024 until the demolishment of the House on or about
+December 13, 2024, Defendant D&E Contracting failed to comply with the procedures and
+methods established in Adm.Code 3745-20 by, among other things, failing to submit an accurate
+and complete notification for the asbestos abatement project as required by Adm.Code 3745-20-
+04(E), and Adm.Code 3745-20-04(A)(4).
+
+11
+
+63. The acts or omissions alleged in this Count constitute a violation of R.C. ,
+3710.08(A) and Adm.Code 3745-22-04(C)(1), for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3710.14(B), and for which Defendant D&E is liable to the State of Ohio for
+civil penalties of up to five thousand dollars (5,000.00) for each day of each violation, including
+each day of violation subsequent to the filing of this Complaint, pursuant to R.C. 3710.14(C) and
+().
+
+COUNT SIX
+Failure to Perform and Complete Asbestos Hazard Abatement Project, Report or Other
+Works Accurately, Truthfully and Competently
+
+64. | Adm.Code 3745-22-04(C)(3) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to “[a]ccurately, truthfully and competently
+perform and complete asbestos hazard abatement projects, reports, inspections and any other
+work performed as an asbestos abatement contractor.”
+
+65. From at least April 18, 2024, until the demolishment of the House on or about
+December 13, 2024, Defendant D&E Contracting failed to accurately, truthfully and competently
+perform and complete the asbestos hazard abatement project at the House.
+
+66. The acts or omissions alleged in this Count constitute a violation of R.C.
+3710.08(A) and Adm.Code 3745-22-04(C)(3) and, for which Plaintiff is entitled to injunctive
+relief pursuant to R.C. 3710.14(B), and for which Defendant D&E is liable to the State of Ohio
+for civil penalties of up to five thousand dollars (5,000.00) for each day of each violation,
+
+. including each day of violation subsequent to the filing of this Complaint, pursuant to R.C.
+3710.14(C) and (D).
+: 12
+
+COUNT SEVEN
+Failure to Include Required Information in the Notification Form
+
+67. | Adm.Code 3745-22-04(C)(4) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to send a notification including, among other
+things, the estimate of asbestos-containing material to be removed and type of asbestos material,
+abatement and completion dates, hours of operation and days of the week, and name and
+certification number of the asbestos hazard abatement specialist in charge of project.
+
+68. Adm.Code 3745-22-04(C)(5) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to notify the director in writing “as soon as
+possible but no later than one working day following the discovery of any change in an asbestos
+hazard abatement project notification that would render the information in the notification no
+longer accurate.”
+
+69. The April 3, 2024 Notification Form and following two revisions lack the
+quantity of asbestos containing drywall, correct work dates, days of the week, work hours and
+the correct name of the asbestos abatement specialist in charge of project.
+
+70. The July 18, 2024 Notification Form and following four revisions to that form for
+the completion of the unfinished asbestos removal project contained incorrect work dates and
+hours.
+
+71. The acts or omissions alleged in this Count constitute a violation of R.C.
+3710.08(A), Adm.Code 3745-22-04(C)(4) and Adm.Code 3745-22-04(C)(5), for which Plaintiff
+is entitled to injunctive relief pursuant to R.C. 3710.14(B), and for which Defendant D&E is
+liable to the State of Ohio for civil penalties of up to five thousand dollars (5,000.00) for each
+
+13,
+
+day of each violation, including each day of violation subsequent to the filing of this Complaint,
+pursuant to R.C. 3710.14(C) and (D).
+, COUNT EIGHT
+Failure to maintain records
+
+72. RC. 3710.09 requires each asbestos hazard abatement contractor, as a means of
+protecting the public health, to “maintain records of all asbestos hazard abatement projects which
+the contractor performs and make these records available to the director of environmental
+protection upon request. R.C. 3710.09(A)
+
+73. | Adm.Code 3745-22-04(C)(7) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to maintain records of, including but not
+limited to, the name, last four digits of the social security number, and address of the person who
+supervised the asbestos hazard abatement project, the amount of asbestos—containing material
+that was removed, and the starting and completion dates of asbestos hazard abatement project.
+
+74. During the June 18, 2024 inspection, Canton Air requested that Defendant D&E
+produce waste shipment records for any regulated asbestos containing material already removed
+from the House, but Defendant failed to submit such records until September 17, 2024.
+
+75. In addition, starting from on or around April 18, 2024 until April 24, 2024,
+Defendant D&E failed to produce individual fit test record, physician written opinion, and
+asbestos training paperwork that was required under Adm.Code 3745-22-05(C).
+
+76. The acts or omissions alleged in this Count constitute a violation of R.C. 3710.09
+and Adm.Code 3745-22-04(C)(7), for which Plaintiff is entitled to injunctive relief pursuant to
+RC. 3710.14(B), and for which Defendant D&E is liable to the State of Ohio for civil penalties
+
+14
+
+of up to five thousand dollars (5,000.00) for each day of each violation, including each day of
+violation subsequent to the filing of this Complaint, pursuant to R.C. 3710.14(C) and (D).
+COUNT NINE
+Failure to Operate in Strict Accordance with the Approved License
+
+77. Adm.Code 3745-22-04(C)(8) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to “[o]perate in strict accordance with the
+approved license, particularly those portions of the application pertaining to work practices and
+employee protection practices.”
+
+78. Starting from on or around April 18, 2024 until the demolishment of the House,
+Defendant D&E Contracting failed to remove all asbestos containing material from the House
+even though Defendant certified in writing that all asbestos containing material was removed.
+
+79. The project agreement with the owner lacked in detail information regarding
+whether or not a contained work site would be established and a requirement that all asbestos
+abatement activities be done in accordance with applicable rules and regulations.
+
+80. Notification forms lacked the correct quantity of asbestos—containing material,
+correct work dates and hours and correct name of the asbestos hazard abatement specialist.
+
+81. The acts or omissions alleged in this Count constitute a violation of R.C.
+3710.08(A) and Adm.Code 3745-22-04(C)(8) for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3710.14(B), and for which Defendant D&E is liable to the State of Ohio for
+civil penalties of up to five thousand dollars (5,000.00) for each day of each violation, including
+each day of violation subsequent to the filing of this Complaint, pursuant to R.C. 3710.14(C) and
+
+: (D).
+15 :
+
+COUNT TEN
+Failure to Conduct Asbestos Abatement Activity in Compliance with the
+Procedures and Methods Established by the Rules
+
+82. Adm.Code 3745-22-05(C)(1) requires ‘an asbestos hazard abatement specialist
+engaging in any asbestos hazard abatement activity to conduct each activity in compliance with
+the procedures and methods established by the rules and regulations.
+
+83. ; Starting from on or around April 18, 2024 until the demolishment of the House on
+or about December 13, 2024, Defendant Mr. Wilson failed to comply with the procedures and
+methods established by Adm.Code 3745-20, including but not limited to, proper removal of
+asbestos-containing materials before burning, proper handling, packaging and disposal of
+asbestos-containing waste materials, and limiting the spread of asbestos after'removal.
+
+84. The acts or omissions alleged in this Count constitute a violation of R.C.
+3710.08(C) and Adm.Code 3745-22-05(C)(1), for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3710.14(B), and for which Defendant Demarkus Williams is liable to the State .
+of Ohio for civil penalties of up to five thousand dollars (5,000.00) for each day of each
+violation, including each day of violation subsequent to the filing of this Complaint, pursuant to
+R.C. 3710.14(C) and (D).
+
+16
+
+COUNT ELEVEN
+Failure to Accurately, Truthfully, and Competently Perform and
+Complete Asbestos Hazard Abatement Activities
+
+85.  Adm.Code 3745-22-05(D)(1) requires an asbestos hazard abatement specialist
+engaging in any asbestos hazard abatement activity to “[a]ccurately, truthfully and competently
+perform and complete asbestos hazard abatement activities, reports, records, and any other
+professional work performed by the asbestos hazard abatement specialist in that capacity.”
+
+86. Starting from on or around April 18, 2024, until the demolishment of the House
+on or about December 13, 2024, Defendant Williams failed to accurately, truthfully and
+competently perform and complete asbestos hazard abatement activity at the House.
+
+87. Indeed, even though it was certified that all asbestos—containing materials were
+removed from the House, Canton Air revealed that this was a false certification, and the House
+contained large amounts of remaining asbestos—containing materials.
+
+88. Starting from on or around July 18, 2024 until the demolishment of the House on
+or about December 13, 2024, Defendant Williams failed to return to the House to complete the
+unfinished asbestos hazard abatement project.
+
+89. The acts or omissions alleged in this Count constitute a violation of R.C.
+3710.08(C) and Ohio Adm.Code 3745-22-05(D)(1), for which Plaintiff is entitled to injunctive
+relief pursuant to R.C. 3710.14(B), and for which Defendant Demarkus Williams is liable to the
+State of Ohio for civil penalties of up to five thousand dollars (5,000.00) for each day of each
+violation, including each day of violation subsequent to the filing of this Complaint, pursuant to
+R.C. 3710.14(C) and (D).
+
+17
+
+COUNT TWELVE
+Failure to Execute an Agreement as Required by Asbestos Rules
+
+90. RC. 3710.051 requires an asbestos hazard abatement contractor to enter into a
+written agreement to perform any aspect of an asbestos hazard abatement project.
+
+91. | Adm.Code 3745-22-11 requires an asbestos hazard abatement contractor to enter
+into a written agreement that contains, among other things, “[a] detailed description of the
+project of the activities, including the amount, indicated in linear or square feet, of asbestos-
+containing material to be abated, the exact location and type of that material, and whether or not
+acontained work site will be established...”
+
+92. D&E Contracting’s agreement with the property owner lacked, among other
+things, detailed description of the project activities, the exact location and type of asbestos-
+containing material and whether or not a contained work site will be established.
+
+93. The acts or omissions alleged in this Count constitute a violation of R.C. .
+3710.051, R.C. 3710.08 and Adm.Code 3745-22-11, for which Plaintiff is entitled to injunctive
+relief pursuant to R.C. 3710.14(B), and for which Defendant Demarkus Williams is liable to the
+State of Ohio for civil penalties of up to five thousand dollars (5,000.00) for each day of each
+violation, including each day of violation subsequent to the filing of this Complaint, pursuant to
+R.C. 3710.14(C) and (D).
+
+18
+
+PRAYER FOR RELIEF
+
+THEREFORE, Plaintiff respectfully requests that this Court:
+
+A. Permanently enjoin Defendants to comply with R.C. Chs. 3704 and 3710 and
+tules adopted thereunder;
+
+B. Permanently enjoin Defendants from improperly discharging, handling,
+distributing, removing, stripping, and demolishing regulated asbestos—containing materials
+and/or asbestos-containing waste materials in violation of R.C. Ch. 3704 and the rules adopted
+thereunder;
+
+c. Order Defendants, pursuant to R.C. Ch. 3704, to pay civil penalties for each
+violation of that chapter, and the rules adopted thereunder, in amounts no greater than twenty-
+five thousand dollars ($25,000.00) per day for each violation, including each day of each
+
+“ violation occurring after the filing of this Complaint;
+
+D. Order Defendants, pursuant to R.C. Ch. 3710, to pay civil penalties for each
+violation of that chapter, and the rules adopted thereunder, in amounts no greater than five
+thousand dollars ($5,000.00) per day for each violation, including each day of each violation
+occurring after the filing of this Complaint;
+
+E. Order Defendants to pay all costs and fees for this action, including extraordinary
+enforcement costs and attorneys’ fees assessed by the Office of the Ohio Attorney General;
+
+F. Retain jurisdiction of this suit for the purpose of making any order or decree
+which it may deem necessary at any time to carry out its judgment; and
+
+G. Grant such other relief as may be just.
+
+Respectfully submitted,
+19 :
+
+DAVE YOST
+OHIO ATTORNEY GENERAL
+NIHAL OLGUN C! a (0103035)
+CASEY CHAPMAN (0086286)
+Assistant Attorneys General
+Environmental Enforcement Section
+30 East Broad Street, 25'* Floor
+Columbus, Ohio 43215
+Phone: (614) 644-2766
+Fax: (614) 644-1926
+Nihal.OlgunCevik@OhioAGO.gov
+Casey.Chapman@OhioAGO.gov
+Counsel for Plaintiff, the State of Ohio
+20
+
+Ono ip OL hpan
+IN THE COURT OF COMMON PLEAS STA ALE COUR, '
+STARK COUNTY, OHIO COUNTY One |
+25 Sep > e) |
+State of Ohio, ex rel. 20 25 GVO 1933 AH ig: 1 :
+Dave Yost Attorney General WRITTEN REQUEST FOR SERVICE .
+PlaintifvPetitioner (TYPE OF PAPERS BEING SERVED) :
+“ rtnett :
+. - |
+D&E Contracting LLC and Ha Summons and Complaint |
+Demarkus Williams [Jprzase CHECK IF THIS Is |
+Defendant/Petitioner . '
+TO THE CLERK:
+PLAINTIFF/DEFENDANT REQUESTS: EXPRESS MAIL SERVICE O
+certirteo mat service _ [V7] REGULAR MAIL SERVICE O |
+PERSONAL SERVICE O RESIDENCE SERVICE O
+PROCESS SERVICE O FOREIGN SHERIFF O
+LIST NAME AND ADDRESS OF PERSON(S) TO BE SERVED :
+i
+on ee _ '
+ID&E CONTRACTING LLC .
+clo Demarkus Williams, Statutory Agent
+3383 Beachwood Ave, ‘ ‘
+Cleveland Heights, Ohio 44118
+land
+IDEMARKUS WILLIAMS
+3383 Beachwood Ave,
+Cleveland Heights, Ohio 44118
+Nihal Olgun Cevik (614)466-2766
+ATTORNEY PHONE NUMBER
+Ohio Atorney Genera’ Otfice, 20 & Broad St, 26 Noor, 43215, Coumbus 0103035 ‘
+ADDRESS — ATTORNEY NUMBER
+(rev. 02/01) :
+
+
+
+==================== PAGE-BY-PAGE BREAKDOWN ====================
+--- PAGE 1 (OCR) ---
+NE Se AOURIS
+CLERKO! COL :
+FARK COUNT, O81
+IN THE COURT OF COMMORyPEIEAS2 AHO: "
+STARK COUNTY, OHIO
+STATE OF OHIO, ex rel. CASE NO. 0 ie
+ATTORNEY GENERAL JUDGE
+Environmental Enforcement Section Hartnett
+30 East Broad Street, 25th Floor
+Columbus, Ohio 43215-3400
+Plaintiff, COMPLAINT
+FOR INJUNCTIVE RELIEF
+AND CIVIL PENALTIES
+v.
+D&E CONTRACTING LLC
+c/o Demarkus Williams, Statutory Agent
+3383 Beachwood Ave,
+Cleveland Heights, Ohio 44118
+and
+DEMARKUS WILLIAMS .
+3383 Beachwood Ave,
+Cleveland Heights, Ohio 44118
+Defendants.
+NATURE OF THE ACTION
+Defendants D&E Contracting, LLC (asbestos hazard abatement contractor) and
+Demarkus Willliams (asbestos hazard abatement specialist) failed to follow safe procedures and
+regulatory requirements governing the removal, handling, and disposal of asbestos-containing
+material at a vacant house, intended to be used for fire training purposes, located at 10450
+Middlebranch Ave NE, Hartville, Stark County, Ohio 44632. Even though Defendants certified
+that the House was ready for fire training activities by claiming that they removed asbestos
+1
+
+--- PAGE 2 (OCR) ---
+containing material, an inspection by the Canton City Health Department revealed significant
+amount of friable asbestos—containing material remaining in the house. ,
+
+Defendants endangered the environment and the health and safety of the citizens of Stark
+County and the State of Ohio. Accordingly, the Plaintiff, the State of Ohio (“State”), on relation
+of the Attorney General Dave Yost and at the written request of the Director of Ohio
+Environmental Protection Agency (“Director”), files this action to enforce Revised Code Chapter
+3704 and 3710, and the rules adopted thereunder. Specifically, the Plaintiff alleges as follows:
+
+GENERAL ALLEGATIONS
+
+1. Asbestos is a known carcinogen and can cause irreversible and progressive
+damage to the lungs of those exposed. :
+
+2. Asbestos was commonly used as building material until the 1970s and continued
+to be used in some applications thereafter, and as a result, buildings often have components that
+contain asbestos.
+
+3. Ohio’s asbestos rules in Adm.Code 3745-20 regulate all activity that might
+disturb asbestos in any regulated building, from planning renovation or demolition activity
+through execution and final disposal of regulated asbestos-containing material.
+
+4. Adm.Code 3745-22 regulates asbestos hazard abatement activities and projects
+conducted by asbestos hazard abatement specialists and asbestos hazard abatement contractors.
+
+5. As described in more detail below, the regulations require all asbestos hazard
+abatement contractors and specialists to comply with certain requirements while engaging in any
+asbestos hazard abatement activity or project as defined in Adm.Code 3745-22-01.
+
+6. The regulations also require proper removal, lowering, handling, and packaging
+of asbestos—containing materials from regulated facilities.
+
+2
+
+--- PAGE 3 (OCR) ---
+7. The Division of Air Pollution Control of the Canton City Public Health (“Canton
+Air’) is Ohio Environmental Protection Agency’s (“Ohio EPA”) contractual representative in
+Stark County for administering Ohio’s asbestos emission control rules under Adm.Code Chs.
+3745-20 and 3745-22.
+
+Defendants
+
+8. Defendant D&E Contracting LLC (“D&E Contracting”) is a company registered
+with the Ohio Secretary of State whose principal business address is 3383 Beachwood Avenue,
+Cleveland Heights, Ohio 44118.
+
+9. Defendant Demarkus Williams (“Mr. Williams”) is an individual having a
+residential address of 3383 Beachwood Avenue, Cleveland Heights, Ohio 44118, and, on
+information and belief, is believed to be the owner of D&E Contracting.
+
+10. Each defendant is a “person” as defined in R.C. 1.59(C), 3704.01(O), and
+3710.01(K).
+
+11. Each defendant is an “owner or operator” under Adm.Code 3745-20-01(O)(3)(a).
+
+12. D&E Contracting is a business entity as defined in R.C. 3710.01(G) and
+Adm.Code 3745-22-01(B).
+
+13. An asbestos hazard abatement contractor is a business entity that engages in or
+intends to engage in asbestos hazard abatement projects. An asbestos hazard abatement
+contractor must hold a license issued by Ohio EPA. Adm.Code 3745-22-02.
+
+14. D&E Contracting is an asbestos hazard abatement contractor as defined in
+Adm.Code 3745-22-01(A)(5).
+
+15. | Adm.Code 3745-22-04(C)(1) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to comply with Adm.Code Ch. 3745-20.
+
+3
+
+--- PAGE 4 (OCR) ---
+16. An asbestos hazard abatement specialist is a person responsible for the oversight
+or supervision of asbestos hazard abatement activities. Asbestos hazard abatement specialists
+must hold a certification issued by Ohio EPA. Adm.Code 3745-22-02.
+
+17. Mr. Williams is a certified asbestos hazard abatement specialist as -defined in
+Adm.Code 3745-22-01(A)(8).
+
+18. Adm.Code 3745-22-05(C)(1) requires an asbestos hazard abatement specialist
+engaging in any asbestos hazard abatement activity to conduct each activity in compliance with
+the methods established by Adm.Code 3745-20.
+
+Facts Giving Rise to This Action
+
+19. During all relevant times, Neal Sternberg owned a vacant residential house
+located at 10450 Middlebranch Ave NE, Hartville, Stark County, Ohio 44632 (the “House”).
+
+20. Mr. Sternberg intended to allow the building to be burned as a training exercise
+by the Hartville Fire Department.
+
+21. The base plaster in the House contained 5% chrysotile asbestos, and the drywall
+joint compound contained 3-5% chrysotile asbestos. Both the base plaster and the drywall joint
+compound contained regulated amounts of “asbestos” as defined in Adm.Code 3745-20-01(A)(4)
+and 3745-22-01(A)(2).
+
+22. Mr. Stemberg hired D&E Contracting to perform an asbestos hazard abatement
+project at the House.
+
+23. D&E Contracting employed Mr. Williams as its asbestos hazard abatement ,
+specialist in carrying out the asbestos hazard abatement project at the House.
+
+4
+
+--- PAGE 5 (OCR) ---
+24. The activities at the House constituted “asbestos hazard abatement activity” as
+defined in Adm.Code 3745-22-01(A)(3) and an “asbestos hazard abatement project” as defined
+in Adm.Code 3745-22-01(A)(6). :
+
+25. Because asbestos is a hazardous air pollutant, contracts for performance of
+asbestos hazard abatement projects must contain certain terms required by Adm.Code 3745-22-
+ll.
+
+26. D&E Contracting’s contract with Mr. Sternberg failed to contain all terms
+required by Adm.Code 3745-22-11.
+
+27. Adm.Code 3745-20-03 requires any asbestos hazard abatement contractor to
+submit a notification to Ohio EPA with all required information in advance of beginning an
+asbestos hazard abatement project.
+
+28. Mr. Williams, on April 3, 2024, submitted an Ohio EPA Notification of
+Demolition and Renovation/Abatement Form, indicating that D&E Contracting would be
+performing asbestos abatement at the House from April 18, 2024, through April 24, 2024.
+
+29. That notification, however, did not contain the complete and accurate information
+required by Adm.Code 3745-20-03.
+
+30. In a letter to Mr. Sternberg dated April 29, 2024, D&E Contracting certified that
+all asbestos containing plaster materials were removed and cleaned up inside the House. It was
+also certified that “[a]ll [asbestos containing material] activities were conducted in accordance
+with the requirement governing this removal work.”
+
+31. In fact, Defendants failed to fully abate the asbestos-containing materials within
+the House.
+
+5
+
+--- PAGE 6 (OCR) ---
+32. Photos | and 2 show significant quantities of friable asbestos-containing material
+remaining in the House after D&E Contracting assured Mr. Sternberg all asbestos containing
+plaster materials were removed. ‘
+
+wee ee ee my
+a SSS j : f"
+. Rae i: “4. é i;
+Kel = i eee he
+2 EB aN on “oaaeeg ing
+Se Sng REN Dea re | Ven, eee ;
+Comat Oe ORE hag |
+a 3 a eR " gd OS, eg Ro!
+Photo 1: Drywall asbestos containing material Photo 2: Plaster debris in a closet, concealed behind
+and plaster debris taped poly sheets
+
+33. After becoming aware of the Defendants’ failure to fully abate the asbestos at the
+House, Canton Air and Ohio EPA requested that Defendants return to the House to re-contain
+and complete the deficient asbestos hazard abatement project.
+
+34, In addition, Canton Air and Ohio EPA instructed Defendants to revise the
+inaccurate project Notification Form to include complete and accurate information.
+
+35. Defendants sent a new Notification Form on July 18, 2024, but the form and
+revisions again contained missing and/or inaccurate information.
+
+6
+
+--- PAGE 7 (OCR) ---
+36. Ultimately, Defendants failed to complete the asbestos abatement project, and
+upon information and belief the House was demolished on or around December 13, 2024, by
+another contractor retained by the property owner.
+
+Enforcement Authority
+
+37. Revised Code 3704.05(G) states that no person shall violate any order, rule, or
+determination of the Director issued, adopted, or made under R.C. Ch. 3704.
+
+38. All rules referenced in this Complaint were adopted by the Director under R.C.
+Chs. 3704 or 3710 and were authorized by R.C.3704.03 or R.C. 3710.02. .
+
+39. Pursuant to R.C. 3704.06(A) and R.C. 3710.14, the Attorney General, upon
+request of the Director of Ohio EPA, has authority to bring an action for an injunction and civil
+penalties against any person who violates rules adopted pursuant to R.C. Chs. 3704 and 3710 and
+the statutes contained in those chapters.
+
+Jurisdiction and Venue
+40. This Court has jurisdiction over the subject matter of this action, personal
+_jurisdiction over Defendants, and authority to grant the relief requested pursuant to R.C. 3704.06.
+
+41. | Venue is proper in the Stark County Court of Common Pleas pursuant to
+Civ.R.3(C).
+
+42. Pursuant to Civ. R. 8(A), the State informs the Court that the amount sought is in
+excess of twenty-five thousand dollars ($25,000.00).
+
+43. The allegations contained in the preceding paragraphs are incorporated into each
+Count of this Complaint as if fully restated therein.
+
+. 7
+
+--- PAGE 8 (OCR) ---
+CLAIMS FOR RELIEF
+COUNT ONE
+Failure to Submit an Accurate and Complete Notification
+Before Asbestos Abatement Work
+
+44.  Adm.Code 3745-20-03(A)(4) requires each owner or operator to include in the
+required notification, among other things, the quantity of regulated asbestos-containing material
+to be removed from the facility, scheduled starting and completion dates of asbestos removal
+work and a certification that at least one person trained as required by Adm.Code 3745-20-
+04(B) will supervise the work.
+
+45. The April 3, 2024 Notification Form and following two revisions to that form for
+the asbestos hazard abatement project conducted on or around April 18, 2024 failed to list the
+quantity of regulated asbestos containing drywall, correct work dates and work hours, and/or the
+correct name for onsite asbestos hazard abatement specialist.
+
+46. The July 18, 2024 Notification Form and following four revisions to that form for
+the completion of the unfinished asbestos removal project failed to list the correct work dates and
+hours and/or the correct quantity of asbestos—containing material.
+
+47. The acts or omissions alleged in this count constitute violations of R.C.
+3704.05(G) and Adm.Code 3745-20-03(A)(4) for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3704.06(B) and, and for which Defendants D&E and Demarkus Williams are
+jointly and severally liable to the State of Ohio for civil penalties of up to twenty-five thousand
+dollars ($25,000.00) for each day of each violation, pursuant to R.C. 3704.06(C).
+
+COUNT TWO
+8
+
+--- PAGE 9 (OCR) ---
+Failure to Properly Remove Regulated
+Asbestos-Containing Materials Before Burning
+
+48. Adm.Code 3745-20-04(E) provides that “[i]f a facility is demolished by
+intentional burning, or if demolition debris is to be burned, all regulated asbestos-containing
+material including category I and category II nonfriable asbestos-containing material shall be
+removed in accordance with Adm.Code 3745-20 before burning.
+
+49. Starting on or about April 18, 2024, until the demolishment of the House by
+another contractor on or about December 13, 2024, Defendants failed to remove all regulated
+asbestos-containing material from the House, which prevented its burning for fire training
+purposes.
+
+50. The acts or omissions alleged in this count constitute violations of R.C.
+3704.05(G) and Adm.Code 3745-20-04(E), for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3704.06(B), and for which Defendants D&E and Demarkus Williams are jointly
+
+. and severally liable to the State of Ohio for civil penalties of up to twenty-five thousand dollars
+($25,000.00) for each day of each violation, pursuant to R.C. 3704.06(C).
+COUNT THREE
+Failure to Properly Handle and Package Asbestos-Containing Materials
+
+51. | Adm.Code 3745-20-05(B)(1)(c) provides that each owner and operator shall seal
+all the asbestos-containing waste material “in durable leak- tight containers or wrapping,” after
+wetting and while materials remain wet.
+
+52. | Adm.Code 3745-20-01(A)(5) defines “‘asbestos-containing waste materials” as
+“waste that contains commercial asbestos and is generated by a source subject to the provisions
+of this chapter.”
+
+9
+
+--- PAGE 10 (OCR) ---
+53. During the June 18, 2024 inspection Canton Air identified “asbestos-containing .
+: waste material” in the House as that term is defined in Adm.Code 3745-20-01(A)(5).
+
+54, Starting on or about April 18, 2024, until the demolishment of the House on or
+about December 13, 2024, Defendants failed to ensure that the asbestos-containing waste
+materials from the House were properly wetted and sealed in durable leak-tight containers or
+rapping. ,
+
+55. Instead, asbestos containing waste material that is neither wetted nor bagged
+remained in the House until the demolishment of the House by another contractor.
+
+56. The acts or omissions alleged in this count constitute violations of R.C.
+3704.05(G) and Adm.Code 3745-20-05(B)(1)(c) for which Plaintiff is entitled to injunctive relief
+
+~ pursuant to R.C. 3704.06(B), and for which Defendants D&E and Demarkus Williams are liable
+to the State of Ohio for civil penalties of up to twenty-five thousand dollars ($25,000.00) for
+each day of each violation, pursuant to R.C. 3704.06(C).
+COUNT FOUR
+Failure to Deposit Asbestos-Containing Waste Material as soon as
+Practical at an Approved Waste Disposal Site
+
+57. | Adm.Code 3745-20-05(A) requires, in part, all asbestos-containing waste material
+shall be deposited as soon as is practical at an approved waste disposal site as identified in the
+Rule.
+
+. 58. On or about September 17, 2024, Mr. Williams submitted one waste shipment
+record: to Canton Air showing that 40 cubic yards of asbestos containing waste material was
+disposed of on September 5, 2024. Mr. Williams stated that the waste was removed from the
+
+10
+
+--- PAGE 11 (OCR) ---
+House on April 24, 2024; however, the waste shipment record was not signed by Defendants
+until September 4, 2024.
+
+59. From at least April 24, 2024 to September 4, 2024, Defendants did not deposit
+ACWM as soon as practicable at any of the waste disposal sites identified in Adm.Code 3745-
+20-05(A).
+
+60. The acts or omissions alleged in this Count constitute a violation of R.C.
+3704.05(G) and Adm.Code 3745-20-05(A), for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3704.06(B), and for which Defendants D&E and Demarkus Williams are liable
+to the State of Ohio for civil penalties of up to twenty-five thousand dollars ($25,000.00) for
+each day of each violation, pursuant to R.C. 3704.06(C).
+
+COUNT FIVE
+
+Failure to Conduct Asbestos Hazard Abatement Project in Compliance with
+Procedures and Methods Established by Asbestos Emission Control Rules and Regulations
+
+61. | Adm.Code 3745-22-04(C)(1) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to “{c]onduct each project in compliance with
+the decontamination procedures, project containment procedures, and asbestos fiber containment
+methods established by Chapter 3745-20 of the Administrative Code ....”
+
+62. From at least April 18, 2024 until the demolishment of the House on or about
+December 13, 2024, Defendant D&E Contracting failed to comply with the procedures and
+methods established in Adm.Code 3745-20 by, among other things, failing to submit an accurate
+and complete notification for the asbestos abatement project as required by Adm.Code 3745-20-
+04(E), and Adm.Code 3745-20-04(A)(4).
+
+11
+
+--- PAGE 12 (OCR) ---
+63. The acts or omissions alleged in this Count constitute a violation of R.C. ,
+3710.08(A) and Adm.Code 3745-22-04(C)(1), for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3710.14(B), and for which Defendant D&E is liable to the State of Ohio for
+civil penalties of up to five thousand dollars (5,000.00) for each day of each violation, including
+each day of violation subsequent to the filing of this Complaint, pursuant to R.C. 3710.14(C) and
+().
+
+COUNT SIX
+Failure to Perform and Complete Asbestos Hazard Abatement Project, Report or Other
+Works Accurately, Truthfully and Competently
+
+64. | Adm.Code 3745-22-04(C)(3) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to “[a]ccurately, truthfully and competently
+perform and complete asbestos hazard abatement projects, reports, inspections and any other
+work performed as an asbestos abatement contractor.”
+
+65. From at least April 18, 2024, until the demolishment of the House on or about
+December 13, 2024, Defendant D&E Contracting failed to accurately, truthfully and competently
+perform and complete the asbestos hazard abatement project at the House.
+
+66. The acts or omissions alleged in this Count constitute a violation of R.C.
+3710.08(A) and Adm.Code 3745-22-04(C)(3) and, for which Plaintiff is entitled to injunctive
+relief pursuant to R.C. 3710.14(B), and for which Defendant D&E is liable to the State of Ohio
+for civil penalties of up to five thousand dollars (5,000.00) for each day of each violation,
+
+. including each day of violation subsequent to the filing of this Complaint, pursuant to R.C.
+3710.14(C) and (D).
+: 12
+
+--- PAGE 13 (OCR) ---
+COUNT SEVEN
+Failure to Include Required Information in the Notification Form
+
+67. | Adm.Code 3745-22-04(C)(4) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to send a notification including, among other
+things, the estimate of asbestos-containing material to be removed and type of asbestos material,
+abatement and completion dates, hours of operation and days of the week, and name and
+certification number of the asbestos hazard abatement specialist in charge of project.
+
+68. Adm.Code 3745-22-04(C)(5) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to notify the director in writing “as soon as
+possible but no later than one working day following the discovery of any change in an asbestos
+hazard abatement project notification that would render the information in the notification no
+longer accurate.”
+
+69. The April 3, 2024 Notification Form and following two revisions lack the
+quantity of asbestos containing drywall, correct work dates, days of the week, work hours and
+the correct name of the asbestos abatement specialist in charge of project.
+
+70. The July 18, 2024 Notification Form and following four revisions to that form for
+the completion of the unfinished asbestos removal project contained incorrect work dates and
+hours.
+
+71. The acts or omissions alleged in this Count constitute a violation of R.C.
+3710.08(A), Adm.Code 3745-22-04(C)(4) and Adm.Code 3745-22-04(C)(5), for which Plaintiff
+is entitled to injunctive relief pursuant to R.C. 3710.14(B), and for which Defendant D&E is
+liable to the State of Ohio for civil penalties of up to five thousand dollars (5,000.00) for each
+
+13,
+
+--- PAGE 14 (OCR) ---
+day of each violation, including each day of violation subsequent to the filing of this Complaint,
+pursuant to R.C. 3710.14(C) and (D).
+, COUNT EIGHT
+Failure to maintain records
+
+72. RC. 3710.09 requires each asbestos hazard abatement contractor, as a means of
+protecting the public health, to “maintain records of all asbestos hazard abatement projects which
+the contractor performs and make these records available to the director of environmental
+protection upon request. R.C. 3710.09(A)
+
+73. | Adm.Code 3745-22-04(C)(7) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to maintain records of, including but not
+limited to, the name, last four digits of the social security number, and address of the person who
+supervised the asbestos hazard abatement project, the amount of asbestos—containing material
+that was removed, and the starting and completion dates of asbestos hazard abatement project.
+
+74. During the June 18, 2024 inspection, Canton Air requested that Defendant D&E
+produce waste shipment records for any regulated asbestos containing material already removed
+from the House, but Defendant failed to submit such records until September 17, 2024.
+
+75. In addition, starting from on or around April 18, 2024 until April 24, 2024,
+Defendant D&E failed to produce individual fit test record, physician written opinion, and
+asbestos training paperwork that was required under Adm.Code 3745-22-05(C).
+
+76. The acts or omissions alleged in this Count constitute a violation of R.C. 3710.09
+and Adm.Code 3745-22-04(C)(7), for which Plaintiff is entitled to injunctive relief pursuant to
+RC. 3710.14(B), and for which Defendant D&E is liable to the State of Ohio for civil penalties
+
+14
+
+--- PAGE 15 (OCR) ---
+of up to five thousand dollars (5,000.00) for each day of each violation, including each day of
+violation subsequent to the filing of this Complaint, pursuant to R.C. 3710.14(C) and (D).
+COUNT NINE
+Failure to Operate in Strict Accordance with the Approved License
+
+77. Adm.Code 3745-22-04(C)(8) requires an asbestos hazard abatement contractor
+engaging in any asbestos hazard abatement project to “[o]perate in strict accordance with the
+approved license, particularly those portions of the application pertaining to work practices and
+employee protection practices.”
+
+78. Starting from on or around April 18, 2024 until the demolishment of the House,
+Defendant D&E Contracting failed to remove all asbestos containing material from the House
+even though Defendant certified in writing that all asbestos containing material was removed.
+
+79. The project agreement with the owner lacked in detail information regarding
+whether or not a contained work site would be established and a requirement that all asbestos
+abatement activities be done in accordance with applicable rules and regulations.
+
+80. Notification forms lacked the correct quantity of asbestos—containing material,
+correct work dates and hours and correct name of the asbestos hazard abatement specialist.
+
+81. The acts or omissions alleged in this Count constitute a violation of R.C.
+3710.08(A) and Adm.Code 3745-22-04(C)(8) for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3710.14(B), and for which Defendant D&E is liable to the State of Ohio for
+civil penalties of up to five thousand dollars (5,000.00) for each day of each violation, including
+each day of violation subsequent to the filing of this Complaint, pursuant to R.C. 3710.14(C) and
+
+: (D).
+15 :
+
+--- PAGE 16 (OCR) ---
+COUNT TEN
+Failure to Conduct Asbestos Abatement Activity in Compliance with the
+Procedures and Methods Established by the Rules
+
+82. Adm.Code 3745-22-05(C)(1) requires ‘an asbestos hazard abatement specialist
+engaging in any asbestos hazard abatement activity to conduct each activity in compliance with
+the procedures and methods established by the rules and regulations.
+
+83. ; Starting from on or around April 18, 2024 until the demolishment of the House on
+or about December 13, 2024, Defendant Mr. Wilson failed to comply with the procedures and
+methods established by Adm.Code 3745-20, including but not limited to, proper removal of
+asbestos-containing materials before burning, proper handling, packaging and disposal of
+asbestos-containing waste materials, and limiting the spread of asbestos after'removal.
+
+84. The acts or omissions alleged in this Count constitute a violation of R.C.
+3710.08(C) and Adm.Code 3745-22-05(C)(1), for which Plaintiff is entitled to injunctive relief
+pursuant to R.C. 3710.14(B), and for which Defendant Demarkus Williams is liable to the State .
+of Ohio for civil penalties of up to five thousand dollars (5,000.00) for each day of each
+violation, including each day of violation subsequent to the filing of this Complaint, pursuant to
+R.C. 3710.14(C) and (D).
+
+16
+
+--- PAGE 17 (OCR) ---
+COUNT ELEVEN
+Failure to Accurately, Truthfully, and Competently Perform and
+Complete Asbestos Hazard Abatement Activities
+
+85.  Adm.Code 3745-22-05(D)(1) requires an asbestos hazard abatement specialist
+engaging in any asbestos hazard abatement activity to “[a]ccurately, truthfully and competently
+perform and complete asbestos hazard abatement activities, reports, records, and any other
+professional work performed by the asbestos hazard abatement specialist in that capacity.”
+
+86. Starting from on or around April 18, 2024, until the demolishment of the House
+on or about December 13, 2024, Defendant Williams failed to accurately, truthfully and
+competently perform and complete asbestos hazard abatement activity at the House.
+
+87. Indeed, even though it was certified that all asbestos—containing materials were
+removed from the House, Canton Air revealed that this was a false certification, and the House
+contained large amounts of remaining asbestos—containing materials.
+
+88. Starting from on or around July 18, 2024 until the demolishment of the House on
+or about December 13, 2024, Defendant Williams failed to return to the House to complete the
+unfinished asbestos hazard abatement project.
+
+89. The acts or omissions alleged in this Count constitute a violation of R.C.
+3710.08(C) and Ohio Adm.Code 3745-22-05(D)(1), for which Plaintiff is entitled to injunctive
+relief pursuant to R.C. 3710.14(B), and for which Defendant Demarkus Williams is liable to the
+State of Ohio for civil penalties of up to five thousand dollars (5,000.00) for each day of each
+violation, including each day of violation subsequent to the filing of this Complaint, pursuant to
+R.C. 3710.14(C) and (D).
+
+17
+
+--- PAGE 18 (OCR) ---
+COUNT TWELVE
+Failure to Execute an Agreement as Required by Asbestos Rules
+
+90. RC. 3710.051 requires an asbestos hazard abatement contractor to enter into a
+written agreement to perform any aspect of an asbestos hazard abatement project.
+
+91. | Adm.Code 3745-22-11 requires an asbestos hazard abatement contractor to enter
+into a written agreement that contains, among other things, “[a] detailed description of the
+project of the activities, including the amount, indicated in linear or square feet, of asbestos-
+containing material to be abated, the exact location and type of that material, and whether or not
+acontained work site will be established...”
+
+92. D&E Contracting’s agreement with the property owner lacked, among other
+things, detailed description of the project activities, the exact location and type of asbestos-
+containing material and whether or not a contained work site will be established.
+
+93. The acts or omissions alleged in this Count constitute a violation of R.C. .
+3710.051, R.C. 3710.08 and Adm.Code 3745-22-11, for which Plaintiff is entitled to injunctive
+relief pursuant to R.C. 3710.14(B), and for which Defendant Demarkus Williams is liable to the
+State of Ohio for civil penalties of up to five thousand dollars (5,000.00) for each day of each
+violation, including each day of violation subsequent to the filing of this Complaint, pursuant to
+R.C. 3710.14(C) and (D).
+
+18
+
+--- PAGE 19 (OCR) ---
+PRAYER FOR RELIEF
+
+THEREFORE, Plaintiff respectfully requests that this Court:
+
+A. Permanently enjoin Defendants to comply with R.C. Chs. 3704 and 3710 and
+tules adopted thereunder;
+
+B. Permanently enjoin Defendants from improperly discharging, handling,
+distributing, removing, stripping, and demolishing regulated asbestos—containing materials
+and/or asbestos-containing waste materials in violation of R.C. Ch. 3704 and the rules adopted
+thereunder;
+
+c. Order Defendants, pursuant to R.C. Ch. 3704, to pay civil penalties for each
+violation of that chapter, and the rules adopted thereunder, in amounts no greater than twenty-
+five thousand dollars ($25,000.00) per day for each violation, including each day of each
+
+“ violation occurring after the filing of this Complaint;
+
+D. Order Defendants, pursuant to R.C. Ch. 3710, to pay civil penalties for each
+violation of that chapter, and the rules adopted thereunder, in amounts no greater than five
+thousand dollars ($5,000.00) per day for each violation, including each day of each violation
+occurring after the filing of this Complaint;
+
+E. Order Defendants to pay all costs and fees for this action, including extraordinary
+enforcement costs and attorneys’ fees assessed by the Office of the Ohio Attorney General;
+
+F. Retain jurisdiction of this suit for the purpose of making any order or decree
+which it may deem necessary at any time to carry out its judgment; and
+
+G. Grant such other relief as may be just.
+
+Respectfully submitted,
+19 :
+
+--- PAGE 20 (OCR) ---
+DAVE YOST
+OHIO ATTORNEY GENERAL
+NIHAL OLGUN C! a (0103035)
+CASEY CHAPMAN (0086286)
+Assistant Attorneys General
+Environmental Enforcement Section
+30 East Broad Street, 25'* Floor
+Columbus, Ohio 43215
+Phone: (614) 644-2766
+Fax: (614) 644-1926
+Nihal.OlgunCevik@OhioAGO.gov
+Casey.Chapman@OhioAGO.gov
+Counsel for Plaintiff, the State of Ohio
+20
+
+--- PAGE 21 (OCR) ---
+Ono ip OL hpan
+IN THE COURT OF COMMON PLEAS STA ALE COUR, '
+STARK COUNTY, OHIO COUNTY One |
+25 Sep > e) |
+State of Ohio, ex rel. 20 25 GVO 1933 AH ig: 1 :
+Dave Yost Attorney General WRITTEN REQUEST FOR SERVICE .
+PlaintifvPetitioner (TYPE OF PAPERS BEING SERVED) :
+“ rtnett :
+. - |
+D&E Contracting LLC and Ha Summons and Complaint |
+Demarkus Williams [Jprzase CHECK IF THIS Is |
+Defendant/Petitioner . '
+TO THE CLERK:
+PLAINTIFF/DEFENDANT REQUESTS: EXPRESS MAIL SERVICE O
+certirteo mat service _ [V7] REGULAR MAIL SERVICE O |
+PERSONAL SERVICE O RESIDENCE SERVICE O
+PROCESS SERVICE O FOREIGN SHERIFF O
+LIST NAME AND ADDRESS OF PERSON(S) TO BE SERVED :
+i
+on ee _ '
+ID&E CONTRACTING LLC .
+clo Demarkus Williams, Statutory Agent
+3383 Beachwood Ave, ‘ ‘
+Cleveland Heights, Ohio 44118
+land
+IDEMARKUS WILLIAMS
+3383 Beachwood Ave,
+Cleveland Heights, Ohio 44118
+Nihal Olgun Cevik (614)466-2766
+ATTORNEY PHONE NUMBER
+Ohio Atorney Genera’ Otfice, 20 & Broad St, 26 Noor, 43215, Coumbus 0103035 ‘
+ADDRESS — ATTORNEY NUMBER
+(rev. 02/01) :

@@ -1,0 +1,65 @@
+{
+  "case_number": null,
+  "filing_date": null,
+  "case_type": "DEBT_COLLECTION",
+  "court": "STARK COUNTY COURT OF COMMON PLEAS",
+  "county": "CUYAHOGA",
+  "plaintiff": "Hartnett",
+  "primary_defendant": "MICHAEL BLYTHE",
+  "all_defendants": [
+    "MICHAEL BLYTHE"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": "$26,300.94",
+  "attorneys": [
+    {
+      "name": "Tricia N. Meciejewski",
+      "bar_number": "0083441",
+      "email": "ohlit@shermeta.com",
+      "phone": null,
+      "office": "Shermeta Law Group, PLLC",
+      "address": "P.O. Box 5016\nRochester, MI 48308-5016"
+    },
+    {
+      "name": "Terri P. Gruca",
+      "bar_number": "0084810",
+      "email": "ohlit@shermeta.com",
+      "phone": null,
+      "office": "Shermeta Law Group, PLLC",
+      "address": "P.O. Box 5016\nRochester, MI 48308-5016"
+    },
+    {
+      "name": "Melinda B. Oviatt",
+      "bar_number": "0070631",
+      "email": "ohlit@shermeta.com",
+      "phone": null,
+      "office": "Shermeta Law Group, PLLC",
+      "address": "P.O. Box 5016\nRochester, MI 48308-5016"
+    },
+    {
+      "name": "Kimberly A. Klemenok",
+      "bar_number": "0069046",
+      "email": "ohlit@shermeta.com",
+      "phone": null,
+      "office": "Shermeta Law Group, PLLC",
+      "address": "P.O. Box 5016\nRochester, MI 48308-5016"
+    }
+  ],
+  "document_type": "CIVIL COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:35:01.575160",
+  "folder_name": "2025CV01938_document_row2_20250918_201854",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01938_document_row2_20250918_201854\\2025CV01938_document_row2_ocr.txt",
+  "additional_info": {
+    "notes": "Loan agreement dated January 23, 2023, account number ***#*#*3060.",
+    "has_promissory_note": true,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": "Breach of loan agreement"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

@@ -1,0 +1,417 @@
+PDF FILE: 2025CV01935_document_row2.pdf
+EXTRACTION TIMESTAMP: 2025-09-18T20:17:10.904977
+FILE SIZE: 233559 bytes
+PAGE COUNT: 6
+METHODS USED: PyPDF2, pdfplumber, OCR
+BEST METHOD: ocr
+================================================================================
+
+
+==================== OCR EXTRACTION ====================
+LYA iil a pp4276393.002
+Cl pat TOR.
+IN THE STARK COUNTY COMMON PLEAS COURT *! FX COUNTPRIS
+STARK COUNTY, OHIO * OHIO
+WS Sep
+LEASE CONSULTANTS CORPORATION Pit fa: 05
+535 E. Army Post Road Case No.
+Des Moines IA 50315 2025C0V01935
+Judge ‘
+Plaintiff,
+Haupt
+v. .
+GUTTER NOW LLC
+9277 Cleveland Avenue Northwest
+North Canton OH 44720
+NATHANIEL DAVIS
+5954 S Main Street
+New Franklin OH 44216
+Defendants.
+COMPLAINT
+1. On or about 10/11/2022, Defendant Gutter Now LLC entered into an Equipment Lease
+with Plaintiff. See Exhibit A. .
+2. Defendant Nathaniel Davis signed a Guarantee, thereby guaranteeing Defendant Gutter
+Now LLC’s performance under the Equipment Lease. See Exhibit A.
+3. Plaintiff performed per the terms of the Equipment Lease by providing the requested
+goods and/or services, but Defendants have failed to pay for the same.
+4. Due to Defendants’ default, Defendants owe Plaintiff in the amount of $19,639.15 plus
+costs, attorney fees in the amount of $3,338.66, and interest accruing at the statutory
+. rate of 8% from 10/21/2024. See Exhibit B.
+WHEREFORE, Plaintiff demands judgment against Defendants for the sum of $19,639.15
+want ue
+plus costs, attorney fees in the amount of $3,338.66, and interest accruing atthe statutory rate
+: pe
+of 8% from 10/21/2024.
+
+Respectfully Submitted,
+
+Sander Law, LLC
+
+Neil C. 4 (0077715)
+
+Brian C. Menge (0096844)
+
+1020 Dennison Ave., Suite 203
+Columbus, OH 43201
+
+(P) 614-585-2525 (F) 614-344-4801
+nsander@sanderlawgroup.com
+bmenge@sanderlawgroup.com
+Attorneys for Plaintiff
+
+| EXHIBIT +
+DocuSign Envelope ID: E7008B4D-8483-4025-A9B8-9880842A2144 .
+& LEASE CONSULTANTS EQUIPMENT LEASE merican
+VW CORPORATION ressure Inc.
+Box 71387, Des Moines, IA 50325
+LESSEE: (Full Legal Name) GUTTERNOWLLC
+Address_ 9277 Cleveland Ave NW City North Canton State_OH Zip 44720
+SUPPLIER: American Pressure Inc __City: Robbinsdale _ State: MN
+lessee.
+"SCHEDULE OF PAYMENTS
+Number of Payments | | Base Rent $529.84 Refundable Security
+48 Months 46 Plus Applicable Taxes Deposit $1,059.68
+*** SCHEDULE OF EQUIPMENT ***
+1. LESSEE; LESSOR: We use the words you and your to mean the lessee indicated
+above. The words we, us, and our, refer to lessor (Lease Consultants Corporation).
+
+. 2. LEASE: You agree to lease from us and we agree to lease to you the equipment
+described above. THIS LEASE IS AN UNCONDITIONAL OBLIGATION AND CAN NOT BE
+CANCELED BY YOU. The initial lease payment is due when you accept the equipment
+and remaining payments are due at equal periodic intervals over the term of the lease.
+3. AUTHORIZATION; GUARANTEE: Payments must be made by Automated Clearing
+House (ACH) through E-Bill Express or as assigned by us. You authorize us to insert
+identifications data about the equipment, as well as other factual matters. The person
+(s) signing this lease warrant to us that they are authorized to execute this lease on
+behalf of the lessee. The person(s) signing this lease personally guarantee payment of
+the lease.
+
+LESSEE: (As Stated Above)
+‘DocuSigned by: VA
+{tai Davis Title x Title
+TEFIBDS-FOBETES
+Nathaniel Davis Print Name Print Name
+This equipment lease contains additional terms and conditions continuing on page two.
+*“" ACCEPTANCE OF LEASED EQUIPMENT***
+You hereby accept the equipment described in this lease. You may not revoke
+acceptance of the equipment. The lease term will begin on the date that you sign this
+acceptance.
+‘Docusigned by:
+xX | Nathaniel Danis “rtnotized Signature Acceptance Date: 1°/11/ sa
+L_ortainat | Rel 7.s0(be 11/08) 188-80
+
+DocuSign Envelope ID: D2BAE285-5716-4877-8A9B-B1 2BBOC2SF5E
+
+4. ASSIGNMENT: You may not sell, transfer or assign your interest in this lease agreement.
+We may assign this lease agreement. You agree that the rights of any assignee or successor
+will not be subject to any claims, defenses or setoffs that you may have against us.
+5. SURRENDER: At the end of the lease term you may surrender your security deposit as
+payment for the equipment or return the equipment to us. You agree to keep the equipment
+free from any legal process or lien whatsoever. In the event of default, the equipment shall
+revert to us free and clear of any rights or interests that you may have.
+6. EQUIPMENT USE; WARRANTIES: You agree that the equipment will be used for business
+purposes only. You will not move the equipment from the address noted in this agreement
+without our prior written consent. You are responsible for keeping the equipment in good
+working order and repair. We assign the supplier's and manufacturer's warranties, if any, to
+you. You may contact the supplier for any warranties you may have. WE PROVIDE NO
+OTHER WARRANTIES, EXPRESS OR IMPLIED.
+7. INSURANCE; Risk of Loss: You agree to keep the equipment fully insured against loss,
+naming us as “loss payee". You agree to provide us with evidence of insurance acceptable to
+us. Because of increased credit risk when equipment is not insured, you agree to pay us a risk
+charge each month (not a penalty) at .35% of our original equipment cost until you provide
+acceptable proof of insurance. You are still liable for all losses from the date you accept the
+equipment and the risk charge is not in lieu of the insurance requirements.
+8. TAXES; OTHER CHARGES: If we pay any taxes or assessments relating to this lease, to
+the equipment, or its use, we may increase the base rent in the same proportion as the
+expenses bear to our original purchase price of the equipment. A late charge of $35.00 or
+15% of the payment, whichever is greater shall be applied to each payment not received by us
+within ten days of the due date. You agree to pay $35.00 for any returned check or insufficient
+funds. A charge of 3.5% of the payment amount will be assessed for any payment made by
+credit card.
+9. OTHER TERMS: This lease shall be binding when accepted in writing by us and shall be
+governed by the laws of lowa. You agree that the district court of Polk County lowa shall have
+jurisdiction for resolving disputes arising under this lease. You agree to waive any right to a
+jury trial. You agree that this lease agreement contains our entire agreement. Any change
+must be in writing and signed by you and us. You agree a facsimile copy of this agreement or
+electronic signatures may be treated as originals. You agree that any rights conferred upon a
+lessee by Article 2A (Article 13 in lowa) of the Uniform Commercial Code which conflict with
+the terms of this lease are waived. You give us the right to file financing statements. You
+agree to reimburse us for and defend us against any claims for losses or injuries caused by the
+equipment.
+10. DEFAULT AND REMEDIES: If you do not pay rent when due or break any of your other
+promises under this lease, you will be in default. If you are in default, we can require that you
+return the equipment to us AND pay us the remaining balance of the lease payments
+discounted at 6% per annum. If you fail to return the equipment or the equipment is damaged,
+you agree to fully compensate us for any loss of our residual interest in the equipment. We are
+not required to sell, lease or use the equipment to reduce our damages. You agree to pay all
+collection and repossession expenses including attorney fees.
+Accepted by Lessor at Des Moines, lowa Lease Consultants Corporation
+
+iT sD
+On this_13__ Day of October 2022 by_ f Spa (Page 2)
+
+| EXHIBIT ©
+LEASE CONSULTANTS CORPORATION
+"Quality Service Since 1979"
+Loss Report 10/21/2024
+Nathaniel Davis Lease: 73265
+GUTTER NOW LLC
+351 E Bergey St
+Wadsworth, OH 44281
+CHARGES DUE:
+Remaining Contract Payments .......6 20,314.08
+Equipment Residual Value ............$ 1,128.56
+Late Charges per Lease Contract....$ 378.88
+Liquidation Expenses ........ceed -00
+CREDITS APPLIED:
+Security Deposit Applied ........s00008 1,059.68
+6% Present Value Adjustment ............€ 1,122.68
+Proceeds From Sale of Equipment ........$ 01
+Total Loss: $19,639.15
+Definition of Terms (Also refer to the "Default and Remedies" paragraph in the Lease document)
+1, Remaining Contract Payments - equal to the original lease obligation less all payments received
+2. Equipment Residual Value - Lessor's allowed recovery for the leased equipment
+3. Late Charges - Late charges which accrued prior to inactivating the Lease
+4, Liquidation Expenses - includes legal fees and expenses of repossession and equipment re-sale
+5. Security Deposit Applied - refers to any pre-paid deposit and is listed in the Lease documentation
+6. 6% Present Value - credit for the early termination of the Lease
+7. Proceeds From Sale of Equipment - the amount recovered from the sale of leased equipment
+Lease Consultants Corporation
+P.O. Box 71397 * Des Moines, lowa 50325 * 800/325-2605 * staff@leaseconsultants.com
+
+{Yay ., 176393.001
+STARK COUNTY COMMON PLEAS COURT CEE ME TOP an
+SIPC Ce! Darn
+COURTS
+CASE NO: Z MOE
+"Sep,
+sss Senses ss cso csssascssesesssssnssseseecnasseseccsesscnssssessca Ph yy
+H/o, 05
+REQUEST AND INSTRUCTIONS FOR service 0 2 5 C V 0 1 g 3 5
+Haupt
+To Clerk, STARK COUNTY COMMON PLEAS COURT, please issue Complaint for:
+[] Personal Service {] Residence Service ~
+[X] Certified Mail {] Ordinary Mail
+on the defendant(s) as listed below, in the instructions to server.
+DATE: August 26, 2025 (Signed) _. Z qe
+Neil C. Sander (0077715)
+Brian C. Menge (0096844)
+To: Clerk
+You are instructed to make:
+[] Personal Service [] Residence Service
+[X] Certified Mail [] Ordinary Mail
+Upon the following defendant (s) and at the address (s) listed below:
+Gutter Now LLC Nathaniel Davis :
+9277 Cleveland Avenue Northwest 5954 S Main Street
+North Canton OH 44720 New Franklin OH 44216
+ps
+: a
+
+
+
+
+--- OCR PAGE-BY-PAGE BREAKDOWN ---
+--- PAGE 1 (OCR) ---
+LYA iil a pp4276393.002
+Cl pat TOR.
+IN THE STARK COUNTY COMMON PLEAS COURT *! FX COUNTPRIS
+STARK COUNTY, OHIO * OHIO
+WS Sep
+LEASE CONSULTANTS CORPORATION Pit fa: 05
+535 E. Army Post Road Case No.
+Des Moines IA 50315 2025C0V01935
+Judge ‘
+Plaintiff,
+Haupt
+v. .
+GUTTER NOW LLC
+9277 Cleveland Avenue Northwest
+North Canton OH 44720
+NATHANIEL DAVIS
+5954 S Main Street
+New Franklin OH 44216
+Defendants.
+COMPLAINT
+1. On or about 10/11/2022, Defendant Gutter Now LLC entered into an Equipment Lease
+with Plaintiff. See Exhibit A. .
+2. Defendant Nathaniel Davis signed a Guarantee, thereby guaranteeing Defendant Gutter
+Now LLC’s performance under the Equipment Lease. See Exhibit A.
+3. Plaintiff performed per the terms of the Equipment Lease by providing the requested
+goods and/or services, but Defendants have failed to pay for the same.
+4. Due to Defendants’ default, Defendants owe Plaintiff in the amount of $19,639.15 plus
+costs, attorney fees in the amount of $3,338.66, and interest accruing at the statutory
+. rate of 8% from 10/21/2024. See Exhibit B.
+WHEREFORE, Plaintiff demands judgment against Defendants for the sum of $19,639.15
+want ue
+plus costs, attorney fees in the amount of $3,338.66, and interest accruing atthe statutory rate
+: pe
+of 8% from 10/21/2024.
+
+--- PAGE 2 (OCR) ---
+Respectfully Submitted,
+
+Sander Law, LLC
+
+Neil C. 4 (0077715)
+
+Brian C. Menge (0096844)
+
+1020 Dennison Ave., Suite 203
+Columbus, OH 43201
+
+(P) 614-585-2525 (F) 614-344-4801
+nsander@sanderlawgroup.com
+bmenge@sanderlawgroup.com
+Attorneys for Plaintiff
+
+--- PAGE 3 (OCR) ---
+| EXHIBIT +
+DocuSign Envelope ID: E7008B4D-8483-4025-A9B8-9880842A2144 .
+& LEASE CONSULTANTS EQUIPMENT LEASE merican
+VW CORPORATION ressure Inc.
+Box 71387, Des Moines, IA 50325
+LESSEE: (Full Legal Name) GUTTERNOWLLC
+Address_ 9277 Cleveland Ave NW City North Canton State_OH Zip 44720
+SUPPLIER: American Pressure Inc __City: Robbinsdale _ State: MN
+lessee.
+"SCHEDULE OF PAYMENTS
+Number of Payments | | Base Rent $529.84 Refundable Security
+48 Months 46 Plus Applicable Taxes Deposit $1,059.68
+*** SCHEDULE OF EQUIPMENT ***
+1. LESSEE; LESSOR: We use the words you and your to mean the lessee indicated
+above. The words we, us, and our, refer to lessor (Lease Consultants Corporation).
+
+. 2. LEASE: You agree to lease from us and we agree to lease to you the equipment
+described above. THIS LEASE IS AN UNCONDITIONAL OBLIGATION AND CAN NOT BE
+CANCELED BY YOU. The initial lease payment is due when you accept the equipment
+and remaining payments are due at equal periodic intervals over the term of the lease.
+3. AUTHORIZATION; GUARANTEE: Payments must be made by Automated Clearing
+House (ACH) through E-Bill Express or as assigned by us. You authorize us to insert
+identifications data about the equipment, as well as other factual matters. The person
+(s) signing this lease warrant to us that they are authorized to execute this lease on
+behalf of the lessee. The person(s) signing this lease personally guarantee payment of
+the lease.
+
+LESSEE: (As Stated Above)
+‘DocuSigned by: VA
+{tai Davis Title x Title
+TEFIBDS-FOBETES
+Nathaniel Davis Print Name Print Name
+This equipment lease contains additional terms and conditions continuing on page two.
+*“" ACCEPTANCE OF LEASED EQUIPMENT***
+You hereby accept the equipment described in this lease. You may not revoke
+acceptance of the equipment. The lease term will begin on the date that you sign this
+acceptance.
+‘Docusigned by:
+xX | Nathaniel Danis “rtnotized Signature Acceptance Date: 1°/11/ sa
+L_ortainat | Rel 7.s0(be 11/08) 188-80
+
+--- PAGE 4 (OCR) ---
+DocuSign Envelope ID: D2BAE285-5716-4877-8A9B-B1 2BBOC2SF5E
+
+4. ASSIGNMENT: You may not sell, transfer or assign your interest in this lease agreement.
+We may assign this lease agreement. You agree that the rights of any assignee or successor
+will not be subject to any claims, defenses or setoffs that you may have against us.
+5. SURRENDER: At the end of the lease term you may surrender your security deposit as
+payment for the equipment or return the equipment to us. You agree to keep the equipment
+free from any legal process or lien whatsoever. In the event of default, the equipment shall
+revert to us free and clear of any rights or interests that you may have.
+6. EQUIPMENT USE; WARRANTIES: You agree that the equipment will be used for business
+purposes only. You will not move the equipment from the address noted in this agreement
+without our prior written consent. You are responsible for keeping the equipment in good
+working order and repair. We assign the supplier's and manufacturer's warranties, if any, to
+you. You may contact the supplier for any warranties you may have. WE PROVIDE NO
+OTHER WARRANTIES, EXPRESS OR IMPLIED.
+7. INSURANCE; Risk of Loss: You agree to keep the equipment fully insured against loss,
+naming us as “loss payee". You agree to provide us with evidence of insurance acceptable to
+us. Because of increased credit risk when equipment is not insured, you agree to pay us a risk
+charge each month (not a penalty) at .35% of our original equipment cost until you provide
+acceptable proof of insurance. You are still liable for all losses from the date you accept the
+equipment and the risk charge is not in lieu of the insurance requirements.
+8. TAXES; OTHER CHARGES: If we pay any taxes or assessments relating to this lease, to
+the equipment, or its use, we may increase the base rent in the same proportion as the
+expenses bear to our original purchase price of the equipment. A late charge of $35.00 or
+15% of the payment, whichever is greater shall be applied to each payment not received by us
+within ten days of the due date. You agree to pay $35.00 for any returned check or insufficient
+funds. A charge of 3.5% of the payment amount will be assessed for any payment made by
+credit card.
+9. OTHER TERMS: This lease shall be binding when accepted in writing by us and shall be
+governed by the laws of lowa. You agree that the district court of Polk County lowa shall have
+jurisdiction for resolving disputes arising under this lease. You agree to waive any right to a
+jury trial. You agree that this lease agreement contains our entire agreement. Any change
+must be in writing and signed by you and us. You agree a facsimile copy of this agreement or
+electronic signatures may be treated as originals. You agree that any rights conferred upon a
+lessee by Article 2A (Article 13 in lowa) of the Uniform Commercial Code which conflict with
+the terms of this lease are waived. You give us the right to file financing statements. You
+agree to reimburse us for and defend us against any claims for losses or injuries caused by the
+equipment.
+10. DEFAULT AND REMEDIES: If you do not pay rent when due or break any of your other
+promises under this lease, you will be in default. If you are in default, we can require that you
+return the equipment to us AND pay us the remaining balance of the lease payments
+discounted at 6% per annum. If you fail to return the equipment or the equipment is damaged,
+you agree to fully compensate us for any loss of our residual interest in the equipment. We are
+not required to sell, lease or use the equipment to reduce our damages. You agree to pay all
+collection and repossession expenses including attorney fees.
+Accepted by Lessor at Des Moines, lowa Lease Consultants Corporation
+
+iT sD
+On this_13__ Day of October 2022 by_ f Spa (Page 2)
+
+--- PAGE 5 (OCR) ---
+| EXHIBIT ©
+LEASE CONSULTANTS CORPORATION
+"Quality Service Since 1979"
+Loss Report 10/21/2024
+Nathaniel Davis Lease: 73265
+GUTTER NOW LLC
+351 E Bergey St
+Wadsworth, OH 44281
+CHARGES DUE:
+Remaining Contract Payments .......6 20,314.08
+Equipment Residual Value ............$ 1,128.56
+Late Charges per Lease Contract....$ 378.88
+Liquidation Expenses ........ceed -00
+CREDITS APPLIED:
+Security Deposit Applied ........s00008 1,059.68
+6% Present Value Adjustment ............€ 1,122.68
+Proceeds From Sale of Equipment ........$ 01
+Total Loss: $19,639.15
+Definition of Terms (Also refer to the "Default and Remedies" paragraph in the Lease document)
+1, Remaining Contract Payments - equal to the original lease obligation less all payments received
+2. Equipment Residual Value - Lessor's allowed recovery for the leased equipment
+3. Late Charges - Late charges which accrued prior to inactivating the Lease
+4, Liquidation Expenses - includes legal fees and expenses of repossession and equipment re-sale
+5. Security Deposit Applied - refers to any pre-paid deposit and is listed in the Lease documentation
+6. 6% Present Value - credit for the early termination of the Lease
+7. Proceeds From Sale of Equipment - the amount recovered from the sale of leased equipment
+Lease Consultants Corporation
+P.O. Box 71397 * Des Moines, lowa 50325 * 800/325-2605 * staff@leaseconsultants.com
+
+--- PAGE 6 (OCR) ---
+{Yay ., 176393.001
+STARK COUNTY COMMON PLEAS COURT CEE ME TOP an
+SIPC Ce! Darn
+COURTS
+CASE NO: Z MOE
+"Sep,
+sss Senses ss cso csssascssesesssssnssseseecnasseseccsesscnssssessca Ph yy
+H/o, 05
+REQUEST AND INSTRUCTIONS FOR service 0 2 5 C V 0 1 g 3 5
+Haupt
+To Clerk, STARK COUNTY COMMON PLEAS COURT, please issue Complaint for:
+[] Personal Service {] Residence Service ~
+[X] Certified Mail {] Ordinary Mail
+on the defendant(s) as listed below, in the instructions to server.
+DATE: August 26, 2025 (Signed) _. Z qe
+Neil C. Sander (0077715)
+Brian C. Menge (0096844)
+To: Clerk
+You are instructed to make:
+[] Personal Service [] Residence Service
+[X] Certified Mail [] Ordinary Mail
+Upon the following defendant (s) and at the address (s) listed below:
+Gutter Now LLC Nathaniel Davis :
+9277 Cleveland Avenue Northwest 5954 S Main Street
+North Canton OH 44720 New Franklin OH 44216
+ps
+: a

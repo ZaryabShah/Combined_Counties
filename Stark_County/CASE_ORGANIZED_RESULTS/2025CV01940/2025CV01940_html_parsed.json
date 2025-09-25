@@ -1,0 +1,373 @@
+{
+  "file_info": {
+    "source_file": "2025CV01940_details.html",
+    "extraction_date": "2025-09-19T01:02:51.834305",
+    "file_size_bytes": 514022
+  },
+  "case_basic_info": {
+    "case_number": "2025CV01940",
+    "all_case_numbers": [
+      "2025CV01940"
+    ],
+    "case_title": "AMERICAN EXPRESS NATIONAL BANK VS CHRISTOPHER KING",
+    "court": "Stark County Common Pleas Court",
+    "judge": "Heath"
+  },
+  "case_details": {
+    "case_type": "Other Civil",
+    "filed_date": "Sep 2, 2025",
+    "case_status": "Open Case",
+    "next_action": "None"
+  },
+  "financial_info": {
+    "costs": "$225.84",
+    "costs_numeric": 225.84,
+    "payments": "$212.00",
+    "payments_numeric": 212.0,
+    "balance": "$13.84 Pay Now",
+    "balance_numeric": 13.84,
+    "pay_now_available": true
+  },
+  "parties": [
+    {
+      "type": "Plaintiff",
+      "name": "AMERICAN EXPRESS NATIONAL BANK",
+      "address": "C/O LEVY AND ASSOCIATES LLC COLUMBUS OH 43218",
+      "attorneys": [
+        {
+          "name": "ERIN ENDERLE"
+        },
+        {
+          "name": "HAL BURKE"
+        },
+        {
+          "name": "EDEN SARVER"
+        },
+        {
+          "name": "FRANK ZAMARY"
+        }
+      ]
+    },
+    {
+      "type": "Defendant",
+      "name": "KING, CHRISTOPHER",
+      "address": "2014 E MAIN ST LOUISVILLE OH 44641",
+      "attorneys": []
+    }
+  ],
+  "attorneys": [
+    {
+      "name": "ERIN ENDERLE",
+      "firm": "LEVY AND ASSOCIATES LLC",
+      "attorney_number": "0081407",
+      "phone": "614-898-5200",
+      "fax": "",
+      "address": "P O BOX 182423COLUMBUS OH 43218"
+    },
+    {
+      "name": "HAL BURKE",
+      "attorney_number": "0069015",
+      "phone": "419-243-2283",
+      "fax": "419-243-3567",
+      "address": "PO BOX 1335TOLEDO OH 43603"
+    },
+    {
+      "name": "EDEN SARVER",
+      "firm": "LEVY & ASSOCIATES LLC",
+      "attorney_number": "0074919",
+      "phone": "6148985200",
+      "fax": "",
+      "address": "PO BOX 182423COLUMBUS OH 43218"
+    },
+    {
+      "name": "FRANK ZAMARY",
+      "firm": "LEVY AND ASSOCIATES LLC",
+      "attorney_number": "0093443",
+      "phone": "614-898-5200",
+      "fax": "",
+      "address": "P O BOX 182423COLUMBUS OH 43218"
+    },
+    {
+      "name": "ERIN ENDERLE",
+      "firm": "LEVY AND ASSOCIATES LLC",
+      "attorney_number": "0081407",
+      "phone": "614-898-5200",
+      "fax": "",
+      "address": "P O BOX 182423COLUMBUS OH 43218"
+    },
+    {
+      "name": "HAL BURKE",
+      "attorney_number": "0069015",
+      "phone": "419-243-2283",
+      "fax": "419-243-3567",
+      "address": "PO BOX 1335TOLEDO OH 43603"
+    },
+    {
+      "name": "EDEN SARVER",
+      "firm": "LEVY & ASSOCIATES LLC",
+      "attorney_number": "0074919",
+      "phone": "6148985200",
+      "fax": "",
+      "address": "PO BOX 182423COLUMBUS OH 43218"
+    },
+    {
+      "name": "FRANK ZAMARY",
+      "firm": "LEVY AND ASSOCIATES LLC",
+      "attorney_number": "0093443",
+      "phone": "614-898-5200",
+      "fax": "",
+      "address": "P O BOX 182423COLUMBUS OH 43218"
+    }
+  ],
+  "docket_entries": [
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$10.84",
+      "description": "POSTAGE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$25.00",
+      "description": "CLERK",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$6.00",
+      "description": "DATA COST",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$25.74",
+      "description": "H.B. 171 (LEGAL AID)",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$0.26",
+      "description": "H.B. 171 (CLERK)",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$20.00",
+      "description": "CLERK DATA COSTS",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$60.00",
+      "description": "COURT RESOLUTION FEE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$65.00",
+      "description": "COMPLAINT - COURT",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$10.00",
+      "description": "SECURITY",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$3.00",
+      "description": "ISSUING",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "type.": "",
+      "amount": "$323.00",
+      "receipt no.": "CV511343",
+      "amount refunded": "$0.00"
+    },
+    {
+      "date": "None"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "DEPOSIT RECEIVED FROM LEVY & ASSOCIATES LLC RECEIPT NO. CV511343 IN THE AMOUNT OF $323.00"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CHRISTOPHER KING BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241870 (###446412025CV01940000!!!);"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "DESIGNATION FORM FILED"
+    },
+    {
+      "date": "Sep 16, 2025",
+      "pdf": "",
+      "docket entry": "SERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO CHRISTOPHER  KING  2014 E MAIN ST  LOUISVILLE OH 44641 ON 09-08-2025"
+    }
+  ],
+  "case_events": [
+    {
+      "text": "DEPOSIT RECEIVED FROM LEVY & ASSOCIATES LLC RECEIPT NO. CV511343 IN THE AMOUNT OF $323.00",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CHRISTOPHER KING BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241870 (###446412025CV01940000!!!);",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "DESIGNATION FORM FILED",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "SERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO CHRISTOPHER  KING  2014 E MAIN ST  LOUISVILLE OH 44641 ON 09-08-2025",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "type": "service_tracking",
+      "tracking_numbers": [
+        "9414814903680975241870",
+        "9414814903680975241870"
+      ]
+    },
+    {
+      "type": "complaint_filed",
+      "description": "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CHRISTOPHER KING BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241870 (###446412025CV01940000!!!);\n\n\n\nSep 2, 2025\n\nDESIGNATION FORM FILED\n\n\n\nSep 16, 2025\n\nSERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO CHRISTOPHER  KING  2014 E MAIN ST  LOUISVILLE OH 44641 ON 09-08-2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n Loading."
+    }
+  ],
+  "documents": [
+    {
+      "type": "link",
+      "href": "/#/profile",
+      "text": "User Profile"
+    },
+    {
+      "type": "link",
+      "href": "#/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "efile",
+      "href": "#/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "link",
+      "href": "/assets/pdf/TAYLOR1.pdf",
+      "text": "Taylor Alert Form"
+    },
+    {
+      "type": "link",
+      "href": "/assets/pdf/do not buy 8-5-21.zip",
+      "text": "Do Not Buy List"
+    },
+    {
+      "type": "link",
+      "href": "#/admin/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "efile",
+      "href": "#/admin/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "link",
+      "href": "/#/efile?start=true&caseNumber=2025CV01940",
+      "text": ""
+    },
+    {
+      "type": "efile",
+      "href": "/#/efile?start=true&caseNumber=2025CV01940",
+      "text": ""
+    }
+  ],
+  "json_data": {
+    "raw_json_explorer": "{+case: {...year: \"2025\",type: \"CV\",no: \"01940\",full: \"2025CV01940\"},+dates: {...filing: \"2025-09-02T00:00:00.000Z\",disposition: null},+balance: {...total: 13.84,costs: 13.84,paid: 212,+costBreakdown: [...]},+sentence: {...costs: 225.84,costsSuspended: 0},_id: \"68b740da2828b28464c9743f\",key: 149161,court: \"CPC\",type: \"CV\",caption: \"AMERICAN EXPRESS NATIONAL BANK VS CHRISTOPHER KING\",sealed: false,+participants: [...+ {...type: \"P\",+attorneys: [...+ {...+name: {...first: \"ERIN\",middle: \"COLLEEN\",last: \"ENDERLE\",firm: \"LEVY AND ASSOCIATES LLC\"},+address: {...line1: \"P O BOX 182423\",line2: null,city: \"COLUMBUS\",state: \"OH\",zip: \"43218\"},+phone: {...+other: [...],work: \"614-898-5200\",fax: null},_id: \"55a910259ac4dcf03a5a71e1\",created: \"2015-07-17T14:24:37.608Z\",updated: \"2025-09-18T14:37:34.721Z\",supremeCourtNo: \"0081407\",email: null,__v: 0,$$hashKey: \"object:5087\"},+ {...+name: {...first: \"HAL\",middle: \"D\",last: \"BURKE\",firm: null},+address: {...line1: \"PO BOX 1335\",city: \"TOLEDO\",state: \"OH\",zip: \"43603\"},+phone: {...+other: [...],work: \"419-243-2283\",fax: \"419-243-3567\"},_id: \"55b381fe8551b711795ed329\",created: \"2015-07-25T12:33:02.236Z\",updated: \"2025-09-18T12:30:19.383Z\",supremeCourtNo: \"0069015\",email: null,__v: 0,$$hashKey: \"object:5088\"},+ {...+name: {...first: \"EDEN\",middle: null,last: \"SARVER\",firm: \"LEVY & ASSOCIATES LLC\"},+address: {...line1: \"PO BOX 182423\",city: \"COLUMBUS\",state: \"OH\",zip: \"43218\"},+phone: {...+other: [...],work: \"6148985200\",fax: null},_id: \"643d4d6a21eb6a21f0c55096\",supremeCourtNo: \"0074919\",email: null,updated: \"2025-09-18T15:12:59.738Z\",created: \"2023-04-17T13:45:14.775Z\",__v: 0,$$hashKey: \"object:5089\"},+ {...+name: {...first: \"FRANK\",middle: null,last: \"ZAMARY\",firm: \"LEVY AND ASSOCIATES LLC\"},+address: {...line1: \"P O BOX 182423\",line2: null,city: \"COLUMBUS\",state: \"OH\",zip: \"43218\"},+phone: {...+other: [...],work: \"614-898-5200\",fax: null},_id: \"681e2a2b20b0e7f7058fc3ac\",supremeCourtNo: \"0093443\",email: null,updated: \"2025-09-18T04:04:13.951Z\",created: \"2025-05-09T16:15:39.150Z\",__v: 0,$$hashKey: \"object:5090\"}],+address: {...line1: \"C/O LEVY AND ASSOCIATES LLC\",line2: \"PO BOX 182423\",city: \"COLUMBUS\",state: \"OH\",zip: \"43218\"},+name: {...first: null,middle: null,last: \"AMERICAN EXPRESS NATIONAL BANK\",suffix: null,full: \"AMERICAN EXPRESS NATIONAL BANK\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:5099\"},+ {...type: \"D\",+attorneys: [...],+address: {...line1: \"2014 E MAIN ST\",line2: null,city: \"LOUISVILLE\",state: \"OH\",zip: \"44641\"},+name: {...first: \"CHRISTOPHER\",middle: null,last: \"KING\",suffix: null,full: \"KING, CHRISTOPHER\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:5100\"}],+dockets: [...+ {...key: 4315483,date: \"2025-09-02T00:00:00.000Z\",seq: 1,code: \"CASH\",text: \"DEPOSIT RECEIVED FROM LEVY & ASSOCIATES LLC RECEIPT NO. CV511343 IN THE AMOUNT OF $323.00\",_id: \"68cb83f777491d8558a271b2\",image: false},+ {...key: 4315501,date: \"2025-09-02T00:00:00.000Z\",seq: 2,code: \"5305\",text: \"COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CHRISTOPHER KING BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241870 (###446412025CV01940000!!!);\",_id: \"68cb83f777491d8558a271b3\",image: true},+ {...key: 4315502,date: \"2025-09-02T00:00:00.000Z\",seq: 3,code: \"9999\",text: \"DESIGNATION FORM FILED\",_id: \"68cb83f777491d8558a271b4\",image: true},+ {...key: 4319059,date: \"2025-09-16T09:14:13.000Z\",seq: 4,code: \"6310C\",text: \"SERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO CHRISTOPHER  KING  2014 E MAIN ST  LOUISVILLE OH 44641 ON 09-08-2025\",_id: \"68cb83f777491d8558a271b5\",image: true}],+hearings: [...],+costs: [...+ {...key: 4667803,description: \"POSTAGE\",amount: 10.84,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271b6\"},+ {...key: 4666906,description: \"CLERK\",amount: 25,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271b7\"},+ {...key: 4666907,description: \"DATA COST\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271b8\"},+ {...key: 4666908,description: \"H.B. 171 (LEGAL AID)\",amount: 25.74,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271b9\"},+ {...key: 4666909,description: \"H.B. 171 (CLERK)\",amount: 0.26,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271ba\"},+ {...key: 4666910,description: \"CLERK DATA COSTS\",amount: 20,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271bb\"},+ {...key: 4666911,description: \"COURT RESOLUTION FEE\",amount: 60,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271bc\"},+ {...key: 4666912,description: \"COMPLAINT - COURT\",amount: 65,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271bd\"},+ {...key: 4666913,description: \"SECURITY\",amount: 10,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271be\"},+ {...key: 4667014,description: \"ISSUING\",amount: 3,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271bf\"}],+receipts: [...+ {...amount: 323,date: \"2025-09-02T00:00:00.000Z\",receiptNo: \"CV511343\",+detail: [...],_id: \"68cb83f777491d8558a271c0\"}],+charges: [...],+parentCases: [...],+childCases: [...],scCode: \"H\",judge: \"54be8ba4fc99ccdb0adff359\",updated: \"2025-09-18T04:00:56.436Z\",created: \"2025-09-02T19:09:14.667Z\",__v: 0,restangularEtag: \"W/\"139c-dtbs4CHrXo1ctEL4cNt03U3EAww\"\",route: \"case\",reqParams: null,restangularized: true,fromServer: true,+parentResource: {...route: \"court\",parentResource: null,_id: \"CPC\"},restangularCollection: false}",
+    "case_number_from_json": "2025CV01940",
+    "filing_date": "2025-09-02T00:00:00.000Z",
+    "numeric_values": [
+      "2025",
+      "01940",
+      "43218",
+      "0081407",
+      "43603",
+      "0069015",
+      "43218",
+      "6148985200",
+      "0074919",
+      "43218",
+      "0093443",
+      "43218",
+      "44641",
+      "5305",
+      "9999"
+    ]
+  },
+  "raw_text_content": [
+    "Briefcase",
+    "Complaints / Booking",
+    "Judges",
+    "Service Monitor",
+    "Case Information",
+    "Assigned to Judge Heath in Stark County Common Pleas Court",
+    "Filed by",
+    "Filed by",
+    "This case is sealed.",
+    "Case Type",
+    "Filed On",
+    "Case Status",
+    "Open Case",
+    "Balance",
+    "Lower Court Case Info",
+    "Case #",
+    "Assigned to Judge",
+    "Panel Judges",
+    "Attorney",
+    "Plaintiff",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Defendant",
+    "Case Status",
+    "Open Case",
+    "Attorney",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Balance",
+    "DEFENDANT IS IN STARK COUNTY JAIL",
+    "Case Financials",
+    "COURT RESOLUTION FEE",
+    "COMPLAINT - COURT",
+    "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CHRISTOPHER KING BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241870 (###446412025CV01940000!!!);",
+    "DESIGNATION FORM FILED",
+    "SERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO CHRISTOPHER  KING  2014 E MAIN ST  LOUISVILLE OH 44641 ON 09-08-2025",
+    "{+case: {...year: \"2025\",type: \"CV\",no: \"01940\",full: \"2025CV01940\"},+dates: {...filing: \"2025-09-02T00:00:00.000Z\",disposition: null},+balance: {...total: 13.84,costs: 13.84,paid: 212,+costBreakdown: [...]},+sentence: {...costs: 225.84,costsSuspended: 0},_id: \"68b740da2828b28464c9743f\",key: 149161,court: \"CPC\",type: \"CV\",caption: \"AMERICAN EXPRESS NATIONAL BANK VS CHRISTOPHER KING\",sealed: false,+participants: [...+ {...type: \"P\",+attorneys: [...+ {...+name: {...first: \"ERIN\",middle: \"COLLEEN\",last: \"ENDERLE\",firm: \"LEVY AND ASSOCIATES LLC\"},+address: {...line1: \"P O BOX 182423\",line2: null,city: \"COLUMBUS\",state: \"OH\",zip: \"43218\"},+phone: {...+other: [...],work: \"614-898-5200\",fax: null},_id: \"55a910259ac4dcf03a5a71e1\",created: \"2015-07-17T14:24:37.608Z\",updated: \"2025-09-18T14:37:34.721Z\",supremeCourtNo: \"0081407\",email: null,__v: 0,$$hashKey: \"object:5087\"},+ {...+name: {...first: \"HAL\",middle: \"D\",last: \"BURKE\",firm: null},+address: {...line1: \"PO BOX 1335\",city: \"TOLEDO\",state: \"OH\",zip: \"43603\"},+phone: {...+other: [...],work: \"419-243-2283\",fax: \"419-243-3567\"},_id: \"55b381fe8551b711795ed329\",created: \"2015-07-25T12:33:02.236Z\",updated: \"2025-09-18T12:30:19.383Z\",supremeCourtNo: \"0069015\",email: null,__v: 0,$$hashKey: \"object:5088\"},+ {...+name: {...first: \"EDEN\",middle: null,last: \"SARVER\",firm: \"LEVY & ASSOCIATES LLC\"},+address: {...line1: \"PO BOX 182423\",city: \"COLUMBUS\",state: \"OH\",zip: \"43218\"},+phone: {...+other: [...],work: \"6148985200\",fax: null},_id: \"643d4d6a21eb6a21f0c55096\",supremeCourtNo: \"0074919\",email: null,updated: \"2025-09-18T15:12:59.738Z\",created: \"2023-04-17T13:45:14.775Z\",__v: 0,$$hashKey: \"object:5089\"},+ {...+name: {...first: \"FRANK\",middle: null,last: \"ZAMARY\",firm: \"LEVY AND ASSOCIATES LLC\"},+address: {...line1: \"P O BOX 182423\",line2: null,city: \"COLUMBUS\",state: \"OH\",zip: \"43218\"},+phone: {...+other: [...],work: \"614-898-5200\",fax: null},_id: \"681e2a2b20b0e7f7058fc3ac\",supremeCourtNo: \"0093443\",email: null,updated: \"2025-09-18T04:04:13.951Z\",created: \"2025-05-09T16:15:39.150Z\",__v: 0,$$hashKey: \"object:5090\"}],+address: {...line1: \"C/O LEVY AND ASSOCIATES LLC\",line2: \"PO BOX 182423\",city: \"COLUMBUS\",state: \"OH\",zip: \"43218\"},+name: {...first: null,middle: null,last: \"AMERICAN EXPRESS NATIONAL BANK\",suffix: null,full: \"AMERICAN EXPRESS NATIONAL BANK\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:5099\"},+ {...type: \"D\",+attorneys: [...],+address: {...line1: \"2014 E MAIN ST\",line2: null,city: \"LOUISVILLE\",state: \"OH\",zip: \"44641\"},+name: {...first: \"CHRISTOPHER\",middle: null,last: \"KING\",suffix: null,full: \"KING, CHRISTOPHER\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:5100\"}],+dockets: [...+ {...key: 4315483,date: \"2025-09-02T00:00:00.000Z\",seq: 1,code: \"CASH\",text: \"DEPOSIT RECEIVED FROM LEVY & ASSOCIATES LLC RECEIPT NO. CV511343 IN THE AMOUNT OF $323.00\",_id: \"68cb83f777491d8558a271b2\",image: false},+ {...key: 4315501,date: \"2025-09-02T00:00:00.000Z\",seq: 2,code: \"5305\",text: \"COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CHRISTOPHER KING BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241870 (###446412025CV01940000!!!);\",_id: \"68cb83f777491d8558a271b3\",image: true},+ {...key: 4315502,date: \"2025-09-02T00:00:00.000Z\",seq: 3,code: \"9999\",text: \"DESIGNATION FORM FILED\",_id: \"68cb83f777491d8558a271b4\",image: true},+ {...key: 4319059,date: \"2025-09-16T09:14:13.000Z\",seq: 4,code: \"6310C\",text: \"SERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO CHRISTOPHER  KING  2014 E MAIN ST  LOUISVILLE OH 44641 ON 09-08-2025\",_id: \"68cb83f777491d8558a271b5\",image: true}],+hearings: [...],+costs: [...+ {...key: 4667803,description: \"POSTAGE\",amount: 10.84,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271b6\"},+ {...key: 4666906,description: \"CLERK\",amount: 25,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271b7\"},+ {...key: 4666907,description: \"DATA COST\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271b8\"},+ {...key: 4666908,description: \"H.B. 171 (LEGAL AID)\",amount: 25.74,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271b9\"},+ {...key: 4666909,description: \"H.B. 171 (CLERK)\",amount: 0.26,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271ba\"},+ {...key: 4666910,description: \"CLERK DATA COSTS\",amount: 20,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271bb\"},+ {...key: 4666911,description: \"COURT RESOLUTION FEE\",amount: 60,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271bc\"},+ {...key: 4666912,description: \"COMPLAINT - COURT\",amount: 65,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271bd\"},+ {...key: 4666913,description: \"SECURITY\",amount: 10,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271be\"},+ {...key: 4667014,description: \"ISSUING\",amount: 3,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f777491d8558a271bf\"}],+receipts: [...+ {...amount: 323,date: \"2025-09-02T00:00:00.000Z\",receiptNo: \"CV511343\",+detail: [...],_id: \"68cb83f777491d8558a271c0\"}],+charges: [...],+parentCases: [...],+childCases: [...],scCode: \"H\",judge: \"54be8ba4fc99ccdb0adff359\",updated: \"2025-09-18T04:00:56.436Z\",created: \"2025-09-02T19:09:14.667Z\",__v: 0,restangularEtag: \"W/\"139c-dtbs4CHrXo1ctEL4cNt03U3EAww\"\",route: \"case\",reqParams: null,restangularized: true,fromServer: true,+parentResource: {...route: \"court\",parentResource: null,_id: \"CPC\"},restangularCollection: false}"
+  ],
+  "meta_information": {
+    "page_title": "",
+    "meta_tags": {
+      "description": "Stark County CJIS",
+      "author": "Stark County",
+      "HandheldFriendly": "True",
+      "MobileOptimized": "320",
+      "viewport": "width=device-width, initial-scale=1"
+    }
+  }
+}

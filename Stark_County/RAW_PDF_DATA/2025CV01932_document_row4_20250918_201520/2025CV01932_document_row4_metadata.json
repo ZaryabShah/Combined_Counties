@@ -1,0 +1,40 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01932\\2025CV01932_document_row4.pdf",
+  "pdf_filename": "2025CV01932_document_row4.pdf",
+  "file_size": 36268,
+  "extraction_timestamp": "2025-09-18T20:15:19.105526",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 1,
+  "total_characters": 3917,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "Lyi\nChe Ws ity\nStag ee Uae,\nSTARK COUNTY COMMON PLEAS COURT COU CURT\nCIVIL DESIGNATION FORM. 4, Out\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ASisoqarery. (@)\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND AL Al\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. Ld Say\nCASE NUMBER 90250V01932\nPLAINTIFF Tiffany R. Wright, etc., et al.\nws Heath\nDEFENDANT __E-Tank, LTD, et al.\nHas this case been previously filed and dismissed? Yes _X_No. If yes, list case no. and\njudge.\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES: PLACE (X) IN ONE CATEGORY ONLY\n{} A. Professional Tort {} E. Foreclosure\n{ } Medical Malpractice\n{ } Dental Malpractice\n{ } Optometric Malpractice {} F. Administrative Appeal\n{ }Chiropractic Malpractice\n{ } Legal Malpractice { } G. Complex Litigation Classification Requested\n{ } Other Malpractice\n{} B. Product Liability\n{} H. Other Civil\n{3 C. Other Tort {} Contract Case\n{} Personal Injury {} Miscellaneous Civil\n{x} Personal Injury- Auto {} Real Property\n{ } Miscellaneous {} Consumer Sales Practices Act\n{} Credit Card Case\n{} D. Workers Compensation\nBrief Factual Summary: :\nPlease see complaint\nDescription of damages including all special damages to date:\nPlease see complaint\nDo you think this case should be referred to the Court Mediation Program at this time?__Yes_XNo\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)?___— Yes__X_No ;\nNurenberg, Paris, Heller & McCarthy. Co., LPA Joshua D. Payne. Esq.\nFirm Name (Print or Type) ‘Attorney o} Rey Print or Type) :\n600 Superior Ave. E., STE 1200, Cleveland, OH 44114 O) bBre\nAddress Stgyature 4\n216-621-2300 “0101244\nTelephone Attorney Registration Number\nREV. 9/09\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\nLyi\nChe Ws ity\nStag ee Uae,\nSTARK COUNTY COMMON PLEAS COURT COU CURT\nCIVIL DESIGNATION FORM. 4, Out\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ASisoqarery. (@)\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND AL Al\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. Ld Say\nCASE NUMBER 90250V01932\nPLAINTIFF Tiffany R. Wright, etc., et al.\nws Heath\nDEFENDANT __E-Tank, LTD, et al.\nHas this case been previously filed and dismissed? Yes _X_No. If yes, list case no. and\njudge.\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES: PLACE (X) IN ONE CATEGORY ONLY\n{} A. Professional Tort {} E. Foreclosure\n{ } Medical Malpractice\n{ } Dental Malpractice\n{ } Optometric Malpractice {} F. Administrative Appeal\n{ }Chiropractic Malpractice\n{ } Legal Malpractice { } G. Complex Litigation Classification Requested\n{ } Other Malpractice\n{} B. Product Liability\n{} H. Other Civil\n{3 C. Other Tort {} Contract Case\n{} Personal Injury {} Miscellaneous Civil\n{x} Personal Injury- Auto {} Real Property\n{ } Miscellaneous {} Consumer Sales Practices Act\n{} Credit Card Case\n{} D. Workers Compensation\nBrief Factual Summary: :\nPlease see complaint\nDescription of damages including all special damages to date:\nPlease see complaint\nDo you think this case should be referred to the Court Mediation Program at this time?__Yes_XNo\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)?___— Yes__X_No ;\nNurenberg, Paris, Heller & McCarthy. Co., LPA Joshua D. Payne. Esq.\nFirm Name (Print or Type) ‘Attorney o} Rey Print or Type) :\n600 Superior Ave. E., STE 1200, Cleveland, OH 44114 O) bBre\nAddress Stgyature 4\n216-621-2300 “0101244\nTelephone Attorney Registration Number\nREV. 9/09\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[3917 characters - see 2025CV01932_document_row4_raw_text.txt]",
+  "best_extraction": "ocr"
+}

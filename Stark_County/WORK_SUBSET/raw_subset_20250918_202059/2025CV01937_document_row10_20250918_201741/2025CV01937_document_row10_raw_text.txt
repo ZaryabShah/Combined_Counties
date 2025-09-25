@@ -1,0 +1,129 @@
+PDF FILE: 2025CV01937_document_row10.pdf
+EXTRACTION TIMESTAMP: 2025-09-18T20:17:40.321221
+FILE SIZE: 48720 bytes
+PAGE COUNT: 2
+METHODS USED: PyPDF2, pdfplumber, OCR
+BEST METHOD: ocr
+================================================================================
+
+
+==================== OCR EXTRACTION ====================
+a” LYNN MK TOD AR,
+CLERK CE SRS
+STARK COUN Ei
+2025
+SEP IS PH 3.59
+IN THE COURT OF COMMON PLEAS OF STARK COUNTY, OHIO
+CITIZENS BANK, NA, ETC. CASE NO. 2025 CV 01937
+Plaintiff, JUDGE HEATH
+v.
+AFFIDAVIT FOR SERVICE
+THE ESTATE OF EUGENE P. BY PUBLICATION
+STEINMAN, ET AL.
+Defendants.
+STATE OF OHIO )
+) ss:
+COUNTY OF LUCAS )
+
+I, Johna M. Bella, being first duly sworn, according to law, deposes and states as follows:
+
+1.) That I am an attorney for Plaintiff in the above entitled action;
+
+2.) Plaintiff has no further information regarding Defendants the unknown spouse,
+creditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or
+assigns, and their spouses, creditors, executors, executrices, administrators, heirs at law, next of kin,
+legatees, devisees, and/or assigns, if any, of Eugene P. Steinman and the unknown spouse, creditors,
+executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns, and
+their spouses, creditors, executors, executrices, administrators, heirs at law, next of kin, legatees,
+
+“\
+N
+&
+8
+£
+Ry
+
+i
+é
+devisees, and/or assigns, if any, of Beverly J. Steinman and is not, therefore, able to obtain an
+address thereby rendering service by publication necessary and thus permissible under R.C. 2703. 14,
+Affiant further saith naught.
+ZA
+Bélla (0934567)
+ORANSON, PARKER & BELLA
+405 Madison Ave/ Suite 2200
+Toledo, Ohio 43604
+Telephone (419) 244-9500
+Facsimile (419) 244-9510
+Sworn to before me and subscribed in my presence by a person known to me this 8
+day of September, 2025.
+tiie Yau pA MMe, _
+é RAN Laura A. Estrada ary Public
+A ets ‘|< Notary Public, State of Ohlo
+Ege tcascy) 2 My Commission Expires:
+iA é May 24, 2027
+ae .
+2
+
+
+
+
+--- OCR PAGE-BY-PAGE BREAKDOWN ---
+--- PAGE 1 (OCR) ---
+a” LYNN MK TOD AR,
+CLERK CE SRS
+STARK COUN Ei
+2025
+SEP IS PH 3.59
+IN THE COURT OF COMMON PLEAS OF STARK COUNTY, OHIO
+CITIZENS BANK, NA, ETC. CASE NO. 2025 CV 01937
+Plaintiff, JUDGE HEATH
+v.
+AFFIDAVIT FOR SERVICE
+THE ESTATE OF EUGENE P. BY PUBLICATION
+STEINMAN, ET AL.
+Defendants.
+STATE OF OHIO )
+) ss:
+COUNTY OF LUCAS )
+
+I, Johna M. Bella, being first duly sworn, according to law, deposes and states as follows:
+
+1.) That I am an attorney for Plaintiff in the above entitled action;
+
+2.) Plaintiff has no further information regarding Defendants the unknown spouse,
+creditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or
+assigns, and their spouses, creditors, executors, executrices, administrators, heirs at law, next of kin,
+legatees, devisees, and/or assigns, if any, of Eugene P. Steinman and the unknown spouse, creditors,
+executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns, and
+their spouses, creditors, executors, executrices, administrators, heirs at law, next of kin, legatees,
+
+“\
+N
+&
+8
+£
+Ry
+
+--- PAGE 2 (OCR) ---
+i
+é
+devisees, and/or assigns, if any, of Beverly J. Steinman and is not, therefore, able to obtain an
+address thereby rendering service by publication necessary and thus permissible under R.C. 2703. 14,
+Affiant further saith naught.
+ZA
+Bélla (0934567)
+ORANSON, PARKER & BELLA
+405 Madison Ave/ Suite 2200
+Toledo, Ohio 43604
+Telephone (419) 244-9500
+Facsimile (419) 244-9510
+Sworn to before me and subscribed in my presence by a person known to me this 8
+day of September, 2025.
+tiie Yau pA MMe, _
+é RAN Laura A. Estrada ary Public
+A ets ‘|< Notary Public, State of Ohlo
+Ege tcascy) 2 My Commission Expires:
+iA é May 24, 2027
+ae .
+2

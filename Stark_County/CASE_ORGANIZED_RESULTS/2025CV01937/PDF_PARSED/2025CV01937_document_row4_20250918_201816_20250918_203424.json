@@ -1,0 +1,43 @@
+{
+  "case_number": "2025CV01937",
+  "filing_date": null,
+  "case_type": "FORECLOSURE",
+  "court": "COURT OF COMMON PLEAS, STARK COUNTY, OHIO",
+  "county": "CUYAHOGA",
+  "plaintiff": "CITIZENS BANK NA FKA RBS CITIZENS NA",
+  "primary_defendant": "JENNIFER BEGGS",
+  "all_defendants": [
+    "JENNIFER BEGGS",
+    "ESTATE OF EUGENE P STEINMAN",
+    "THOMAS P SEMPLE"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "JGHNA BELLA",
+      "bar_number": null,
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": "405 MADISON AVENUE\nSUITE 2200\nTOLEDO, OH 43604"
+    }
+  ],
+  "document_type": "SUMMONS",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:34:24.505075",
+  "folder_name": "2025CV01937_document_row4_20250918_201816",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row4_20250918_201816\\2025CV01937_document_row4_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": "PERSONAL: IN OFFICE-PICK UP",
+    "cause_of_action": null
+  },
+  "ai_confidence": "MEDIUM",
+  "processing_notes": []
+}

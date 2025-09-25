@@ -1,0 +1,289 @@
+{
+  "file_info": {
+    "source_file": "2025CV01941_details.html",
+    "extraction_date": "2025-09-19T01:02:51.913590",
+    "file_size_bytes": 491992
+  },
+  "case_basic_info": {
+    "case_number": "2025CV01941",
+    "all_case_numbers": [
+      "2025CV01941"
+    ],
+    "case_title": "CAPITAL ONE NA VS CONG C LE",
+    "court": "Stark County Common Pleas Court",
+    "judge": "Farmer"
+  },
+  "case_details": {
+    "case_type": "Other Civil",
+    "filed_date": "Sep 2, 2025",
+    "case_status": "Open Case",
+    "next_action": "None"
+  },
+  "financial_info": {
+    "costs": "$225.56",
+    "costs_numeric": 225.56,
+    "payments": "$212.00",
+    "payments_numeric": 212.0,
+    "balance": "$13.56 Pay Now",
+    "balance_numeric": 13.56,
+    "pay_now_available": true
+  },
+  "parties": [
+    {
+      "type": "Plaintiff",
+      "name": "CAPITAL ONE NA  SBM TO DISCOVER BANK",
+      "address": "4590 E BROAD ST COLUMBUS OH 43213",
+      "attorneys": [
+        {
+          "name": "ALEXANDER WEINBERG"
+        }
+      ]
+    },
+    {
+      "type": "Defendant",
+      "name": "LE, CONG C",
+      "address": "1516 WISTERIA AVE SW HARTVILLE OH 44632",
+      "attorneys": []
+    }
+  ],
+  "attorneys": [
+    {
+      "name": "ALEXANDER WEINBERG",
+      "firm": "WELTMAN, WEINBERG & REIS LPA (CLEV)",
+      "attorney_number": "0090421",
+      "phone": "216-739-5100",
+      "fax": "216-739-5072",
+      "address": "5990 WEST CREEK RD SUITE 200INDEPENDENCE OH 44131"
+    },
+    {
+      "name": "ALEXANDER WEINBERG",
+      "firm": "WELTMAN, WEINBERG & REIS LPA (CLEV)",
+      "attorney_number": "0090421",
+      "phone": "216-739-5100",
+      "fax": "216-739-5072",
+      "address": "5990 WEST CREEK RD SUITE 200INDEPENDENCE OH 44131"
+    }
+  ],
+  "docket_entries": [
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$10.56",
+      "description": "POSTAGE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$25.00",
+      "description": "CLERK",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$6.00",
+      "description": "DATA COST",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$25.74",
+      "description": "H.B. 171 (LEGAL AID)",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$0.26",
+      "description": "H.B. 171 (CLERK)",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$20.00",
+      "description": "CLERK DATA COSTS",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$60.00",
+      "description": "COURT RESOLUTION FEE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$65.00",
+      "description": "COMPLAINT - COURT",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$10.00",
+      "description": "SECURITY",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$3.00",
+      "description": "ISSUING",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "type.": "",
+      "amount": "$323.00",
+      "receipt no.": "CV511344",
+      "amount refunded": "$0.00"
+    },
+    {
+      "date": "None"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "DEPOSIT RECEIVED FROM WELTMAN WEINBERG & REIS CO LPA RECEIPT NO. CV511344 IN THE AMOUNT OF $323.00"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CONG LE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241887 (###446322025CV01941000!!!);"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "DESIGNATION FORM FILED"
+    }
+  ],
+  "case_events": [
+    {
+      "text": "DEPOSIT RECEIVED FROM WELTMAN WEINBERG & REIS CO LPA RECEIPT NO. CV511344 IN THE AMOUNT OF $323.00",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CONG LE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241887 (###446322025CV01941000!!!);",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "DESIGNATION FORM FILED",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "type": "service_tracking",
+      "tracking_numbers": [
+        "9414814903680975241887",
+        "9414814903680975241887"
+      ]
+    },
+    {
+      "type": "complaint_filed",
+      "description": "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CONG LE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241887 (###446322025CV01941000!!!);\n\n\n\nSep 2, 2025\n\nDESIGNATION FORM FILED\n\n\n\n\n\n\n\n\n\n\n\n\n\n Loading."
+    }
+  ],
+  "documents": [
+    {
+      "type": "link",
+      "href": "/#/profile",
+      "text": "User Profile"
+    },
+    {
+      "type": "link",
+      "href": "#/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "efile",
+      "href": "#/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "link",
+      "href": "/assets/pdf/TAYLOR1.pdf",
+      "text": "Taylor Alert Form"
+    },
+    {
+      "type": "link",
+      "href": "/assets/pdf/do not buy 8-5-21.zip",
+      "text": "Do Not Buy List"
+    },
+    {
+      "type": "link",
+      "href": "#/admin/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "efile",
+      "href": "#/admin/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "link",
+      "href": "/#/efile?start=true&caseNumber=2025CV01941",
+      "text": ""
+    },
+    {
+      "type": "efile",
+      "href": "/#/efile?start=true&caseNumber=2025CV01941",
+      "text": ""
+    }
+  ],
+  "json_data": {
+    "raw_json_explorer": "{+case: {...year: \"2025\",type: \"CV\",no: \"01941\",full: \"2025CV01941\"},+dates: {...filing: \"2025-09-02T00:00:00.000Z\",disposition: null},+balance: {...total: 13.56,costs: 13.56,paid: 212,+costBreakdown: [...]},+sentence: {...costs: 225.56,costsSuspended: 0},_id: \"68b7429c649ef3bcf9ab7b0a\",key: 149162,court: \"CPC\",type: \"CV\",caption: \"CAPITAL ONE NA VS CONG C LE\",sealed: false,+participants: [...+ {...type: \"P\",+attorneys: [...+ {...+name: {...first: \"ALEXANDER\",middle: null,last: \"WEINBERG\",firm: \"WELTMAN, WEINBERG & REIS LPA (CLEV)\"},+address: {...line1: \"5990 WEST CREEK RD SUITE 200\",city: \"INDEPENDENCE\",state: \"OH\",zip: \"44131\"},+phone: {...+other: [...],work: \"216-739-5100\",fax: \"216-739-5072\"},_id: \"5efdeccfbf813a17228ddbcb\",created: \"2020-07-02T14:18:55.804Z\",updated: \"2025-09-18T15:02:04.887Z\",supremeCourtNo: \"0090421\",__v: 0,email: \"BROATTY@WELTMAN.COM\",$$hashKey: \"object:2768\"}],+address: {...line1: \"4590 E BROAD ST\",line2: null,city: \"COLUMBUS\",state: \"OH\",zip: \"43213\"},+name: {...first: null,middle: null,last: \"CAPITAL ONE NA\",suffix: \"SBM TO DISCOVER BANK\",full: \"CAPITAL ONE NA  SBM TO DISCOVER BANK\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:2771\"},+ {...type: \"D\",+attorneys: [...],+address: {...line1: \"1516 WISTERIA AVE SW\",line2: null,city: \"HARTVILLE\",state: \"OH\",zip: \"44632\"},+name: {...first: \"CONG\",middle: \"C\",last: \"LE\",suffix: null,full: \"LE, CONG C\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:2772\"}],+dockets: [...+ {...key: 4315484,date: \"2025-09-02T00:00:00.000Z\",seq: 1,code: \"CASH\",text: \"DEPOSIT RECEIVED FROM WELTMAN WEINBERG & REIS CO LPA RECEIPT NO. CV511344 IN THE AMOUNT OF $323.00\",_id: \"68ba60b9f167d8b7f812f9e3\",image: false},+ {...key: 4315503,date: \"2025-09-02T00:00:00.000Z\",seq: 2,code: \"5305\",text: \"COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CONG LE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241887 (###446322025CV01941000!!!);\",_id: \"68ba60b9f167d8b7f812f9e4\",image: true},+ {...key: 4315504,date: \"2025-09-02T00:00:00.000Z\",seq: 3,code: \"9999\",text: \"DESIGNATION FORM FILED\",_id: \"68ba60b9f167d8b7f812f9e5\",image: true}],+hearings: [...],+costs: [...+ {...key: 4667795,description: \"POSTAGE\",amount: 10.56,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9e6\"},+ {...key: 4666914,description: \"CLERK\",amount: 25,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9e7\"},+ {...key: 4666915,description: \"DATA COST\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9e8\"},+ {...key: 4666916,description: \"H.B. 171 (LEGAL AID)\",amount: 25.74,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9e9\"},+ {...key: 4666917,description: \"H.B. 171 (CLERK)\",amount: 0.26,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9ea\"},+ {...key: 4666918,description: \"CLERK DATA COSTS\",amount: 20,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9eb\"},+ {...key: 4666919,description: \"COURT RESOLUTION FEE\",amount: 60,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9ec\"},+ {...key: 4666920,description: \"COMPLAINT - COURT\",amount: 65,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9ed\"},+ {...key: 4666921,description: \"SECURITY\",amount: 10,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9ee\"},+ {...key: 4667021,description: \"ISSUING\",amount: 3,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9ef\"}],+receipts: [...+ {...amount: 323,date: \"2025-09-02T00:00:00.000Z\",receiptNo: \"CV511344\",+detail: [...],_id: \"68ba60b9f167d8b7f812f9f0\"}],+charges: [...],+parentCases: [...],+childCases: [...],scCode: \"H\",judge: \"564bb3967858ab1709d7326d\",updated: \"2025-09-05T04:02:01.910Z\",created: \"2025-09-02T19:16:45.014Z\",__v: 0,restangularEtag: \"W/\"e27-aviKKQEuW+emy2fPCjEjnre5hJk\"\",route: \"case\",reqParams: null,restangularized: true,fromServer: true,+parentResource: {...route: \"court\",parentResource: null,_id: \"CPC\"},restangularCollection: false}",
+    "case_number_from_json": "2025CV01941",
+    "filing_date": "2025-09-02T00:00:00.000Z",
+    "numeric_values": [
+      "2025",
+      "01941",
+      "44131",
+      "0090421",
+      "43213",
+      "44632",
+      "5305",
+      "9999"
+    ]
+  },
+  "raw_text_content": [
+    "Briefcase",
+    "Complaints / Booking",
+    "Judges",
+    "Service Monitor",
+    "Case Information",
+    "Assigned to Judge Farmer in Stark County Common Pleas Court",
+    "Filed by",
+    "Filed by",
+    "This case is sealed.",
+    "Case Type",
+    "Filed On",
+    "Case Status",
+    "Open Case",
+    "Balance",
+    "Lower Court Case Info",
+    "Case #",
+    "Assigned to Judge",
+    "Panel Judges",
+    "Attorney",
+    "Plaintiff",
+    "Attorney Details",
+    "Attorney #",
+    "Defendant",
+    "Case Status",
+    "Open Case",
+    "Attorney",
+    "Attorney Details",
+    "Attorney #",
+    "Balance",
+    "DEFENDANT IS IN STARK COUNTY JAIL",
+    "Case Financials",
+    "COURT RESOLUTION FEE",
+    "COMPLAINT - COURT",
+    "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CONG LE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241887 (###446322025CV01941000!!!);",
+    "DESIGNATION FORM FILED",
+    "{+case: {...year: \"2025\",type: \"CV\",no: \"01941\",full: \"2025CV01941\"},+dates: {...filing: \"2025-09-02T00:00:00.000Z\",disposition: null},+balance: {...total: 13.56,costs: 13.56,paid: 212,+costBreakdown: [...]},+sentence: {...costs: 225.56,costsSuspended: 0},_id: \"68b7429c649ef3bcf9ab7b0a\",key: 149162,court: \"CPC\",type: \"CV\",caption: \"CAPITAL ONE NA VS CONG C LE\",sealed: false,+participants: [...+ {...type: \"P\",+attorneys: [...+ {...+name: {...first: \"ALEXANDER\",middle: null,last: \"WEINBERG\",firm: \"WELTMAN, WEINBERG & REIS LPA (CLEV)\"},+address: {...line1: \"5990 WEST CREEK RD SUITE 200\",city: \"INDEPENDENCE\",state: \"OH\",zip: \"44131\"},+phone: {...+other: [...],work: \"216-739-5100\",fax: \"216-739-5072\"},_id: \"5efdeccfbf813a17228ddbcb\",created: \"2020-07-02T14:18:55.804Z\",updated: \"2025-09-18T15:02:04.887Z\",supremeCourtNo: \"0090421\",__v: 0,email: \"BROATTY@WELTMAN.COM\",$$hashKey: \"object:2768\"}],+address: {...line1: \"4590 E BROAD ST\",line2: null,city: \"COLUMBUS\",state: \"OH\",zip: \"43213\"},+name: {...first: null,middle: null,last: \"CAPITAL ONE NA\",suffix: \"SBM TO DISCOVER BANK\",full: \"CAPITAL ONE NA  SBM TO DISCOVER BANK\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:2771\"},+ {...type: \"D\",+attorneys: [...],+address: {...line1: \"1516 WISTERIA AVE SW\",line2: null,city: \"HARTVILLE\",state: \"OH\",zip: \"44632\"},+name: {...first: \"CONG\",middle: \"C\",last: \"LE\",suffix: null,full: \"LE, CONG C\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:2772\"}],+dockets: [...+ {...key: 4315484,date: \"2025-09-02T00:00:00.000Z\",seq: 1,code: \"CASH\",text: \"DEPOSIT RECEIVED FROM WELTMAN WEINBERG & REIS CO LPA RECEIPT NO. CV511344 IN THE AMOUNT OF $323.00\",_id: \"68ba60b9f167d8b7f812f9e3\",image: false},+ {...key: 4315503,date: \"2025-09-02T00:00:00.000Z\",seq: 2,code: \"5305\",text: \"COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO CONG LE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241887 (###446322025CV01941000!!!);\",_id: \"68ba60b9f167d8b7f812f9e4\",image: true},+ {...key: 4315504,date: \"2025-09-02T00:00:00.000Z\",seq: 3,code: \"9999\",text: \"DESIGNATION FORM FILED\",_id: \"68ba60b9f167d8b7f812f9e5\",image: true}],+hearings: [...],+costs: [...+ {...key: 4667795,description: \"POSTAGE\",amount: 10.56,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9e6\"},+ {...key: 4666914,description: \"CLERK\",amount: 25,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9e7\"},+ {...key: 4666915,description: \"DATA COST\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9e8\"},+ {...key: 4666916,description: \"H.B. 171 (LEGAL AID)\",amount: 25.74,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9e9\"},+ {...key: 4666917,description: \"H.B. 171 (CLERK)\",amount: 0.26,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9ea\"},+ {...key: 4666918,description: \"CLERK DATA COSTS\",amount: 20,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9eb\"},+ {...key: 4666919,description: \"COURT RESOLUTION FEE\",amount: 60,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9ec\"},+ {...key: 4666920,description: \"COMPLAINT - COURT\",amount: 65,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9ed\"},+ {...key: 4666921,description: \"SECURITY\",amount: 10,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9ee\"},+ {...key: 4667021,description: \"ISSUING\",amount: 3,date: \"2025-09-02T00:00:00.000Z\",_id: \"68ba60b9f167d8b7f812f9ef\"}],+receipts: [...+ {...amount: 323,date: \"2025-09-02T00:00:00.000Z\",receiptNo: \"CV511344\",+detail: [...],_id: \"68ba60b9f167d8b7f812f9f0\"}],+charges: [...],+parentCases: [...],+childCases: [...],scCode: \"H\",judge: \"564bb3967858ab1709d7326d\",updated: \"2025-09-05T04:02:01.910Z\",created: \"2025-09-02T19:16:45.014Z\",__v: 0,restangularEtag: \"W/\"e27-aviKKQEuW+emy2fPCjEjnre5hJk\"\",route: \"case\",reqParams: null,restangularized: true,fromServer: true,+parentResource: {...route: \"court\",parentResource: null,_id: \"CPC\"},restangularCollection: false}"
+  ],
+  "meta_information": {
+    "page_title": "",
+    "meta_tags": {
+      "description": "Stark County CJIS",
+      "author": "Stark County",
+      "HandheldFriendly": "True",
+      "MobileOptimized": "320",
+      "viewport": "width=device-width, initial-scale=1"
+    }
+  }
+}

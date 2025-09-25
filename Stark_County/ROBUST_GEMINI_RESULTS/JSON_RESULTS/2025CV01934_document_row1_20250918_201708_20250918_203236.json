@@ -1,0 +1,65 @@
+{
+  "case_number": "CV-2025-07-3473",
+  "filing_date": "2025-07-29",
+  "case_type": "OTHER",
+  "court": "Court of Common Pleas of Summit County Ohio",
+  "county": "CUYAHOGA",
+  "plaintiff": "TRIDENT RESTORATION LLC",
+  "primary_defendant": "GREGORY A DONAHUE",
+  "all_defendants": [
+    "GREGORY A DONAHUE"
+  ],
+  "property_address": "5022 Ridge Avenue SE, Canton, OH 44707",
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "J. ALEX QUAY",
+      "bar_number": "0085130",
+      "email": "aquay@bdblaw.com",
+      "phone": "(330) 376-5300",
+      "office": "Buckingham, Doolittle & Burroughs, LLC",
+      "address": "3800 Embassy Pkwy., Suite 300\nAkron, OH 44333"
+    },
+    {
+      "name": "Ann L. Wehener",
+      "bar_number": "0063216",
+      "email": "awehener@aghattorneys.com",
+      "phone": "(330) 563-4149",
+      "office": "Arnold Gruber, Ltd.",
+      "address": "4580 Stephen Circle NW, Suite 100\nCanton, OH 44718"
+    },
+    {
+      "name": "RICHARD WAYNE ARNOLD",
+      "bar_number": null,
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    },
+    {
+      "name": "SHAWN ANETTE WILSON",
+      "bar_number": null,
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:32:36.736893",
+  "folder_name": "2025CV01934_document_row1_20250918_201708",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01934_document_row1_20250918_201708\\2025CV01934_document_row1_ocr.txt",
+  "additional_info": {
+    "notes": "Case transferred to Stark County Common Pleas Court and consolidated in case 2025-CV-00371.  Defendant did not oppose the motion to transfer.",
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": "Certified Mail and Federal Express",
+    "cause_of_action": "Breach of Contract, Unjust Enrichment"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

@@ -1,0 +1,81 @@
+{
+  "case_number": "CV-2025-08-3705",
+  "filing_date": "2025-08-08",
+  "case_type": "OTHER",
+  "court": "COURT OF COMMON PLEAS SUMMIT COUNTY, OHIO",
+  "county": "SUMMIT",
+  "plaintiff": "CITY OF NORTON, OHIO",
+  "primary_defendant": "DONALD J. SROCK, II",
+  "all_defendants": [
+    "DONALD J. SROCK, II"
+  ],
+  "property_address": "3033 W. Hopocan Avenue, Norton, Ohio 44203",
+  "parcel_number": "4606623",
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Justin P. Markey",
+      "prosecutor_name": null,
+      "office": "Roetzel & Andress, LPA",
+      "assistant_name": null,
+      "bar_number": "0081053",
+      "title": null,
+      "address": "222 South Main Street Akron, OH 44308",
+      "phone": "330.376.2700",
+      "email": "jmarkey@ralaw.com"
+    },
+    {
+      "name": "Jonathan J. Cohen",
+      "prosecutor_name": null,
+      "office": "Roetzel & Andress, LPA",
+      "assistant_name": null,
+      "bar_number": "0104227",
+      "title": null,
+      "address": "222 South Main Street Akron, OH 44308",
+      "phone": "330.376.2700",
+      "email": "jcohen@ralaw.com"
+    },
+    {
+      "name": "Grant L. McLeod",
+      "prosecutor_name": null,
+      "office": "Roetzel & Andress, LPA",
+      "assistant_name": null,
+      "bar_number": "0100244",
+      "title": null,
+      "address": "41 South High Street Huntington Center, 21st Floor Columbus, OH 43215",
+      "phone": "614.463.9770",
+      "email": "gmcleod@ralaw.com"
+    }
+  ],
+  "document_type": "VERIFIED COMPLAINT FOR PRELIMINARY AND PERMANENT INJUNCTION",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T01:15:37.742068",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3705_08_08_2025\\vola000000460000303D_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "MEDIUM",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [
+    "R.C. 713.13",
+    "Article XVIII, Section 3 of the Ohio Constitution",
+    "Sections 713.06 to 713.12 of the Revised Code",
+    "R.C. 713.13"
+  ],
+  "relief_requested": [
+    "Temporary Restraining Order",
+    "Preliminary Injunction",
+    "Permanent Injunction"
+  ],
+  "exhibits": [
+    "Exhibit A",
+    "Exhibit B"
+  ]
+}

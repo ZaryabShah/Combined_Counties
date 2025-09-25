@@ -1,0 +1,360 @@
+{
+  "file_info": {
+    "source_file": "2025CV01933_details.html",
+    "extraction_date": "2025-09-19T01:02:51.218257",
+    "file_size_bytes": 507386
+  },
+  "case_basic_info": {
+    "case_number": "2025CV01933",
+    "all_case_numbers": [
+      "2025CV01933"
+    ],
+    "case_title": "STATE OF OHIO EX REL VS D AND E CONTRACTING LLC ET AL",
+    "court": "Stark County Common Pleas Court",
+    "judge": "Hartnett"
+  },
+  "case_details": {
+    "case_type": "Other Civil",
+    "filed_date": "Sep 2, 2025",
+    "case_status": "Open Case",
+    "next_action": "None"
+  },
+  "financial_info": {
+    "costs": "$267.92",
+    "costs_numeric": 267.92,
+    "payments": "$0.00",
+    "payments_numeric": 0.0,
+    "balance": "$267.92 Pay Now",
+    "balance_numeric": 267.92,
+    "pay_now_available": true
+  },
+  "parties": [
+    {
+      "type": "Plaintiff",
+      "name": "STATE OF OHIO EX REL DAVE YOST  ATTORNEY GENERAL",
+      "address": "ENVIRONMENTAL ENFORCEMENT SECTION COLUMBUS OH 43215",
+      "attorneys": [
+        {
+          "name": "CASEY CHAPMAN"
+        },
+        {
+          "name": "NIHAL CEVIK"
+        }
+      ]
+    },
+    {
+      "type": "Defendant",
+      "name": "D AND E CONTRACTING LLC",
+      "address": "C/O DEMARKUS WILLIAMS S/A CLEVELAND HEIGHTS OH 44118",
+      "attorneys": []
+    },
+    {
+      "type": "Defendant",
+      "name": "WILLIAMS, DEMARKCUS",
+      "address": "3383 BEACHWOOD AVE CLEVELAND HEIGHTS OH 44118",
+      "attorneys": []
+    }
+  ],
+  "attorneys": [
+    {
+      "name": "CASEY CHAPMAN",
+      "firm": "OHIO ATTORNEY GENERALS OFFICE",
+      "attorney_number": "0086286",
+      "phone": "614-466-2766",
+      "fax": "",
+      "address": "ENVIRONMENTAL ENFORCEMENT SECTIONCOLUMBUS OH 43215"
+    },
+    {
+      "name": "NIHAL CEVIK",
+      "firm": "ASSISTANT ATTORNEY GENERAL OFFICE",
+      "attorney_number": "0103035",
+      "phone": "614-466-2766",
+      "fax": "",
+      "address": "30 EAST BROAD ST 235TH FLOORCOLUMBUS OH 43215"
+    },
+    {
+      "name": "CASEY CHAPMAN",
+      "firm": "OHIO ATTORNEY GENERALS OFFICE",
+      "attorney_number": "0086286",
+      "phone": "614-466-2766",
+      "fax": "",
+      "address": "ENVIRONMENTAL ENFORCEMENT SECTIONCOLUMBUS OH 43215"
+    },
+    {
+      "name": "NIHAL CEVIK",
+      "firm": "ASSISTANT ATTORNEY GENERAL OFFICE",
+      "attorney_number": "0103035",
+      "phone": "614-466-2766",
+      "fax": "",
+      "address": "30 EAST BROAD ST 235TH FLOORCOLUMBUS OH 43215"
+    }
+  ],
+  "docket_entries": [
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$11.12",
+      "description": "POSTAGE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$11.12",
+      "description": "POSTAGE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$25.00",
+      "description": "CLERK",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$6.00",
+      "description": "DATA COST",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$25.74",
+      "description": "H.B. 171 (LEGAL AID)",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$0.26",
+      "description": "H.B. 171 (CLERK)",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$20.00",
+      "description": "CLERK DATA COSTS",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$60.00",
+      "description": "COURT RESOLUTION FEE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$65.00",
+      "description": "COMPLAINT - COURT",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$10.00",
+      "description": "SECURITY",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$6.00",
+      "description": "ISSUING",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 15, 2025",
+      "amount": "$6.00",
+      "description": "ISSUING",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 15, 2025",
+      "amount": "$10.84",
+      "description": "POSTAGE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 15, 2025",
+      "amount": "$10.84",
+      "description": "POSTAGE",
+      "suspended": ""
+    },
+    {
+      "date": "None"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "COMPLAINT FILED INSTRUCTIONS FOR SERVICE FILED. SUMMONS AND COPIES OF COMPLAINT SENT TO D AND E CONTRACTING LLC BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241801 (###441182025CV01933000!!!); DEMARKCUS WILLIAMS BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241825 (###441182025CV01933001!!!);"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "DESIGNATION FORM FILED"
+    },
+    {
+      "date": "Sep 15, 2025",
+      "pdf": "",
+      "docket entry": "AMENDED COMPLAINT"
+    },
+    {
+      "date": "Sep 15, 2025",
+      "pdf": "",
+      "docket entry": "INSTRUCTIONS FOR SERVICE - CERTIFIED MAIL SUMMONS AND COPIES OF AMENDED COMPLAINT SENT TO D AND E CONTRACTING LLC BY CERTIFIED MAIL TRACKING NO 9414814903680975249357; (###441182025CV01933002!!!); DEMARKCUS WILLIAMS BY CERTIFIED MAIL TRACKING NO 9414814903680975249371; (###441182025CV01933003!!!);"
+    }
+  ],
+  "case_events": [
+    {
+      "text": "COMPLAINT FILED INSTRUCTIONS FOR SERVICE FILED. SUMMONS AND COPIES OF COMPLAINT SENT TO D AND E CONTRACTING LLC BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241801 (###441182025CV01933000!!!); DEMARKCUS WILLIAMS BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241825 (###441182025CV01933001!!!);",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "DESIGNATION FORM FILED",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "INSTRUCTIONS FOR SERVICE - CERTIFIED MAIL SUMMONS AND COPIES OF AMENDED COMPLAINT SENT TO D AND E CONTRACTING LLC BY CERTIFIED MAIL TRACKING NO 9414814903680975249357; (###441182025CV01933002!!!); DEMARKCUS WILLIAMS BY CERTIFIED MAIL TRACKING NO 9414814903680975249371; (###441182025CV01933003!!!);",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "type": "service_tracking",
+      "tracking_numbers": [
+        "9414814903680975241801",
+        "9414814903680975241825",
+        "9414814903680975241801",
+        "9414814903680975241825"
+      ]
+    },
+    {
+      "type": "complaint_filed",
+      "description": "COMPLAINT FILED INSTRUCTIONS FOR SERVICE FILED."
+    }
+  ],
+  "documents": [
+    {
+      "type": "link",
+      "href": "/#/profile",
+      "text": "User Profile"
+    },
+    {
+      "type": "link",
+      "href": "#/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "efile",
+      "href": "#/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "link",
+      "href": "/assets/pdf/TAYLOR1.pdf",
+      "text": "Taylor Alert Form"
+    },
+    {
+      "type": "link",
+      "href": "/assets/pdf/do not buy 8-5-21.zip",
+      "text": "Do Not Buy List"
+    },
+    {
+      "type": "link",
+      "href": "#/admin/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "efile",
+      "href": "#/admin/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "link",
+      "href": "/#/efile?start=true&caseNumber=2025CV01933",
+      "text": ""
+    },
+    {
+      "type": "efile",
+      "href": "/#/efile?start=true&caseNumber=2025CV01933",
+      "text": ""
+    }
+  ],
+  "json_data": {
+    "raw_json_explorer": "{+case: {...year: \"2025\",type: \"CV\",no: \"01933\",full: \"2025CV01933\"},+dates: {...filing: \"2025-09-02T00:00:00.000Z\",disposition: null},+balance: {...total: 267.92,costs: 267.92,paid: 0,+costBreakdown: [...]},+sentence: {...costs: 267.92,costsSuspended: 0},_id: \"68b6fbc541a3da8acfd71f3b\",key: 149154,court: \"CPC\",type: \"CV\",caption: \"STATE OF OHIO EX REL VS D AND E CONTRACTING LLC ET AL\",sealed: false,+participants: [...+ {...type: \"P\",+attorneys: [...+ {...+name: {...first: \"CASEY\",middle: null,last: \"CHAPMAN\",firm: \"OHIO ATTORNEY GENERALS OFFICE\"},+address: {...line1: \"ENVIRONMENTAL ENFORCEMENT SECTION\",line2: \"30 EAST BROAD ST 25TH FLOOR\",city: \"COLUMBUS\",state: \"OH\",zip: \"43215\"},+phone: {...+other: [...],work: \"614-466-2766\",fax: null},_id: \"57e2a4aeb895c4de40eb3c82\",created: \"2016-09-21T15:18:06.137Z\",updated: \"2025-09-18T04:00:57.793Z\",supremeCourtNo: \"0086286\",__v: 0,$$hashKey: \"object:921\"},+ {...+name: {...first: \"NIHAL\",middle: \"OLGUN\",last: \"CEVIK\",firm: \"ASSISTANT ATTORNEY GENERAL OFFICE\"},+address: {...line1: \"30 EAST BROAD ST 235TH FLOOR\",line2: \"ENVIRONMENTAL ENFORCEMENT SECTION\",city: \"COLUMBUS\",state: \"OH\",zip: \"43215\"},+phone: {...+other: [...],work: \"614-466-2766\",fax: null},_id: \"660d5bb0bc890f07492f9672\",supremeCourtNo: \"0103035\",updated: \"2025-09-18T04:00:57.794Z\",created: \"2024-04-03T13:37:52.663Z\",__v: 0,$$hashKey: \"object:922\"}],+address: {...line1: \"ENVIRONMENTAL ENFORCEMENT SECTION\",line2: \"30 E BROAD ST  25TH FL\",city: \"COLUMBUS\",state: \"OH\",zip: \"43215\"},+name: {...first: null,middle: null,last: \"STATE OF OHIO EX REL DAVE YOST\",suffix: \"ATTORNEY GENERAL\",full: \"STATE OF OHIO EX REL DAVE YOST  ATTORNEY GENERAL\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:927\"},+ {...type: \"D\",+attorneys: [...],+address: {...line1: \"C/O DEMARKUS WILLIAMS S/A\",line2: \"3383 BEACHWOOD AVE\",city: \"CLEVELAND HEIGHTS\",state: \"OH\",zip: \"44118\"},+name: {...first: null,middle: null,last: \"D AND E CONTRACTING LLC\",suffix: null,full: \"D AND E CONTRACTING LLC\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:928\"},+ {...type: \"D\",+attorneys: [...],+address: {...line1: \"3383 BEACHWOOD AVE\",line2: null,city: \"CLEVELAND HEIGHTS\",state: \"OH\",zip: \"44118\"},+name: {...first: \"DEMARKCUS\",middle: null,last: \"WILLIAMS\",suffix: null,full: \"WILLIAMS, DEMARKCUS\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:929\"}],+dockets: [...+ {...key: 4315495,date: \"2025-09-02T00:00:00.000Z\",seq: 1,code: \"5305\",text: \"COMPLAINT FILED INSTRUCTIONS FOR SERVICE FILED. SUMMONS AND COPIES OF COMPLAINT SENT TO D AND E CONTRACTING LLC BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241801 (###441182025CV01933000!!!); DEMARKCUS WILLIAMS BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241825 (###441182025CV01933001!!!);\",_id: \"68cb83f96bd75acf6682e693\",image: true},+ {...key: 4315496,date: \"2025-09-02T00:00:00.000Z\",seq: 2,code: \"9999\",text: \"DESIGNATION FORM FILED\",_id: \"68cb83f96bd75acf6682e694\",image: true},+ {...key: 4319350,date: \"2025-09-15T00:00:00.000Z\",seq: 3,code: \"5705\",text: \"AMENDED COMPLAINT\",_id: \"68cb83f96bd75acf6682e695\",image: false},+ {...key: 4319356,date: \"2025-09-15T00:00:00.000Z\",seq: 4,code: \"5410\",text: \"INSTRUCTIONS FOR SERVICE - CERTIFIED MAIL SUMMONS AND COPIES OF AMENDED COMPLAINT SENT TO D AND E CONTRACTING LLC BY CERTIFIED MAIL TRACKING NO 9414814903680975249357; (###441182025CV01933002!!!); DEMARKCUS WILLIAMS BY CERTIFIED MAIL TRACKING NO 9414814903680975249371; (###441182025CV01933003!!!);\",_id: \"68cb83f96bd75acf6682e696\",image: false}],+hearings: [...],+costs: [...+ {...key: 4667807,description: \"POSTAGE\",amount: 11.12,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e697\"},+ {...key: 4667808,description: \"POSTAGE\",amount: 11.12,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e698\"},+ {...key: 4666728,description: \"CLERK\",amount: 25,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e699\"},+ {...key: 4666729,description: \"DATA COST\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69a\"},+ {...key: 4666730,description: \"H.B. 171 (LEGAL AID)\",amount: 25.74,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69b\"},+ {...key: 4666731,description: \"H.B. 171 (CLERK)\",amount: 0.26,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69c\"},+ {...key: 4666732,description: \"CLERK DATA COSTS\",amount: 20,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69d\"},+ {...key: 4666733,description: \"COURT RESOLUTION FEE\",amount: 60,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69e\"},+ {...key: 4666734,description: \"COMPLAINT - COURT\",amount: 65,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69f\"},+ {...key: 4666735,description: \"SECURITY\",amount: 10,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a0\"},+ {...key: 4667011,description: \"ISSUING\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a1\"},+ {...key: 4670864,description: \"ISSUING\",amount: null,date: \"2025-09-15T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a2\"},+ {...key: 4670870,description: \"ISSUING\",amount: 6,date: \"2025-09-15T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a3\"},+ {...key: 4671030,description: \"POSTAGE\",amount: 10.84,date: \"2025-09-15T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a4\"},+ {...key: 4671031,description: \"POSTAGE\",amount: 10.84,date: \"2025-09-15T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a5\"}],+receipts: [...],+charges: [...],+parentCases: [...],+childCases: [...],scCode: \"H\",judge: \"5787b4e37f31c601a03923a9\",updated: \"2025-09-18T04:00:58.383Z\",created: \"2025-09-02T14:14:29.229Z\",__v: 0,restangularEtag: \"W/\"154e-GfAORaGlXAG07FV48BJIxeUirjI\"\",route: \"case\",reqParams: null,restangularized: true,fromServer: true,+parentResource: {...route: \"court\",parentResource: null,_id: \"CPC\"},restangularCollection: false}",
+    "case_number_from_json": "2025CV01933",
+    "filing_date": "2025-09-02T00:00:00.000Z",
+    "numeric_values": [
+      "2025",
+      "01933",
+      "43215",
+      "0086286",
+      "43215",
+      "0103035",
+      "43215",
+      "44118",
+      "44118",
+      "5305",
+      "9999",
+      "5705",
+      "5410"
+    ]
+  },
+  "raw_text_content": [
+    "Briefcase",
+    "Complaints / Booking",
+    "Judges",
+    "Service Monitor",
+    "Case Information",
+    "Assigned to Judge Hartnett in Stark County Common Pleas Court",
+    "Filed by",
+    "Filed by",
+    "This case is sealed.",
+    "Case Type",
+    "Filed On",
+    "Case Status",
+    "Open Case",
+    "Balance",
+    "Lower Court Case Info",
+    "Case #",
+    "Assigned to Judge",
+    "Panel Judges",
+    "Attorney",
+    "Plaintiff",
+    "STATE OF OHIO EX REL DAVE YOST  ATTORNEY GENERAL",
+    "Attorney Details",
+    "CASEY CHAPMAN",
+    "OHIO ATTORNEY GENERALS OFFICE",
+    "Attorney #",
+    "CASEY CHAPMAN",
+    "Attorney Details",
+    "ASSISTANT ATTORNEY GENERAL OFFICE",
+    "Attorney #",
+    "Defendant",
+    "Defendant",
+    "STATE OF OHIO EX REL DAVE YOST  ATTORNEY GENERAL",
+    "Case Status",
+    "Open Case",
+    "Attorney",
+    "Attorney Details",
+    "CASEY CHAPMAN",
+    "OHIO ATTORNEY GENERALS OFFICE",
+    "Attorney #",
+    "CASEY CHAPMAN",
+    "Attorney Details",
+    "ASSISTANT ATTORNEY GENERAL OFFICE",
+    "Attorney #",
+    "Balance",
+    "DEFENDANT IS IN STARK COUNTY JAIL",
+    "Case Financials",
+    "COURT RESOLUTION FEE",
+    "COMPLAINT - COURT",
+    "COMPLAINT FILED INSTRUCTIONS FOR SERVICE FILED. SUMMONS AND COPIES OF COMPLAINT SENT TO D AND E CONTRACTING LLC BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241801 (###441182025CV01933000!!!); DEMARKCUS WILLIAMS BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241825 (###441182025CV01933001!!!);",
+    "DESIGNATION FORM FILED",
+    "AMENDED COMPLAINT",
+    "INSTRUCTIONS FOR SERVICE - CERTIFIED MAIL SUMMONS AND COPIES OF AMENDED COMPLAINT SENT TO D AND E CONTRACTING LLC BY CERTIFIED MAIL TRACKING NO 9414814903680975249357; (###441182025CV01933002!!!); DEMARKCUS WILLIAMS BY CERTIFIED MAIL TRACKING NO 9414814903680975249371; (###441182025CV01933003!!!);",
+    "{+case: {...year: \"2025\",type: \"CV\",no: \"01933\",full: \"2025CV01933\"},+dates: {...filing: \"2025-09-02T00:00:00.000Z\",disposition: null},+balance: {...total: 267.92,costs: 267.92,paid: 0,+costBreakdown: [...]},+sentence: {...costs: 267.92,costsSuspended: 0},_id: \"68b6fbc541a3da8acfd71f3b\",key: 149154,court: \"CPC\",type: \"CV\",caption: \"STATE OF OHIO EX REL VS D AND E CONTRACTING LLC ET AL\",sealed: false,+participants: [...+ {...type: \"P\",+attorneys: [...+ {...+name: {...first: \"CASEY\",middle: null,last: \"CHAPMAN\",firm: \"OHIO ATTORNEY GENERALS OFFICE\"},+address: {...line1: \"ENVIRONMENTAL ENFORCEMENT SECTION\",line2: \"30 EAST BROAD ST 25TH FLOOR\",city: \"COLUMBUS\",state: \"OH\",zip: \"43215\"},+phone: {...+other: [...],work: \"614-466-2766\",fax: null},_id: \"57e2a4aeb895c4de40eb3c82\",created: \"2016-09-21T15:18:06.137Z\",updated: \"2025-09-18T04:00:57.793Z\",supremeCourtNo: \"0086286\",__v: 0,$$hashKey: \"object:921\"},+ {...+name: {...first: \"NIHAL\",middle: \"OLGUN\",last: \"CEVIK\",firm: \"ASSISTANT ATTORNEY GENERAL OFFICE\"},+address: {...line1: \"30 EAST BROAD ST 235TH FLOOR\",line2: \"ENVIRONMENTAL ENFORCEMENT SECTION\",city: \"COLUMBUS\",state: \"OH\",zip: \"43215\"},+phone: {...+other: [...],work: \"614-466-2766\",fax: null},_id: \"660d5bb0bc890f07492f9672\",supremeCourtNo: \"0103035\",updated: \"2025-09-18T04:00:57.794Z\",created: \"2024-04-03T13:37:52.663Z\",__v: 0,$$hashKey: \"object:922\"}],+address: {...line1: \"ENVIRONMENTAL ENFORCEMENT SECTION\",line2: \"30 E BROAD ST  25TH FL\",city: \"COLUMBUS\",state: \"OH\",zip: \"43215\"},+name: {...first: null,middle: null,last: \"STATE OF OHIO EX REL DAVE YOST\",suffix: \"ATTORNEY GENERAL\",full: \"STATE OF OHIO EX REL DAVE YOST  ATTORNEY GENERAL\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:927\"},+ {...type: \"D\",+attorneys: [...],+address: {...line1: \"C/O DEMARKUS WILLIAMS S/A\",line2: \"3383 BEACHWOOD AVE\",city: \"CLEVELAND HEIGHTS\",state: \"OH\",zip: \"44118\"},+name: {...first: null,middle: null,last: \"D AND E CONTRACTING LLC\",suffix: null,full: \"D AND E CONTRACTING LLC\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:928\"},+ {...type: \"D\",+attorneys: [...],+address: {...line1: \"3383 BEACHWOOD AVE\",line2: null,city: \"CLEVELAND HEIGHTS\",state: \"OH\",zip: \"44118\"},+name: {...first: \"DEMARKCUS\",middle: null,last: \"WILLIAMS\",suffix: null,full: \"WILLIAMS, DEMARKCUS\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:929\"}],+dockets: [...+ {...key: 4315495,date: \"2025-09-02T00:00:00.000Z\",seq: 1,code: \"5305\",text: \"COMPLAINT FILED INSTRUCTIONS FOR SERVICE FILED. SUMMONS AND COPIES OF COMPLAINT SENT TO D AND E CONTRACTING LLC BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241801 (###441182025CV01933000!!!); DEMARKCUS WILLIAMS BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241825 (###441182025CV01933001!!!);\",_id: \"68cb83f96bd75acf6682e693\",image: true},+ {...key: 4315496,date: \"2025-09-02T00:00:00.000Z\",seq: 2,code: \"9999\",text: \"DESIGNATION FORM FILED\",_id: \"68cb83f96bd75acf6682e694\",image: true},+ {...key: 4319350,date: \"2025-09-15T00:00:00.000Z\",seq: 3,code: \"5705\",text: \"AMENDED COMPLAINT\",_id: \"68cb83f96bd75acf6682e695\",image: false},+ {...key: 4319356,date: \"2025-09-15T00:00:00.000Z\",seq: 4,code: \"5410\",text: \"INSTRUCTIONS FOR SERVICE - CERTIFIED MAIL SUMMONS AND COPIES OF AMENDED COMPLAINT SENT TO D AND E CONTRACTING LLC BY CERTIFIED MAIL TRACKING NO 9414814903680975249357; (###441182025CV01933002!!!); DEMARKCUS WILLIAMS BY CERTIFIED MAIL TRACKING NO 9414814903680975249371; (###441182025CV01933003!!!);\",_id: \"68cb83f96bd75acf6682e696\",image: false}],+hearings: [...],+costs: [...+ {...key: 4667807,description: \"POSTAGE\",amount: 11.12,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e697\"},+ {...key: 4667808,description: \"POSTAGE\",amount: 11.12,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e698\"},+ {...key: 4666728,description: \"CLERK\",amount: 25,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e699\"},+ {...key: 4666729,description: \"DATA COST\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69a\"},+ {...key: 4666730,description: \"H.B. 171 (LEGAL AID)\",amount: 25.74,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69b\"},+ {...key: 4666731,description: \"H.B. 171 (CLERK)\",amount: 0.26,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69c\"},+ {...key: 4666732,description: \"CLERK DATA COSTS\",amount: 20,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69d\"},+ {...key: 4666733,description: \"COURT RESOLUTION FEE\",amount: 60,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69e\"},+ {...key: 4666734,description: \"COMPLAINT - COURT\",amount: 65,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e69f\"},+ {...key: 4666735,description: \"SECURITY\",amount: 10,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a0\"},+ {...key: 4667011,description: \"ISSUING\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a1\"},+ {...key: 4670864,description: \"ISSUING\",amount: null,date: \"2025-09-15T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a2\"},+ {...key: 4670870,description: \"ISSUING\",amount: 6,date: \"2025-09-15T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a3\"},+ {...key: 4671030,description: \"POSTAGE\",amount: 10.84,date: \"2025-09-15T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a4\"},+ {...key: 4671031,description: \"POSTAGE\",amount: 10.84,date: \"2025-09-15T00:00:00.000Z\",_id: \"68cb83f96bd75acf6682e6a5\"}],+receipts: [...],+charges: [...],+parentCases: [...],+childCases: [...],scCode: \"H\",judge: \"5787b4e37f31c601a03923a9\",updated: \"2025-09-18T04:00:58.383Z\",created: \"2025-09-02T14:14:29.229Z\",__v: 0,restangularEtag: \"W/\"154e-GfAORaGlXAG07FV48BJIxeUirjI\"\",route: \"case\",reqParams: null,restangularized: true,fromServer: true,+parentResource: {...route: \"court\",parentResource: null,_id: \"CPC\"},restangularCollection: false}"
+  ],
+  "meta_information": {
+    "page_title": "",
+    "meta_tags": {
+      "description": "Stark County CJIS",
+      "author": "Stark County",
+      "HandheldFriendly": "True",
+      "MobileOptimized": "320",
+      "viewport": "width=device-width, initial-scale=1"
+    }
+  }
+}

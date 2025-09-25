@@ -1,0 +1,60 @@
+{
+  "case_metadata": {
+    "case_id": "3614020",
+    "submission_title": "Westlake Services vs Jason Barnett",
+    "submission_date": "9/12/2025 11:07:13 AM",
+    "submission_category": "JUDGEMENT LIEN",
+    "submission_status": "Received",
+    "download_documents": "3614020_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.799828"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:43.955406",
+    "extraction_completed_at": "2025-09-15T00:13:45.800643",
+    "parsing_completed_at": "2025-09-15T00:13:59.487562",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3614020_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614020_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614020_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": "CV-25-114883",
+    "filing_date": null,
+    "case_type": "GARNISHMENT",
+    "court": "CUYAHOGA COUNTY COMMON PLEAS COURT",
+    "county": "CUYAHOGA",
+    "plaintiff": "Westlake Services, LLC dba Westlake Financial Services",
+    "primary_defendant": "Jason Barnett",
+    "all_defendants": [
+      "Jason Barnett"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$5,742.72",
+    "attorneys": [
+      {
+        "name": "Michael S. Berkowitz",
+        "bar_number": "0083216",
+        "email": "collections@weinerlaw.com",
+        "phone": "(216)771-6500",
+        "office": "Keith D. Weiner & Associates Co., LPA"
+      }
+    ],
+    "document_type": "GARNISHMENT_PACKET",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614020_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.307245"
+}

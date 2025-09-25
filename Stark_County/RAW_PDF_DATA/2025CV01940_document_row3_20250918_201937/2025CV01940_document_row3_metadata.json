@@ -1,0 +1,40 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01940\\2025CV01940_document_row3.pdf",
+  "pdf_filename": "2025CV01940_document_row3.pdf",
+  "file_size": 36485,
+  "extraction_timestamp": "2025-09-18T20:19:36.540285",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 1,
+  "total_characters": 3885,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "i ‘\nCF EIEN. lap.\nSTARK COUNTY COMMON PLEAS COURT AR OCS N UBS\n; CIVIL DESIGNATION FORM UNI OHO\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS Alipay. IF THIS\nFORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALE! =2 py\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. Wf 2 36\nCASE NUMBER 90250V01940\nAMERICAN EXPRESS NATIONAL BANK\nPLAINTIFF\n~vs- Heath\nChristopher King\nDEFENDANT\na\nHas this case been previously filed and dismissed? ___Yes _X__No. If yes, list case no.\nand judge. $$ ______\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES: PLACE (X) IN ONE CATEGORY ONLY\n{ } A. Professional Tort { } E. Foreclosure\n~ { } Medical Malpractice\n{ } Dental Malpractice\n{ } Optometric Malpractice { } F. Administrative Appeal\n{ } Chiropractic Malpractice\n{ } Legal Malpractice { } G. Complex Litigation Classification Requested\n{ } Other Malpractice\n{ } B. Product Liability\n{X} H. Other Civil\n{ } C. Other Tort { } Contract Case\n{ } Personal Injury { } Miscellaneous Civil .\n{ } Personal Injury - Auto { } Real Property\n{ } Miscellaneous { } Consumer Sales Practices Act\n{X} Credit Card Case\n{ }.D. Workers Compensation\nBrief Factual Summary: Money owed\nDescription of damages including all special damages to date: $18,267.34 at 0% from\nDo you think this case should be referred to the Court Mediation Program at this time?__Yes_X__No\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes__X__No\nEden R. Si\nLevy & Associates, LLC . ent Saver\nFirm Name (Print or Type) Wak fey Record (Print or Type) .\nP.O. Box 182423 a x i On.\nColumbus, OH 43218-242: {ONY Aare\nAddress Signaty/ e\n__(614) 898-5200 (0074919\nTelephone Attorney Registration Number\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\ni ‘\nCF EIEN. lap.\nSTARK COUNTY COMMON PLEAS COURT AR OCS N UBS\n; CIVIL DESIGNATION FORM UNI OHO\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS Alipay. IF THIS\nFORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALE! =2 py\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. Wf 2 36\nCASE NUMBER 90250V01940\nAMERICAN EXPRESS NATIONAL BANK\nPLAINTIFF\n~vs- Heath\nChristopher King\nDEFENDANT\na\nHas this case been previously filed and dismissed? ___Yes _X__No. If yes, list case no.\nand judge. $$ ______\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES: PLACE (X) IN ONE CATEGORY ONLY\n{ } A. Professional Tort { } E. Foreclosure\n~ { } Medical Malpractice\n{ } Dental Malpractice\n{ } Optometric Malpractice { } F. Administrative Appeal\n{ } Chiropractic Malpractice\n{ } Legal Malpractice { } G. Complex Litigation Classification Requested\n{ } Other Malpractice\n{ } B. Product Liability\n{X} H. Other Civil\n{ } C. Other Tort { } Contract Case\n{ } Personal Injury { } Miscellaneous Civil .\n{ } Personal Injury - Auto { } Real Property\n{ } Miscellaneous { } Consumer Sales Practices Act\n{X} Credit Card Case\n{ }.D. Workers Compensation\nBrief Factual Summary: Money owed\nDescription of damages including all special damages to date: $18,267.34 at 0% from\nDo you think this case should be referred to the Court Mediation Program at this time?__Yes_X__No\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes__X__No\nEden R. Si\nLevy & Associates, LLC . ent Saver\nFirm Name (Print or Type) Wak fey Record (Print or Type) .\nP.O. Box 182423 a x i On.\nColumbus, OH 43218-242: {ONY Aare\nAddress Signaty/ e\n__(614) 898-5200 (0074919\nTelephone Attorney Registration Number\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[3885 characters - see 2025CV01940_document_row3_raw_text.txt]",
+  "best_extraction": "ocr"
+}

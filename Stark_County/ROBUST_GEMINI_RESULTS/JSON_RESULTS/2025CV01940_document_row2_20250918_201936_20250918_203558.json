@@ -1,0 +1,73 @@
+{
+  "case_number": "025CV01940",
+  "filing_date": null,
+  "case_type": "DEBT_COLLECTION",
+  "court": "STARK COUNTY COMMON PLEAS COURT",
+  "county": "CUYAHOGA",
+  "plaintiff": "AMERICAN EXPRESS NATIONAL BANK",
+  "primary_defendant": "Christopher King",
+  "all_defendants": [
+    "Christopher King"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": "$18,267.34",
+  "attorneys": [
+    {
+      "name": "Erin P. Aderle",
+      "bar_number": "0081407",
+      "email": "legal@levylawfirms.com",
+      "phone": "(614) 898-5200",
+      "office": "Levy & Associates, LLC",
+      "address": "P.O. Box 182423\nColumbus, OH 43218-2423"
+    },
+    {
+      "name": "Edey’ Sarver",
+      "bar_number": "0074919",
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    },
+    {
+      "name": "Frans Zamary",
+      "bar_number": "0093443",
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    },
+    {
+      "name": "Hal Burke",
+      "bar_number": "0069015",
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    },
+    {
+      "name": "Robert R. Barnhorn",
+      "bar_number": "0079973",
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:35:58.037105",
+  "folder_name": "2025CV01940_document_row2_20250918_201936",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01940_document_row2_20250918_201936\\2025CV01940_document_row2_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": "$2,250.43",
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": "Breach of contract, unjust enrichment"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

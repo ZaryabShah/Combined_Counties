@@ -1,0 +1,41 @@
+{
+  "case_number": "99250901959",
+  "filing_date": null,
+  "case_type": "DEBT_COLLECTION",
+  "court": "STARK COUNTY COMMON PLEAS COURT",
+  "county": "CUYAHOGA",
+  "plaintiff": "Crown Asset Management, LLC",
+  "primary_defendant": "Daniel Peterson",
+  "all_defendants": [
+    "Daniel Peterson"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Seen Saver",
+      "bar_number": null,
+      "email": null,
+      "phone": null,
+      "office": "Levy & Associates, LLC",
+      "address": "P.O. Box 182423\nColumbus, OH 43218-2423"
+    }
+  ],
+  "document_type": "CIVIL DESIGNATION FORM",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:35:41.437048",
+  "folder_name": "2025CV01939_document_row3_20250918_201921",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01939_document_row3_20250918_201921\\2025CV01939_document_row3_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": null,
+    "sheriff_sale": null,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": "Money owed"
+  },
+  "ai_confidence": "MEDIUM",
+  "processing_notes": []
+}

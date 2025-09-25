@@ -1,0 +1,14 @@
+ok I have three counties in three folders,
+every one runs differently and also they have final output folder that is the parsed output of pdf files and all etc you will know once you dig in it a little of each county,
+1- I want you to read all the counties and understand how they all works and findout which folder is for what.
+2- after you understand everything and how each one works ,
+3- I want you to make it run through one main file in main directory so all counties would be connected to each other and will run once or twice in a day and will keep doing this everyday,
+they all will run and will run normally and will keep putting the final results of parsed from each final folders and cases in the main directory like this
+COMBINED_COUNTIES(main directory) --> Results --> all three counties folders here having their results for all.
+4- so it will all be managed through one main python file.
+5- each county will put todays date ever right now I am hardcoding dates but we need to use todays cases everyday.
+6- manage each module or county properly that we won't change or rewrite any working codes instead we integrate/sync it perfectly with each other.
+7- they all have their own working styles and files and everything so they all must be handled perfectly.
+8- you already have example outputs of few cases of each county.
+9- keep it very robust like perfect checkpoints and all for each county may they run separately one by one...
+first you need to deeply understand each county and which files involved and which works with attached etc than you start working.

@@ -1,0 +1,40 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01937\\2025CV01937_document_row3.pdf",
+  "pdf_filename": "2025CV01937_document_row3.pdf",
+  "file_size": 39539,
+  "extraction_timestamp": "2025-09-18T20:18:14.558458",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 1,
+  "total_characters": 3667,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "LYNIy 4\nCLES EL Top,\nSIRI Ce 04a\n: CCONAP TS\nSTARK COUNTY COMMON PLEAS COURT as Skp * HO\nCIVIL DESIGNATION FORM -2\n9025CV01937 PH a 9\nCASE NUMBER s\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTIRETY\nPLAINTIFF\nCitizens Bank, NA\n-Vs- / Heath\nThe Estate of Eugene P. Steinman, et al.\nDEFENDANT\nHas this case been previously filed and dismissed? ©) Yes @ No. If yes, list case no. and\njudge.\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES: PLACE (X) IN ONE CATEGORY ONLY\nOA. Professional Tort © E. Foreclosure\n© Medical Malpractice\nQ Dental Malpractice\nQ Optometric Malpractice OF. Administrative Appeal\nQ. Chiropractic Malpractice\nLegal Malpractice © G. Complex Litigation Classification Requested\nOther Malpractice\nOB. Product Liability\nOU, Other Civil\nOC. Other Tort © Contract Case\n© Personal Injury © Miscellaneous Civil\n‘© Personal Injury- Auto © Real Property\n© Miscellaneous © Consumer Sales Practices Act\nOD. Workers Compensation\nBrief Factual Summary:\nDefendants are in default of their mortgage payments to Plaintiff.\n. Description of damages including all special damages to date:\nBalance due on the note plus interest, late fees, cost, and advances.\nDo you think this case should be referred to the Court Mediation Program at this time? Oves ©No\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322) ? D_Yes © No\nGoranson, Parker & Bella Johng Belly\nFirm Name (Print or Type) Atty gf OF int or Type)\n405 Madison Avenue, Suite 2200 [ )\nAddress —_ Signature ww\n419-244-9500 0034567\nTelephone Attorney Registration Number\nREV. 3/07\nFINTERED BY 7\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\nLYNIy 4\nCLES EL Top,\nSIRI Ce 04a\n: CCONAP TS\nSTARK COUNTY COMMON PLEAS COURT as Skp * HO\nCIVIL DESIGNATION FORM -2\n9025CV01937 PH a 9\nCASE NUMBER s\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTIRETY\nPLAINTIFF\nCitizens Bank, NA\n-Vs- / Heath\nThe Estate of Eugene P. Steinman, et al.\nDEFENDANT\nHas this case been previously filed and dismissed? ©) Yes @ No. If yes, list case no. and\njudge.\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES: PLACE (X) IN ONE CATEGORY ONLY\nOA. Professional Tort © E. Foreclosure\n© Medical Malpractice\nQ Dental Malpractice\nQ Optometric Malpractice OF. Administrative Appeal\nQ. Chiropractic Malpractice\nLegal Malpractice © G. Complex Litigation Classification Requested\nOther Malpractice\nOB. Product Liability\nOU, Other Civil\nOC. Other Tort © Contract Case\n© Personal Injury © Miscellaneous Civil\n‘© Personal Injury- Auto © Real Property\n© Miscellaneous © Consumer Sales Practices Act\nOD. Workers Compensation\nBrief Factual Summary:\nDefendants are in default of their mortgage payments to Plaintiff.\n. Description of damages including all special damages to date:\nBalance due on the note plus interest, late fees, cost, and advances.\nDo you think this case should be referred to the Court Mediation Program at this time? Oves ©No\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322) ? D_Yes © No\nGoranson, Parker & Bella Johng Belly\nFirm Name (Print or Type) Atty gf OF int or Type)\n405 Madison Avenue, Suite 2200 [ )\nAddress —_ Signature ww\n419-244-9500 0034567\nTelephone Attorney Registration Number\nREV. 3/07\nFINTERED BY 7\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[3667 characters - see 2025CV01937_document_row3_raw_text.txt]",
+  "best_extraction": "ocr"
+}

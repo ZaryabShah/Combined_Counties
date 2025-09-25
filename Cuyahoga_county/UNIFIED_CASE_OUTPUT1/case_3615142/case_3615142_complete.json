@@ -1,0 +1,89 @@
+{
+  "case_metadata": {
+    "case_id": "3615142",
+    "submission_title": "ONEMAIN FINANCIAL GROUP, LLC vs JOSETTA K SCOTT",
+    "submission_date": "9/13/2025 12:36:54 PM",
+    "submission_category": "OTHER CIVIL",
+    "submission_status": "Received",
+    "download_documents": "3615142_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800829"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.177195",
+    "extraction_completed_at": "2025-09-15T00:13:46.065738",
+    "parsing_completed_at": "2025-09-15T00:29:56.492128",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615142_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615142_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615142_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": null,
+    "filing_date": null,
+    "case_type": "DEBT_COLLECTION",
+    "court": "CUYAHOGA COUNTY COMMON PLEAS COURT",
+    "county": "CUYAHOGA",
+    "plaintiff": "ONEMAIN FINANCIAL GROUP, LLC",
+    "primary_defendant": "JOSETTA K SCOTT",
+    "all_defendants": [
+      "JOSEITA K SCOTT",
+      "JOSETTA K SCOTT"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$2,577.66",
+    "attorneys": [
+      {
+        "name": "Erin Enderle",
+        "bar_number": "0081407",
+        "email": "legal@levylawfirms.com",
+        "phone": "(866) 767-3538",
+        "office": "Levy & Associates, LLC"
+      },
+      {
+        "name": "Eden Sarver",
+        "bar_number": "0074919",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Frank Zamary",
+        "bar_number": "0093443",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Hal Burke",
+        "bar_number": "0069015",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Robert R. Bamhorn",
+        "bar_number": "0079973",
+        "email": null,
+        "phone": null,
+        "office": null
+      }
+    ],
+    "document_type": "COMPLAINT",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615142_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.913894"
+}

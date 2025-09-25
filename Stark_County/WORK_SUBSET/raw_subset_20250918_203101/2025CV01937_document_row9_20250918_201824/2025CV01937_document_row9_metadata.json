@@ -1,0 +1,43 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01937\\2025CV01937_document_row9.pdf",
+  "pdf_filename": "2025CV01937_document_row9.pdf",
+  "file_size": 62288,
+  "extraction_timestamp": "2025-09-18T20:18:22.871226",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 2,
+  "total_characters": 5882,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n",
+        "--- PAGE 2 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n",
+        "--- PAGE 2 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "Lyn\nf AAW he\nSibi ce DAR\nOk COL URIS\nHUNT OF\n2 OHIO\nes SEp 15\nNOTICE OF SERVICE BY PUBLICATION Py a 5¢\nIN THE COURT OF COMMON PLEAS, STARK COUNTY, OHIO\nCITIZENS BANK, NA\nPLAINTIFF,\nVS. .\nTHE ESTATE OF EUGENE P. STEINMAN, ET AL.\nDEFENDANTS.\nCASE NO. 2025 CV 01937\nTo the Defendants the unknown spouse, creditors, executors, executrices,\nadministrators, heirs at law, next of kin, devises, legatees, and/or assigns, and their\nspouses, creditors, executors, executrices, administrators, heirs at law, next of kin,\nlegatees, devisees, and/or assigns, if any, of Eugene P. Steinman and the unknown\nspouse, creditors, executors, executrices, administrators, heirs at law, next of kin,\ndevises, legatees, and/or assigns, and their spouses, creditors, executors, executrices,\nadministrators, heirs at law, next of kin, legatees, devisees, and/or assigns, if any, of\nBeverly J. Steinman whose present residence/address is unknown and cannot with\nreasonable diligence be ascertained:\nPlaintiff has brought this action naming you as a defendant in the above-named Court\nby filing its Complaint on the 2\"4 day of September, 2025.\nThe object of the Complaint is to foreclose the equity of redemption under one qd)\nmortgage against the following described real estate:\nProperty Address: 1618 Oakmont Street NW, Canton, Ohio 44709, PPN: 300432\nAnd for a judgment upon a Note executed to Plaintiff by Eugene P. Steinman and Beverly J.\nSteinman, both now deceased.\nThe relief demanded is a judgment against the subject real estate in the amount of\n$33,707.85 plus interest at the rate of 4.00% per annum from February 1, 2025 and judgment for .\ntitle costs, costs for protecting the real estate and for court costs; that said mortgages may be a\nQ\nBy\ney\n£\nay\n\n5 co\n\nf\nforeclosed and the said real estate described herein be sold at Sheriff's Sale and the proceeds\nof said sale applied for payment of plaintiff's claims; further that Defendants be required to\nanswer setting forth their claims or interests in the subject real estate, if any, or forever be\nbarred from claiming or asserting same; and for such other and further relief to which\nplaintiff may be entitled.\n\nYou are required to answer the Complaint within twenty-eight (28) days after the last\npublication of this notice, which will be published once a week for 6 consecutive weeks, with\nthe last publication to be made on the day of , 2025.\n\nIn case of your failure to answer or otherwise respond as permitted by the Ohio Rules\nof Civil Procedure within the time stated, judgment by default will be rendered against you\nfor the relief demanded in the Complaint.\n\nJohna M. Bella\nCounsel for Plaintiff\n405 Madison Avenue, Suite 2200\nToledo, Ohio 43604\nPhone: (419) 244-9500\nFax: (419) 244-9510\n2\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\nLyn\nf AAW he\nSibi ce DAR\nOk COL URIS\nHUNT OF\n2 OHIO\nes SEp 15\nNOTICE OF SERVICE BY PUBLICATION Py a 5¢\nIN THE COURT OF COMMON PLEAS, STARK COUNTY, OHIO\nCITIZENS BANK, NA\nPLAINTIFF,\nVS. .\nTHE ESTATE OF EUGENE P. STEINMAN, ET AL.\nDEFENDANTS.\nCASE NO. 2025 CV 01937\nTo the Defendants the unknown spouse, creditors, executors, executrices,\nadministrators, heirs at law, next of kin, devises, legatees, and/or assigns, and their\nspouses, creditors, executors, executrices, administrators, heirs at law, next of kin,\nlegatees, devisees, and/or assigns, if any, of Eugene P. Steinman and the unknown\nspouse, creditors, executors, executrices, administrators, heirs at law, next of kin,\ndevises, legatees, and/or assigns, and their spouses, creditors, executors, executrices,\nadministrators, heirs at law, next of kin, legatees, devisees, and/or assigns, if any, of\nBeverly J. Steinman whose present residence/address is unknown and cannot with\nreasonable diligence be ascertained:\nPlaintiff has brought this action naming you as a defendant in the above-named Court\nby filing its Complaint on the 2\"4 day of September, 2025.\nThe object of the Complaint is to foreclose the equity of redemption under one qd)\nmortgage against the following described real estate:\nProperty Address: 1618 Oakmont Street NW, Canton, Ohio 44709, PPN: 300432\nAnd for a judgment upon a Note executed to Plaintiff by Eugene P. Steinman and Beverly J.\nSteinman, both now deceased.\nThe relief demanded is a judgment against the subject real estate in the amount of\n$33,707.85 plus interest at the rate of 4.00% per annum from February 1, 2025 and judgment for .\ntitle costs, costs for protecting the real estate and for court costs; that said mortgages may be a\nQ\nBy\ney\n£\nay\n",
+        "--- PAGE 2 (OCR) ---\n5 co\n\nf\nforeclosed and the said real estate described herein be sold at Sheriff's Sale and the proceeds\nof said sale applied for payment of plaintiff's claims; further that Defendants be required to\nanswer setting forth their claims or interests in the subject real estate, if any, or forever be\nbarred from claiming or asserting same; and for such other and further relief to which\nplaintiff may be entitled.\n\nYou are required to answer the Complaint within twenty-eight (28) days after the last\npublication of this notice, which will be published once a week for 6 consecutive weeks, with\nthe last publication to be made on the day of , 2025.\n\nIn case of your failure to answer or otherwise respond as permitted by the Ohio Rules\nof Civil Procedure within the time stated, judgment by default will be rendered against you\nfor the relief demanded in the Complaint.\n\nJohna M. Bella\nCounsel for Plaintiff\n405 Madison Avenue, Suite 2200\nToledo, Ohio 43604\nPhone: (419) 244-9500\nFax: (419) 244-9510\n2\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[5882 characters - see 2025CV01937_document_row9_raw_text.txt]",
+  "best_extraction": "ocr"
+}

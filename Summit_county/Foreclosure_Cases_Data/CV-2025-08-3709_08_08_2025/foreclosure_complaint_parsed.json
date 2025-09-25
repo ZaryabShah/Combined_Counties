@@ -1,0 +1,75 @@
+{
+  "case_number": "CV-2025-08-3709",
+  "filing_date": null,
+  "case_type": "PERSONAL_INJURY",
+  "court": "COURT OF COMMON PLEAS SUMMIT COUNTY, OHIO",
+  "county": "SUMMIT",
+  "plaintiff": "Rotisha Ratchford",
+  "primary_defendant": "Summit County d.b.a. County of Summit",
+  "all_defendants": [
+    "Summit County d.b.a. County of Summit",
+    "Administrator of Ohio Bureau of Workers Compensation"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "George Mineff, Jr.",
+      "prosecutor_name": null,
+      "office": null,
+      "assistant_name": null,
+      "bar_number": "0009057",
+      "title": "Attorney for Plaintiff/Appellant",
+      "address": "Hoyt Block Building\n700 W. St. Clair Ave., Suite 212\nCleveland, Ohio 44113",
+      "phone": "(216)694-3930",
+      "email": "georgemineff@yahoo.com"
+    },
+    {
+      "name": "James Rainone",
+      "prosecutor_name": null,
+      "office": "Workers Compensation Section",
+      "assistant_name": null,
+      "bar_number": null,
+      "title": "Assistant Attorney General",
+      "address": null,
+      "phone": null,
+      "email": "James.rainone@ohioago.gov"
+    },
+    {
+      "name": "Carrie Hill",
+      "prosecutor_name": null,
+      "office": "Summit County Prosecutor's Office",
+      "assistant_name": null,
+      "bar_number": null,
+      "title": "Assistant Prosecuting Attorney",
+      "address": null,
+      "phone": null,
+      "email": "chill@prosecutor.summitoh.net"
+    }
+  ],
+  "document_type": "PETITION",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T01:17:02.689042",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3709_08_08_2025\\vola00000046000030A1_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "MEDIUM",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [],
+  "relief_requested": [
+    "participation in the fund and benefits provided by Workers Compensation Laws of Ohio",
+    "allowance of claim for subacute tear mid and dorsal aspect of ulnar collateral ligament of first metacarpophalangeal (MCP) joint of left thumb",
+    "attorney fees",
+    "costs"
+  ],
+  "exhibits": []
+}

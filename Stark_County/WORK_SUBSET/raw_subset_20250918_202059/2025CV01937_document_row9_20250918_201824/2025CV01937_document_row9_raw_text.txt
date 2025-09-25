@@ -1,0 +1,145 @@
+PDF FILE: 2025CV01937_document_row9.pdf
+EXTRACTION TIMESTAMP: 2025-09-18T20:18:22.871226
+FILE SIZE: 62288 bytes
+PAGE COUNT: 2
+METHODS USED: PyPDF2, pdfplumber, OCR
+BEST METHOD: ocr
+================================================================================
+
+
+==================== OCR EXTRACTION ====================
+Lyn
+f AAW he
+Sibi ce DAR
+Ok COL URIS
+HUNT OF
+2 OHIO
+es SEp 15
+NOTICE OF SERVICE BY PUBLICATION Py a 5¢
+IN THE COURT OF COMMON PLEAS, STARK COUNTY, OHIO
+CITIZENS BANK, NA
+PLAINTIFF,
+VS. .
+THE ESTATE OF EUGENE P. STEINMAN, ET AL.
+DEFENDANTS.
+CASE NO. 2025 CV 01937
+To the Defendants the unknown spouse, creditors, executors, executrices,
+administrators, heirs at law, next of kin, devises, legatees, and/or assigns, and their
+spouses, creditors, executors, executrices, administrators, heirs at law, next of kin,
+legatees, devisees, and/or assigns, if any, of Eugene P. Steinman and the unknown
+spouse, creditors, executors, executrices, administrators, heirs at law, next of kin,
+devises, legatees, and/or assigns, and their spouses, creditors, executors, executrices,
+administrators, heirs at law, next of kin, legatees, devisees, and/or assigns, if any, of
+Beverly J. Steinman whose present residence/address is unknown and cannot with
+reasonable diligence be ascertained:
+Plaintiff has brought this action naming you as a defendant in the above-named Court
+by filing its Complaint on the 2"4 day of September, 2025.
+The object of the Complaint is to foreclose the equity of redemption under one qd)
+mortgage against the following described real estate:
+Property Address: 1618 Oakmont Street NW, Canton, Ohio 44709, PPN: 300432
+And for a judgment upon a Note executed to Plaintiff by Eugene P. Steinman and Beverly J.
+Steinman, both now deceased.
+The relief demanded is a judgment against the subject real estate in the amount of
+$33,707.85 plus interest at the rate of 4.00% per annum from February 1, 2025 and judgment for .
+title costs, costs for protecting the real estate and for court costs; that said mortgages may be a
+Q
+By
+ey
+£
+ay
+
+5 co
+
+f
+foreclosed and the said real estate described herein be sold at Sheriff's Sale and the proceeds
+of said sale applied for payment of plaintiff's claims; further that Defendants be required to
+answer setting forth their claims or interests in the subject real estate, if any, or forever be
+barred from claiming or asserting same; and for such other and further relief to which
+plaintiff may be entitled.
+
+You are required to answer the Complaint within twenty-eight (28) days after the last
+publication of this notice, which will be published once a week for 6 consecutive weeks, with
+the last publication to be made on the day of , 2025.
+
+In case of your failure to answer or otherwise respond as permitted by the Ohio Rules
+of Civil Procedure within the time stated, judgment by default will be rendered against you
+for the relief demanded in the Complaint.
+
+Johna M. Bella
+Counsel for Plaintiff
+405 Madison Avenue, Suite 2200
+Toledo, Ohio 43604
+Phone: (419) 244-9500
+Fax: (419) 244-9510
+2
+
+
+
+
+--- OCR PAGE-BY-PAGE BREAKDOWN ---
+--- PAGE 1 (OCR) ---
+Lyn
+f AAW he
+Sibi ce DAR
+Ok COL URIS
+HUNT OF
+2 OHIO
+es SEp 15
+NOTICE OF SERVICE BY PUBLICATION Py a 5¢
+IN THE COURT OF COMMON PLEAS, STARK COUNTY, OHIO
+CITIZENS BANK, NA
+PLAINTIFF,
+VS. .
+THE ESTATE OF EUGENE P. STEINMAN, ET AL.
+DEFENDANTS.
+CASE NO. 2025 CV 01937
+To the Defendants the unknown spouse, creditors, executors, executrices,
+administrators, heirs at law, next of kin, devises, legatees, and/or assigns, and their
+spouses, creditors, executors, executrices, administrators, heirs at law, next of kin,
+legatees, devisees, and/or assigns, if any, of Eugene P. Steinman and the unknown
+spouse, creditors, executors, executrices, administrators, heirs at law, next of kin,
+devises, legatees, and/or assigns, and their spouses, creditors, executors, executrices,
+administrators, heirs at law, next of kin, legatees, devisees, and/or assigns, if any, of
+Beverly J. Steinman whose present residence/address is unknown and cannot with
+reasonable diligence be ascertained:
+Plaintiff has brought this action naming you as a defendant in the above-named Court
+by filing its Complaint on the 2"4 day of September, 2025.
+The object of the Complaint is to foreclose the equity of redemption under one qd)
+mortgage against the following described real estate:
+Property Address: 1618 Oakmont Street NW, Canton, Ohio 44709, PPN: 300432
+And for a judgment upon a Note executed to Plaintiff by Eugene P. Steinman and Beverly J.
+Steinman, both now deceased.
+The relief demanded is a judgment against the subject real estate in the amount of
+$33,707.85 plus interest at the rate of 4.00% per annum from February 1, 2025 and judgment for .
+title costs, costs for protecting the real estate and for court costs; that said mortgages may be a
+Q
+By
+ey
+£
+ay
+
+--- PAGE 2 (OCR) ---
+5 co
+
+f
+foreclosed and the said real estate described herein be sold at Sheriff's Sale and the proceeds
+of said sale applied for payment of plaintiff's claims; further that Defendants be required to
+answer setting forth their claims or interests in the subject real estate, if any, or forever be
+barred from claiming or asserting same; and for such other and further relief to which
+plaintiff may be entitled.
+
+You are required to answer the Complaint within twenty-eight (28) days after the last
+publication of this notice, which will be published once a week for 6 consecutive weeks, with
+the last publication to be made on the day of , 2025.
+
+In case of your failure to answer or otherwise respond as permitted by the Ohio Rules
+of Civil Procedure within the time stated, judgment by default will be rendered against you
+for the relief demanded in the Complaint.
+
+Johna M. Bella
+Counsel for Plaintiff
+405 Madison Avenue, Suite 2200
+Toledo, Ohio 43604
+Phone: (419) 244-9500
+Fax: (419) 244-9510
+2

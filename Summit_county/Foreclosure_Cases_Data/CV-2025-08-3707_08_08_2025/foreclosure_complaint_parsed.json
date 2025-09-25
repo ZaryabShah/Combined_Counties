@@ -1,0 +1,82 @@
+{
+  "case_number": "CV-2025-08-3707",
+  "filing_date": "2025-08-08",
+  "case_type": "PERSONAL_INJURY",
+  "court": "COURT OF COMMON PLEAS OF SUMMIT COUNTY, OHIO",
+  "county": "SUMMIT",
+  "plaintiff": "CYNTHIA ROMAN",
+  "primary_defendant": "DAVID LAMP",
+  "all_defendants": [
+    "DAVID LAMP",
+    "TRIDENT RESTORATION, LLC",
+    "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+    "FARMERS INSURANCE",
+    "MEDICAL MUTUAL OF OHIO",
+    "JOHN DOES #1 THROUGH #4, INDIVIDUALS",
+    "JOHN DOES #5 THROUGH #8, CORPORATIONS OR OTHER BUSINESS ENTITIES"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Tom Somos",
+      "prosecutor_name": null,
+      "office": null,
+      "assistant_name": null,
+      "bar_number": "0070823",
+      "title": "Attorney for Plaintiff",
+      "address": "140 E. Town St. Suite 1100\nColumbus, Ohio 43215",
+      "phone": "614-221-3318",
+      "email": "tsomos@ageeclymer.com"
+    },
+    {
+      "name": "Morgan A. Martin",
+      "prosecutor_name": null,
+      "office": null,
+      "assistant_name": null,
+      "bar_number": "0102120",
+      "title": null,
+      "address": "140 E. Town St. Suite 1100\nColumbus, Ohio 43215",
+      "phone": "614-221-3318",
+      "email": "tsomos@ageeclymer.com"
+    },
+    {
+      "name": "Stephen S. Comer",
+      "prosecutor_name": null,
+      "office": null,
+      "assistant_name": null,
+      "bar_number": "0105539",
+      "title": null,
+      "address": "140 E. Town St. Suite 1100\nColumbus, Ohio 43215",
+      "phone": "614-221-3318",
+      "email": "tsomos@ageeclymer.com"
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T01:16:41.588725",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3707_08_08_2025\\vola0000004600003084_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "HIGH",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [
+    "Rule 15(D) of the Ohio Rules of Civil Procedure",
+    "Rule 19(A)(3) of the Ohio Rules of Civil Procedure",
+    "R.C. 3937.18"
+  ],
+  "relief_requested": [
+    "judgment against Defendants, jointly and severally, or in the alternative, in an amount in excess of twenty -five thousand dollars ($25,000.00), plus interest, prejudgment interest, attorneys’ fees , punitive damages in the amount of one -hundred thousand dollars ($100,000.00),  and any other relief to which Plaintiff may be entitled",
+    "declaratory relief against Defendant, Medical Mutual of Ohio"
+  ],
+  "exhibits": []
+}

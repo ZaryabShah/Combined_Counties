@@ -1,0 +1,1553 @@
+{
+  "processing_metadata": {
+    "timestamp": "2025-09-18T20:36:51.179506",
+    "extraction_method": "robust_gemini_ai",
+    "api_model": "gemini-1.5-flash",
+    "total_api_requests": 34,
+    "successful_api_requests": 34,
+    "failed_api_requests": 0,
+    "total_retries": 0
+  },
+  "statistics": {
+    "total_folders": 34,
+    "processed_successfully": 34,
+    "ai_extraction_successful": 26,
+    "fallback_extractions": 8,
+    "completely_failed": 0,
+    "files_not_found": 0,
+    "by_document_type": {
+      "PERSONAL_INJURY": 2,
+      "OTHER": 14,
+      "DEBT_COLLECTION": 12,
+      "FORECLOSURE": 6
+    }
+  },
+  "success_rates": {
+    "overall_processing": 100.0,
+    "ai_extraction": 76.47058823529412,
+    "api_success": 100.0
+  },
+  "extracted_documents": [
+    {
+      "case_number": "2025C0V01932",
+      "filing_date": null,
+      "case_type": "PERSONAL_INJURY",
+      "court": "COURT OF COMMON PLEAS STARK COUNTY, OHIO",
+      "county": "CUYAHOGA",
+      "plaintiff": "Tiffany R. Wright",
+      "primary_defendant": "E-Tank, LTD",
+      "all_defendants": [
+        "E-Tank, LTD",
+        "E-Tank, INC",
+        "E-Tank Logistics Company",
+        "Jacob J. Senay"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "Jordan D. Lebovitz",
+          "bar_number": "0091247",
+          "email": "jordanlebovitz@nphm.com",
+          "phone": "(216) 621-2300",
+          "office": "NURENBERG, PARIS, HELLER & McCARTHY CO., L.P.A.",
+          "address": "600 Superior Avenue East Suite 1200 Cleveland, Ohio 44114"
+        },
+        {
+          "name": "Joshua D. Payne",
+          "bar_number": "0101244",
+          "email": "jpayne@nphm.com",
+          "phone": "(216) 621-2300",
+          "office": "NURENBERG, PARIS, HELLER & McCARTHY CO., L.P.A.",
+          "address": "600 Superior Avenue East Suite 1200 Cleveland, Ohio 44114"
+        }
+      ],
+      "document_type": "COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:31:19.628110",
+      "folder_name": "2025CV01932_document_row3_20250918_201519",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01932_document_row3_20250918_201519\\2025CV01932_document_row3_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Negligence/Vicarious Liability, Negligent Infliction of Emotional Distress, Direct Liability"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "90250V01932",
+      "filing_date": null,
+      "case_type": "PERSONAL_INJURY",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "Tiffany R. Wright",
+      "primary_defendant": "E-Tank, LTD",
+      "all_defendants": [
+        "E-Tank, LTD"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "Joshua D. Payne",
+          "bar_number": "0101244",
+          "email": null,
+          "phone": "216-621-2300",
+          "office": "Nurenberg, Paris, Heller & McCarthy. Co., LPA",
+          "address": "600 Superior Ave. E., STE 1200, Cleveland, OH 44114"
+        }
+      ],
+      "document_type": "CIVIL DESIGNATION FORM",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:31:26.084355",
+      "folder_name": "2025CV01932_document_row4_20250918_201520",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01932_document_row4_20250918_201520\\2025CV01932_document_row4_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01932",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": null,
+      "county": "CUYAHOGA",
+      "plaintiff": null,
+      "primary_defendant": null,
+      "all_defendants": [],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [],
+      "document_type": "MAILING_RECEIPT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:31:34.139393",
+      "folder_name": "2025CV01932_document_row6_20250918_201520",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01932_document_row6_20250918_201520\\2025CV01932_document_row6_pdfplumber.txt",
+      "additional_info": {
+        "notes": "Certified Mail delivery receipt from Stark County Clerk of Courts mailroom.  Item delivered to Clinton, PA 15026 on 09/08/2025.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "LOW",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01932",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": null,
+      "county": "CUYAHOGA",
+      "plaintiff": null,
+      "primary_defendant": null,
+      "all_defendants": [],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [],
+      "document_type": "MAILING_RECEIPT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:31:39.525286",
+      "folder_name": "2025CV01932_document_row7_20250918_201520",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01932_document_row7_20250918_201520\\2025CV01932_document_row7_pdfplumber.txt",
+      "additional_info": {
+        "notes": "Certified Mail delivery receipt from Stark County Clerk of Courts Mail Room.  Delivered 09/08/2025 to Massillon, OH 44646.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "LOW",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01932",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": null,
+      "county": "CUYAHOGA",
+      "plaintiff": null,
+      "primary_defendant": null,
+      "all_defendants": [],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [],
+      "document_type": "MAIL_DELIVERY_CONFIRMATION",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:31:45.463084",
+      "folder_name": "2025CV01932_document_row8_20250918_201520",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01932_document_row8_20250918_201520\\2025CV01932_document_row8_pdfplumber.txt",
+      "additional_info": {
+        "notes": "Certified Mail delivery confirmation from Stark County Clerk of Courts Mail Room.  Delivered 09/09/2025 to Massillon, OH 44646.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "LOW",
+      "processing_notes": []
+    },
+    {
+      "case_number": null,
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": "COURT OF COMMON PLEAS STARK COUNTY, OHIO",
+      "county": "CUYAHOGA",
+      "plaintiff": "State of Ohio",
+      "primary_defendant": "D&E Contracting LLC",
+      "all_defendants": [
+        "D&E Contracting LLC",
+        "Demarkus Williams"
+      ],
+      "property_address": "10450 Middlebranch Ave NE, Hartville, Stark County, Ohio 44632",
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "Dave Yost",
+          "bar_number": null,
+          "email": null,
+          "phone": null,
+          "office": "Ohio Attorney General",
+          "address": "30 East Broad Street, 25th Floor, Columbus, Ohio 43215"
+        },
+        {
+          "name": "Nihal Olgun Cevik",
+          "bar_number": "0103035",
+          "email": "Nihal.OlgunCevik@OhioAGO.gov",
+          "phone": "(614) 644-2766",
+          "office": "Environmental Enforcement Section",
+          "address": "30 East Broad Street, 25th Floor, Columbus, Ohio 43215"
+        },
+        {
+          "name": "Casey Chapman",
+          "bar_number": "0086286",
+          "email": "Casey.Chapman@OhioAGO.gov",
+          "phone": "(614) 644-2766",
+          "office": "Environmental Enforcement Section",
+          "address": "30 East Broad Street, 25th Floor, Columbus, Ohio 43215"
+        }
+      ],
+      "document_type": "COMPLAINT FOR INJUNCTIVE RELIEF AND CIVIL PENALTIES",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:31:54.960119",
+      "folder_name": "2025CV01933_document_row1_20250918_201537",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01933_document_row1_20250918_201537\\2025CV01933_document_row1_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": "REGULAR MAIL SERVICE",
+        "cause_of_action": "Violation of asbestos removal regulations"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "90250V01933",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "State of Ohio ex rel. Dave Yost Attorney General Hartnett",
+      "primary_defendant": "BAE Contracting LLC",
+      "all_defendants": [
+        "BAE Contracting LLC",
+        "Dernarkuy Williams"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "Dave Yost Attorney General Hartnett",
+          "bar_number": null,
+          "email": null,
+          "phone": "614) 466 - 2766",
+          "office": "Ohio Attorney General's Office",
+          "address": "30 East Broad Street Columbus, OH 43215"
+        }
+      ],
+      "document_type": "CIVIL DESIGNATION FORM",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:32:07.180142",
+      "folder_name": "2025CV01933_document_row2_20250918_201538",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01933_document_row2_20250918_201538\\2025CV01933_document_row2_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "MEDIUM",
+      "processing_notes": []
+    },
+    {
+      "case_number": "CV-2025-07-3473",
+      "filing_date": "2025-07-29",
+      "case_type": "OTHER",
+      "court": "Court of Common Pleas of Summit County Ohio",
+      "county": "CUYAHOGA",
+      "plaintiff": "TRIDENT RESTORATION LLC",
+      "primary_defendant": "GREGORY A DONAHUE",
+      "all_defendants": [
+        "GREGORY A DONAHUE"
+      ],
+      "property_address": "5022 Ridge Avenue SE, Canton, OH 44707",
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "J. ALEX QUAY",
+          "bar_number": "0085130",
+          "email": "aquay@bdblaw.com",
+          "phone": "(330) 376-5300",
+          "office": "Buckingham, Doolittle & Burroughs, LLC",
+          "address": "3800 Embassy Pkwy., Suite 300\nAkron, OH 44333"
+        },
+        {
+          "name": "Ann L. Wehener",
+          "bar_number": "0063216",
+          "email": "awehener@aghattorneys.com",
+          "phone": "(330) 563-4149",
+          "office": "Arnold Gruber, Ltd.",
+          "address": "4580 Stephen Circle NW, Suite 100\nCanton, OH 44718"
+        },
+        {
+          "name": "RICHARD WAYNE ARNOLD",
+          "bar_number": null,
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        },
+        {
+          "name": "SHAWN ANETTE WILSON",
+          "bar_number": null,
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        }
+      ],
+      "document_type": "COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:32:36.736893",
+      "folder_name": "2025CV01934_document_row1_20250918_201708",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01934_document_row1_20250918_201708\\2025CV01934_document_row1_ocr.txt",
+      "additional_info": {
+        "notes": "Case transferred to Stark County Common Pleas Court and consolidated in case 2025-CV-00371.  Defendant did not oppose the motion to transfer.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": "Certified Mail and Federal Express",
+        "cause_of_action": "Breach of Contract, Unjust Enrichment"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01934",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": "Stark County Court of Common Pleas",
+      "county": "CUYAHOGA",
+      "plaintiff": "TRIDENT RESTORATION LLC",
+      "primary_defendant": "GREGORY A. DONAHUE",
+      "all_defendants": [
+        "GREGORY A. DONAHUE"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "J. Alex Quay",
+          "bar_number": null,
+          "email": "aquay@bdblaw.com",
+          "phone": null,
+          "office": null,
+          "address": null
+        },
+        {
+          "name": "Richard Arnold",
+          "bar_number": null,
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        },
+        {
+          "name": "Shawn Wilson",
+          "bar_number": null,
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        },
+        {
+          "name": "Ann Wehener",
+          "bar_number": null,
+          "email": "awehener@aghattorneys.com",
+          "phone": null,
+          "office": null,
+          "address": null
+        }
+      ],
+      "document_type": "ASSIGNMENT NOTICE",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:32:59.672385",
+      "folder_name": "2025CV01934_document_row6_20250918_201710",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01934_document_row6_20250918_201710\\2025CV01934_document_row6_ocr.txt",
+      "additional_info": {
+        "notes": "Telephonic Case Management Conference scheduled for September 30, 2025 at 9:30 a.m. before Magistrate Stephan P. Babik.  Civ.R. 26(F) discovery planning meeting required. Initial disclosures to be completed prior to the conference.  Plaintiff's counsel to initiate the call to Magistrate Babik at 330.451.7716.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025C0V01935",
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "LEASE CONSULTANTS CORPORATION",
+      "primary_defendant": "GUTTER NOW LLC",
+      "all_defendants": [
+        "GUTTER NOW LLC",
+        "NATHANIEL DAVIS"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": "$19,639.15",
+      "attorneys": [
+        {
+          "name": "Neil C. Sander",
+          "bar_number": "0077715",
+          "email": "nsander@sanderlawgroup.com",
+          "phone": "614-585-2525",
+          "office": "Sander Law, LLC",
+          "address": "1020 Dennison Ave., Suite 203\nColumbus, OH 43201"
+        },
+        {
+          "name": "Brian C. Menge",
+          "bar_number": "0096844",
+          "email": "bmenge@sanderlawgroup.com",
+          "phone": "614-585-2525",
+          "office": "Sander Law, LLC",
+          "address": "1020 Dennison Ave., Suite 203\nColumbus, OH 43201"
+        }
+      ],
+      "document_type": "COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:33:18.128234",
+      "folder_name": "2025CV01935_document_row2_20250918_201716",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01935_document_row2_20250918_201716\\2025CV01935_document_row2_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": "$19,639.15",
+        "foreclosure_sale_date": null,
+        "service_of_process": "Certified Mail",
+        "cause_of_action": "Breach of contract"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "625CV01935",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "Least Consultant Corporation Haupt",
+      "primary_defendant": "Gruttec Wow LC",
+      "all_defendants": [
+        "Gruttec Wow LC"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "Mil C. Sander",
+          "bar_number": "27215",
+          "email": null,
+          "phone": null,
+          "office": "Sander Len LLC",
+          "address": "1020 Dennitor Ave, Ste. 203, Columbus OH 43201"
+        }
+      ],
+      "document_type": "CIVIL DESIGNATION FORM",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:33:29.487312",
+      "folder_name": "2025CV01935_document_row3_20250918_201717",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01935_document_row3_20250918_201717\\2025CV01935_document_row3_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "MEDIUM",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025C0V01936",
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "STARK COUNTY COMMON PLEAS COURT OF STARK COUNTY, OHIO",
+      "county": "CUYAHOGA",
+      "plaintiff": "LVNV FUNDING LLC",
+      "primary_defendant": "Michael Annen",
+      "all_defendants": [
+        "Michael Annen"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": "17,980.78",
+      "attorneys": [
+        {
+          "name": "Annemarie C. Wodzisz",
+          "bar_number": "0103733",
+          "email": "CLE@blic.com",
+          "phone": "800-837-0109",
+          "office": "Javitch Block LLC",
+          "address": "1100 Superior Avenue, 19th Floor, Cleveland, OH 44114-2521"
+        }
+      ],
+      "document_type": "COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:33:42.582393",
+      "folder_name": "2025CV01936_document_row2_20250918_201739",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01936_document_row2_20250918_201739\\2025CV01936_document_row2_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": true,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Breach of contract"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01936",
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "LVNV FUNDING LLC",
+      "primary_defendant": "Michael Annen",
+      "all_defendants": [
+        "Michael Annen"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": "$17,980.78",
+      "attorneys": [
+        {
+          "name": "Annemarie C. Wodzisz",
+          "bar_number": "0103733",
+          "email": null,
+          "phone": "(216) 623-0000",
+          "office": "Javitch Block LLC",
+          "address": "1100 Superior Avenue, 19th Floor\nCleveland, OH 44114-2521"
+        }
+      ],
+      "document_type": "CIVIL DESIGNATION FORM",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:33:53.344707",
+      "folder_name": "2025CV01936_document_row3_20250918_201740",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01936_document_row3_20250918_201740\\2025CV01936_document_row3_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": null,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Contract"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025 CV 01937",
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "COURT OF COMMON PLEAS OF STARK COUNTY, OHIO",
+      "county": "CUYAHOGA",
+      "plaintiff": "CITIZENS BANK, NA",
+      "primary_defendant": "THE ESTATE OF EUGENE P. STEINMAN",
+      "all_defendants": [
+        "THE ESTATE OF EUGENE P. STEINMAN",
+        "unknown spouse, creditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns",
+        "unknown spouse, creditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns of Beverly J. Steinman"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "Johna M. Bella",
+          "bar_number": "0934567",
+          "email": null,
+          "phone": "(419) 244-9500",
+          "office": "ORANSON, PARKER & BELLA",
+          "address": "405 Madison Ave/ Suite 2200\nToledo, Ohio 43604"
+        }
+      ],
+      "document_type": "AFFIDAVIT FOR SERVICE",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:34:02.405039",
+      "folder_name": "2025CV01937_document_row10_20250918_201741",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row10_20250918_201741\\2025CV01937_document_row10_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": "publication",
+        "cause_of_action": null
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01937",
+      "filing_date": null,
+      "case_type": "FORECLOSURE",
+      "court": "COURT OF COMMON PLEAS OF STARK COUNTY, OHIO",
+      "county": "CUYAHOGA",
+      "plaintiff": "Citizens Bank, N.A.",
+      "primary_defendant": "The Estate of Eugene P. Steinman",
+      "all_defendants": [
+        "The Estate of Eugene P. Steinman",
+        "Thomas P. Semple",
+        "Jennifer Beggs",
+        "The Unknown Spouse, if any, of Jennifer Beggs",
+        "Eric Steinman",
+        "The Unknown Spouse, if any, of Eric Steinman",
+        "The Unknown Tenants/Occupants, if any,",
+        "The Unknown Spouse,",
+        "Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Devisees, Legatees, and/or Assigns, and their Spouses, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Legatees, Devisees, and/or Assigns, if any, of Beverly J. Steinman",
+        "The Unknown Spouse,",
+        "Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Devisees, Legatees, and/or Assigns, and their Spouses, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Legatees, Devisees, and/or Assigns, if any, of Eugene P. Steinman"
+      ],
+      "property_address": "1618 Oakmont Street NW, Canton, Ohio 44709",
+      "parcel_number": "300432",
+      "judgment_amount": "$33,707.85",
+      "attorneys": [
+        {
+          "name": "Johna Bella",
+          "bar_number": "0034567",
+          "email": "jbella@gpblaw.com",
+          "phone": "(419) 244-9500",
+          "office": "GORANSONPARKER & BELLA CO., L.P.A.",
+          "address": "485 Madison Ave., Ste-2200 Toledo, Ohio 43604"
+        }
+      ],
+      "document_type": "FORECLOSURE_COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:34:11.834201",
+      "folder_name": "2025CV01937_document_row2_20250918_201814",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row2_20250918_201814\\2025CV01937_document_row2_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": true,
+        "sheriff_sale": true,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Breach of contract and foreclosure"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "9025CV01937",
+      "filing_date": null,
+      "case_type": "FORECLOSURE",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "Citizens Bank, NA",
+      "primary_defendant": "The Estate of Eugene P. Steinman",
+      "all_defendants": [
+        "The Estate of Eugene P. Steinman"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "John Belly",
+          "bar_number": "0034567",
+          "email": null,
+          "phone": "419-244-9500",
+          "office": "Goranson, Parker & Bella",
+          "address": "405 Madison Avenue, Suite 2200"
+        }
+      ],
+      "document_type": "CIVIL DESIGNATION FORM",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:34:17.944566",
+      "folder_name": "2025CV01937_document_row3_20250918_201815",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row3_20250918_201815\\2025CV01937_document_row3_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": null,
+        "sheriff_sale": null,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Default of mortgage payments"
+      },
+      "ai_confidence": "MEDIUM",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01937",
+      "filing_date": null,
+      "case_type": "FORECLOSURE",
+      "court": "COURT OF COMMON PLEAS, STARK COUNTY, OHIO",
+      "county": "CUYAHOGA",
+      "plaintiff": "CITIZENS BANK NA FKA RBS CITIZENS NA",
+      "primary_defendant": "JENNIFER BEGGS",
+      "all_defendants": [
+        "JENNIFER BEGGS",
+        "ESTATE OF EUGENE P STEINMAN",
+        "THOMAS P SEMPLE"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "JGHNA BELLA",
+          "bar_number": null,
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": "405 MADISON AVENUE\nSUITE 2200\nTOLEDO, OH 43604"
+        }
+      ],
+      "document_type": "SUMMONS",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:34:24.505075",
+      "folder_name": "2025CV01937_document_row4_20250918_201816",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row4_20250918_201816\\2025CV01937_document_row4_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": "PERSONAL: IN OFFICE-PICK UP",
+        "cause_of_action": null
+      },
+      "ai_confidence": "MEDIUM",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01937",
+      "filing_date": null,
+      "case_type": "FORECLOSURE",
+      "court": "Court of Common Pleas, Stark County, Ohio",
+      "county": "CUYAHOGA",
+      "plaintiff": "Citizens Bank NA FKA RBS Citizens NA",
+      "primary_defendant": "Estate of Eugene P. Steinman",
+      "all_defendants": [
+        "Estate of Eugene P. Steinman",
+        "Thomas P. Semple",
+        "Jennifer Beggs",
+        "Unknown Spouse of Jennifer Beggs",
+        "Eric Steinman",
+        "Unknown Spouse of Eric Steinman",
+        "Unknown Tenants/Occupants of 1618 Oakmont Street NW, Canton, Ohio 44709",
+        "Unknown Spouse, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Devisees, Legatees, and/or Assigns, and their Spouses, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Legatees, Devisees, and/or Assigns of Beverly J. Steinman",
+        "Unknown Spouse, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Devisees, Legatees, and/or Assigns, and their Spouses, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Legatees, Devisees, and/or Assigns of Eugene P. Steinman"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "JCHNA BELLA",
+          "bar_number": null,
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": "405 Madison Avenue, Suite 2200, Toledo, OH 43604"
+        }
+      ],
+      "document_type": "FORECLOSURE_COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:34:32.613685",
+      "folder_name": "2025CV01937_document_row5_20250918_201819",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row5_20250918_201819\\2025CV01937_document_row5_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": null,
+        "sheriff_sale": null,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": "Not Found: Per Jennifer no spouse",
+        "cause_of_action": "Foreclosure"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01937",
+      "filing_date": null,
+      "case_type": "FORECLOSURE",
+      "court": "COURT OF COMMON PLEAS, STARK COUNTY, OHIO",
+      "county": "CUYAHOGA",
+      "plaintiff": "CITIZENS BANK NA FKA RBS CITIZENS NA",
+      "primary_defendant": "ESTATE OF EUGENE P STEINMAN",
+      "all_defendants": [
+        "ESTATE OF EUGENE P STEINMAN",
+        "THOMAS P SEMPLE",
+        "JENNIFER BEGGS",
+        "THE UNKNOWN SPOUSE, IF ANY, OF JENNIFER BEGGS",
+        "ERIC STEINMAN",
+        "THE UNKNOWN SPOUSE, IF ANY, OF ERIC STEINMAN",
+        "THE UNKNOWN TENANTS/OCCUPANTS, IF ANY, OF 1618 OAKMONT STREET NW CANTON, OHIO 44709",
+        "THE UNKNOWN SPOUSE, CREDITORS, EXECUTORS, EXECUTRICES, ADMINISTRATORS, HEIRS AT LAW, NEXT OF KIN, DEVISEES, LEGATEES, AND/OR ASSIGNS, AND THEIR SPOUSES, CREDITORS, EXECUTORS, EXECUTRICES, ADMINISTRATORS, HEIRS AT LAW, NEXT OF KIN, LEGATEES, DEVISEES, AND/OR ASSIGNS, IF ANY, OF BEVERLY J. STEINMAN",
+        "THE UNKNOWN SPOUSE, CREDITORS, EXECUTORS, EXECUTRICES, ADMINISTRATORS, HEIRS AT LAW, NEXT OF KIN, DEVISEES, LEGATELS, AND/OR ASSIGNS, AND THEIR SPOUSES, CREDITORS, EXECUTORS, EXECUTRICES, ADMINISTRATORS, HEIRS AT LAW, NEXT OF KIN, LEGATEES, DEVISEES, AND/OR ASSIGNS, IF ANY, OF EUGENE P. STEINMAN"
+      ],
+      "property_address": "1618 OAKMONT ST NW CANTON, OH 44709",
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "JOHNA BELLA",
+          "bar_number": null,
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": "405 MADISON AVENUE SUITE 2200 TOLEDO, OH 43604"
+        }
+      ],
+      "document_type": "FORECLOSURE_COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:34:41.308845",
+      "folder_name": "2025CV01937_document_row7_20250918_201822",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row7_20250918_201822\\2025CV01937_document_row7_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": null,
+        "sheriff_sale": null,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": "NOT FOUND: PER JENNIFER THIS IS HER MOM’S ADDRESS - JANNIFER PICKED UP THE PAPERWORK IN OFFICE ON 9/9/2025 AND KNOWS WHAT IT IS ABOUT",
+        "cause_of_action": "FORECLOSURE"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025 CV 01937",
+      "filing_date": null,
+      "case_type": "FORECLOSURE",
+      "court": "COURT OF COMMON PLEAS, STARK COUNTY, OHIO",
+      "county": "CUYAHOGA",
+      "plaintiff": "CITIZENS BANK, NA",
+      "primary_defendant": "THE ESTATE OF EUGENE P. STEINMAN",
+      "all_defendants": [
+        "THE ESTATE OF EUGENE P. STEINMAN",
+        "unknown spouse, creditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns",
+        "unknown spouse, creditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns of Eugene P. Steinman",
+        "unknown spouse, creditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns of Beverly J. Steinman"
+      ],
+      "property_address": "1618 Oakmont Street NW, Canton, Ohio 44709",
+      "parcel_number": "300432",
+      "judgment_amount": "$33,707.85",
+      "attorneys": [
+        {
+          "name": "Johna M. Bella",
+          "bar_number": null,
+          "email": null,
+          "phone": "(419) 244-9500",
+          "office": null,
+          "address": "405 Madison Avenue, Suite 2200\nToledo, Ohio 43604"
+        }
+      ],
+      "document_type": "NOTICE OF SERVICE BY PUBLICATION",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:34:50.577882",
+      "folder_name": "2025CV01937_document_row9_20250918_201824",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row9_20250918_201824\\2025CV01937_document_row9_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": true,
+        "sheriff_sale": true,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": "Publication",
+        "cause_of_action": "Foreclosure"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": null,
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "STARK COUNTY COURT OF COMMON PLEAS",
+      "county": "CUYAHOGA",
+      "plaintiff": "Hartnett",
+      "primary_defendant": "MICHAEL BLYTHE",
+      "all_defendants": [
+        "MICHAEL BLYTHE"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": "$26,300.94",
+      "attorneys": [
+        {
+          "name": "Tricia N. Meciejewski",
+          "bar_number": "0083441",
+          "email": "ohlit@shermeta.com",
+          "phone": null,
+          "office": "Shermeta Law Group, PLLC",
+          "address": "P.O. Box 5016\nRochester, MI 48308-5016"
+        },
+        {
+          "name": "Terri P. Gruca",
+          "bar_number": "0084810",
+          "email": "ohlit@shermeta.com",
+          "phone": null,
+          "office": "Shermeta Law Group, PLLC",
+          "address": "P.O. Box 5016\nRochester, MI 48308-5016"
+        },
+        {
+          "name": "Melinda B. Oviatt",
+          "bar_number": "0070631",
+          "email": "ohlit@shermeta.com",
+          "phone": null,
+          "office": "Shermeta Law Group, PLLC",
+          "address": "P.O. Box 5016\nRochester, MI 48308-5016"
+        },
+        {
+          "name": "Kimberly A. Klemenok",
+          "bar_number": "0069046",
+          "email": "ohlit@shermeta.com",
+          "phone": null,
+          "office": "Shermeta Law Group, PLLC",
+          "address": "P.O. Box 5016\nRochester, MI 48308-5016"
+        }
+      ],
+      "document_type": "CIVIL COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:35:01.575160",
+      "folder_name": "2025CV01938_document_row2_20250918_201854",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01938_document_row2_20250918_201854\\2025CV01938_document_row2_ocr.txt",
+      "additional_info": {
+        "notes": "Loan agreement dated January 23, 2023, account number ***#*#*3060.",
+        "has_promissory_note": true,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Breach of loan agreement"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "9025CV01938",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "STRANGE CANO",
+      "primary_defendant": "COR",
+      "all_defendants": [
+        "COR"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "Kimberly A. Klemenok",
+          "bar_number": null,
+          "email": null,
+          "phone": null,
+          "office": "Shevara Law Group",
+          "address": "96 PKS. achedewmt"
+        }
+      ],
+      "document_type": "CIVIL DESIGNATION FORM",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:35:18.132617",
+      "folder_name": "2025CV01938_document_row3_20250918_201855",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01938_document_row3_20250918_201855\\2025CV01938_document_row3_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": null,
+        "sheriff_sale": null,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "MEDIUM",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01938",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": null,
+      "county": "CUYAHOGA",
+      "plaintiff": null,
+      "primary_defendant": null,
+      "all_defendants": [],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [],
+      "document_type": "MAILING_RECEIPT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:35:24.312534",
+      "folder_name": "2025CV01938_document_row4_20250918_201855",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01938_document_row4_20250918_201855\\2025CV01938_document_row4_pdfplumber.txt",
+      "additional_info": {
+        "notes": "Certified Mail delivery receipt from Stark County Clerk of Courts mail room.  Delivered 09/08/2025 to Canton, OH.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "LOW",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2020CV019396",
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "Crown Asset Management, LLC",
+      "primary_defendant": "Daniel Peterson",
+      "all_defendants": [
+        "Daniel Peterson"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": "$35,857.98",
+      "attorneys": [
+        {
+          "name": "Erin Enders",
+          "bar_number": "0081407",
+          "email": "legal@levylawfirms.com",
+          "phone": "(866) 767-3538",
+          "office": "Levy & Associates, LLC",
+          "address": "P.O. Box 182423\nColumbus, OH 43218-2423"
+        },
+        {
+          "name": "Eden Silver",
+          "bar_number": "0074919",
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        },
+        {
+          "name": "Frank Zemary",
+          "bar_number": "0093443",
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        },
+        {
+          "name": "Hal Burke",
+          "bar_number": "0069015",
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        },
+        {
+          "name": "Robert R Bamhom",
+          "bar_number": "0079973",
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        }
+      ],
+      "document_type": "COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:35:34.706911",
+      "folder_name": "2025CV01939_document_row2_20250918_201920",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01939_document_row2_20250918_201920\\2025CV01939_document_row2_ocr.txt",
+      "additional_info": {
+        "notes": "The original loan was with FinWise Bank.  Upstart Network Inc acted as Master Servicer.  The Promissory Note details a loan of $38,900 with 60 monthly payments of $995.05, starting January 1, 2023.  The loan agreement includes an arbitration clause.  Daniel Peterson signed the Promissory Note electronically on 11/29/2022.",
+        "has_promissory_note": true,
+        "sheriff_sale": false,
+        "default_amount": "$35,857.98",
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Breach of contract (failure to pay debt)"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "99250901959",
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "Crown Asset Management, LLC",
+      "primary_defendant": "Daniel Peterson",
+      "all_defendants": [
+        "Daniel Peterson"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "Seen Saver",
+          "bar_number": null,
+          "email": null,
+          "phone": null,
+          "office": "Levy & Associates, LLC",
+          "address": "P.O. Box 182423\nColumbus, OH 43218-2423"
+        }
+      ],
+      "document_type": "CIVIL DESIGNATION FORM",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:35:41.437048",
+      "folder_name": "2025CV01939_document_row3_20250918_201921",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01939_document_row3_20250918_201921\\2025CV01939_document_row3_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": null,
+        "sheriff_sale": null,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Money owed"
+      },
+      "ai_confidence": "MEDIUM",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01939",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": null,
+      "county": "CUYAHOGA",
+      "plaintiff": null,
+      "primary_defendant": null,
+      "all_defendants": [],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [],
+      "document_type": "MAIL_DELIVERY_CONFIRMATION",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:35:48.004124",
+      "folder_name": "2025CV01939_document_row4_20250918_201921",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01939_document_row4_20250918_201921\\2025CV01939_document_row4_pdfplumber.txt",
+      "additional_info": {
+        "notes": "Certified Mail delivery confirmation from Stark County Clerk of Courts Mail Room.  Delivered 09/06/2025 at 09:51 a.m. in Massillon, OH 44646.  Certified Mail™/RRE item number 9414 8149 0368 0975 2417 95.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "LOW",
+      "processing_notes": []
+    },
+    {
+      "case_number": "025CV01940",
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "AMERICAN EXPRESS NATIONAL BANK",
+      "primary_defendant": "Christopher King",
+      "all_defendants": [
+        "Christopher King"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": "$18,267.34",
+      "attorneys": [
+        {
+          "name": "Erin P. Aderle",
+          "bar_number": "0081407",
+          "email": "legal@levylawfirms.com",
+          "phone": "(614) 898-5200",
+          "office": "Levy & Associates, LLC",
+          "address": "P.O. Box 182423\nColumbus, OH 43218-2423"
+        },
+        {
+          "name": "Edey’ Sarver",
+          "bar_number": "0074919",
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        },
+        {
+          "name": "Frans Zamary",
+          "bar_number": "0093443",
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        },
+        {
+          "name": "Hal Burke",
+          "bar_number": "0069015",
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        },
+        {
+          "name": "Robert R. Barnhorn",
+          "bar_number": "0079973",
+          "email": null,
+          "phone": null,
+          "office": null,
+          "address": null
+        }
+      ],
+      "document_type": "COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:35:58.037105",
+      "folder_name": "2025CV01940_document_row2_20250918_201936",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01940_document_row2_20250918_201936\\2025CV01940_document_row2_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": "$2,250.43",
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Breach of contract, unjust enrichment"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "90250V01940",
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "AMERICAN EXPRESS NATIONAL BANK",
+      "primary_defendant": "Christopher King",
+      "all_defendants": [
+        "Christopher King"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [
+        {
+          "name": "Eden R. Si",
+          "bar_number": "0074919",
+          "email": null,
+          "phone": "(614) 898-5200",
+          "office": "Levy & Associates, LLC",
+          "address": "P.O. Box 182423\nColumbus, OH 43218-242"
+        }
+      ],
+      "document_type": "CIVIL DESIGNATION FORM",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:36:04.295707",
+      "folder_name": "2025CV01940_document_row3_20250918_201937",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01940_document_row3_20250918_201937\\2025CV01940_document_row3_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": null,
+        "sheriff_sale": null,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Credit Card Case"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01940",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": null,
+      "county": "CUYAHOGA",
+      "plaintiff": null,
+      "primary_defendant": null,
+      "all_defendants": [],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [],
+      "document_type": "MAILING_RECEIPT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:36:11.271940",
+      "folder_name": "2025CV01940_document_row4_20250918_201937",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01940_document_row4_20250918_201937\\2025CV01940_document_row4_pdfplumber.txt",
+      "additional_info": {
+        "notes": "Certified Mail delivery receipt from Stark County Clerk of Courts Mail Room.  Item delivered 09/08/2025 to Louisville, OH 44641.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "LOW",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01941",
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "STARK COUNTY COURT OF COMMON PLEAS",
+      "county": "CUYAHOGA",
+      "plaintiff": "Capital One, N.A.",
+      "primary_defendant": "CONG C LE",
+      "all_defendants": [
+        "CONG C LE"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": "$16,175.75",
+      "attorneys": [
+        {
+          "name": "ALEXANDER W. FINBERG",
+          "bar_number": "0090421",
+          "email": "BROATTY@WELTMAN.COM",
+          "phone": "216-739-5100",
+          "office": "WELTMAN, BERG & REIS CO., L.P.A.",
+          "address": "5990 WEST CREEK RD S' 200\nINDEPENDENCE, OH 44131"
+        }
+      ],
+      "document_type": "COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:36:25.597032",
+      "folder_name": "2025CV01941_document_row2_20250918_201957",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01941_document_row2_20250918_201957\\2025CV01941_document_row2_ocr.txt",
+      "additional_info": {
+        "notes": "Discover Bank merged into Capital One, N.A. on May 18, 2025.  The debt is related to a Discover It® credit card account ending in 3423.",
+        "has_promissory_note": true,
+        "sheriff_sale": false,
+        "default_amount": "$16,175.75",
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Breach of contract; debt collection"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025C0V01941",
+      "filing_date": null,
+      "case_type": "DEBT_COLLECTION",
+      "court": "STARK COUNTY COMMON PLEAS COURT",
+      "county": "CUYAHOGA",
+      "plaintiff": "CAPITAL ONE, N.A.",
+      "primary_defendant": "Farmer",
+      "all_defendants": [
+        "Farmer"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": "$16,175.75",
+      "attorneys": [
+        {
+          "name": "ALEXANDER WEINBERG",
+          "bar_number": "0090421",
+          "email": "BROATTY@WELTMAN.COM",
+          "phone": "216-739-5100",
+          "office": "Weltman, Weinberg & Reis Co., L.P.A.",
+          "address": "5990 WEST CREEK ROAD — SUITE 200\nINDEPENDENCE, OHIO 44131"
+        }
+      ],
+      "document_type": "CIVIL DESIGNATION FORM",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:36:31.991889",
+      "folder_name": "2025CV01941_document_row3_20250918_201959",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01941_document_row3_20250918_201959\\2025CV01941_document_row3_ocr.txt",
+      "additional_info": {
+        "notes": null,
+        "has_promissory_note": null,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": "Breach of Contract (Credit Card Debt)"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "24CVF00900",
+      "filing_date": "2024-10-10",
+      "case_type": "DEBT_COLLECTION",
+      "court": "Bowling Green Municipal Court, Wood County, Ohio",
+      "county": "CUYAHOGA",
+      "plaintiff": "CAPITAL ONE, N.A.",
+      "primary_defendant": "KELSEY L SAMPSEL",
+      "all_defendants": [
+        "KELSEY L SAMPSEL"
+      ],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": "$0.00",
+      "attorneys": [
+        {
+          "name": "KATHLEEN M. SMITH",
+          "bar_number": "0090587",
+          "email": "DUBATTY@WELTMAN.COM",
+          "phone": "614-801-2600",
+          "office": "WELTMAN, WEINBERG & REIS CO., L.P.A.",
+          "address": "5475 RINGS ROAD, SUITE 200 DUBLIN, OH 43017"
+        },
+        {
+          "name": "TED M. TRAUT",
+          "bar_number": "0072514",
+          "email": "BROATTY@WELTMAN.COM",
+          "phone": "216-739-5100",
+          "office": "WELTMAN, WEINBERG & REIS CO., L.P.A.",
+          "address": "5990 WEST CREEK RD SUITE 200 INDEPENDENCE, OH 44131"
+        }
+      ],
+      "document_type": "COMPLAINT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:36:40.470565",
+      "folder_name": "2025CV01942_document_row1_20250918_202059",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01942_document_row1_20250918_202059\\2025CV01942_document_row1_ocr.txt",
+      "additional_info": {
+        "notes": "Case transferred to Stark County Court of Common Pleas due to defendant's new address being located within Stark County's jurisdiction.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": "Certified Mail (returned unclaimed), Ordinary Mail (returned undeliverable), Alternate Service",
+        "cause_of_action": "Breach of Contract (Credit Card Agreement)"
+      },
+      "ai_confidence": "HIGH",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01942",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": null,
+      "county": "CUYAHOGA",
+      "plaintiff": null,
+      "primary_defendant": null,
+      "all_defendants": [],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [],
+      "document_type": "MAILING_RECEIPT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:36:45.879426",
+      "folder_name": "2025CV01942_document_row2_20250918_202059",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01942_document_row2_20250918_202059\\2025CV01942_document_row2_pdfplumber.txt",
+      "additional_info": {
+        "notes": "Certified Mail delivery receipt from Stark County Clerk of Courts mail room.  Delivered 09/06/2025.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "LOW",
+      "processing_notes": []
+    },
+    {
+      "case_number": "2025CV01942",
+      "filing_date": null,
+      "case_type": "OTHER",
+      "court": null,
+      "county": "CUYAHOGA",
+      "plaintiff": null,
+      "primary_defendant": null,
+      "all_defendants": [],
+      "property_address": null,
+      "parcel_number": null,
+      "judgment_amount": null,
+      "attorneys": [],
+      "document_type": "MAILING_RECEIPT",
+      "extraction_method": "gemini_ai",
+      "processed_at": "2025-09-18T20:36:51.174258",
+      "folder_name": "2025CV01942_document_row3_20250918_202059",
+      "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01942_document_row3_20250918_202059\\2025CV01942_document_row3_pdfplumber.txt",
+      "additional_info": {
+        "notes": "Certified Mail delivery receipt from Stark County Clerk of Courts Mail Room.  Item delivered 09/08/2025 to Dublin, OH 43016.",
+        "has_promissory_note": false,
+        "sheriff_sale": false,
+        "default_amount": null,
+        "foreclosure_sale_date": null,
+        "service_of_process": null,
+        "cause_of_action": null
+      },
+      "ai_confidence": "LOW",
+      "processing_notes": []
+    }
+  ]
+}

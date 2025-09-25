@@ -1,0 +1,49 @@
+{
+  "case_number": "2025CV01937",
+  "filing_date": null,
+  "case_type": "FORECLOSURE",
+  "court": "COURT OF COMMON PLEAS, STARK COUNTY, OHIO",
+  "county": "CUYAHOGA",
+  "plaintiff": "CITIZENS BANK NA FKA RBS CITIZENS NA",
+  "primary_defendant": "ESTATE OF EUGENE P STEINMAN",
+  "all_defendants": [
+    "ESTATE OF EUGENE P STEINMAN",
+    "THOMAS P SEMPLE",
+    "JENNIFER BEGGS",
+    "THE UNKNOWN SPOUSE, IF ANY, OF JENNIFER BEGGS",
+    "ERIC STEINMAN",
+    "THE UNKNOWN SPOUSE, IF ANY, OF ERIC STEINMAN",
+    "THE UNKNOWN TENANTS/OCCUPANTS, IF ANY, OF 1618 OAKMONT STREET NW CANTON, OHIO 44709",
+    "THE UNKNOWN SPOUSE, CREDITORS, EXECUTORS, EXECUTRICES, ADMINISTRATORS, HEIRS AT LAW, NEXT OF KIN, DEVISEES, LEGATEES, AND/OR ASSIGNS, AND THEIR SPOUSES, CREDITORS, EXECUTORS, EXECUTRICES, ADMINISTRATORS, HEIRS AT LAW, NEXT OF KIN, LEGATEES, DEVISEES, AND/OR ASSIGNS, IF ANY, OF BEVERLY J. STEINMAN",
+    "THE UNKNOWN SPOUSE, CREDITORS, EXECUTORS, EXECUTRICES, ADMINISTRATORS, HEIRS AT LAW, NEXT OF KIN, DEVISEES, LEGATELS, AND/OR ASSIGNS, AND THEIR SPOUSES, CREDITORS, EXECUTORS, EXECUTRICES, ADMINISTRATORS, HEIRS AT LAW, NEXT OF KIN, LEGATEES, DEVISEES, AND/OR ASSIGNS, IF ANY, OF EUGENE P. STEINMAN"
+  ],
+  "property_address": "1618 OAKMONT ST NW CANTON, OH 44709",
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "JOHNA BELLA",
+      "bar_number": null,
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": "405 MADISON AVENUE SUITE 2200 TOLEDO, OH 43604"
+    }
+  ],
+  "document_type": "FORECLOSURE_COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:34:41.308845",
+  "folder_name": "2025CV01937_document_row7_20250918_201822",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row7_20250918_201822\\2025CV01937_document_row7_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": null,
+    "sheriff_sale": null,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": "NOT FOUND: PER JENNIFER THIS IS HER MOM’S ADDRESS - JANNIFER PICKED UP THE PAPERWORK IN OFFICE ON 9/9/2025 AND KNOWS WHAT IT IS ABOUT",
+    "cause_of_action": "FORECLOSURE"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

@@ -1,0 +1,62 @@
+{
+  "case_metadata": {
+    "case_id": "3615009",
+    "submission_title": "Rihhana Washington vs Azaree P. Davis",
+    "submission_date": "9/12/2025 4:53:30 PM",
+    "submission_category": "OTHER TORTS",
+    "submission_status": "Received",
+    "download_documents": "3615009_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800224"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.041332",
+    "extraction_completed_at": "2025-09-15T00:13:45.928385",
+    "parsing_completed_at": "2025-09-15T00:22:01.637912",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615009_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615009_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615009_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": null,
+    "filing_date": null,
+    "case_type": "PERSONAL_INJURY",
+    "court": "COURT OF COMMON PLEAS CUYAHOGA COUNTY, OHIO CIVIL DIVISION",
+    "county": "CUYAHOGA",
+    "plaintiff": "Rihhana Washington",
+    "primary_defendant": "Azaree P. Davis",
+    "all_defendants": [
+      "Azaree P. Davis",
+      "John or Jane Doe",
+      "United Healthcare Services, Inc."
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$25,000.00",
+    "attorneys": [
+      {
+        "name": "Joshua W. Pammer",
+        "bar_number": "0098353",
+        "email": "josh@attkissonlawfirm.com",
+        "phone": "(937) 276-9700",
+        "office": "The Attkisson Law Firm"
+      }
+    ],
+    "document_type": "COMPLAINT",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615009_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.527857"
+}

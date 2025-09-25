@@ -1,0 +1,43 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01937\\2025CV01937_document_row10.pdf",
+  "pdf_filename": "2025CV01937_document_row10.pdf",
+  "file_size": 48720,
+  "extraction_timestamp": "2025-09-18T20:17:40.321221",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 2,
+  "total_characters": 3871,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n",
+        "--- PAGE 2 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n",
+        "--- PAGE 2 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "a” LYNN MK TOD AR,\nCLERK CE SRS\nSTARK COUN Ei\n2025\nSEP IS PH 3.59\nIN THE COURT OF COMMON PLEAS OF STARK COUNTY, OHIO\nCITIZENS BANK, NA, ETC. CASE NO. 2025 CV 01937\nPlaintiff, JUDGE HEATH\nv.\nAFFIDAVIT FOR SERVICE\nTHE ESTATE OF EUGENE P. BY PUBLICATION\nSTEINMAN, ET AL.\nDefendants.\nSTATE OF OHIO )\n) ss:\nCOUNTY OF LUCAS )\n\nI, Johna M. Bella, being first duly sworn, according to law, deposes and states as follows:\n\n1.) That I am an attorney for Plaintiff in the above entitled action;\n\n2.) Plaintiff has no further information regarding Defendants the unknown spouse,\ncreditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or\nassigns, and their spouses, creditors, executors, executrices, administrators, heirs at law, next of kin,\nlegatees, devisees, and/or assigns, if any, of Eugene P. Steinman and the unknown spouse, creditors,\nexecutors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns, and\ntheir spouses, creditors, executors, executrices, administrators, heirs at law, next of kin, legatees,\n\n“\\\nN\n&\n8\n£\nRy\n\ni\né\ndevisees, and/or assigns, if any, of Beverly J. Steinman and is not, therefore, able to obtain an\naddress thereby rendering service by publication necessary and thus permissible under R.C. 2703. 14,\nAffiant further saith naught.\nZA\nBélla (0934567)\nORANSON, PARKER & BELLA\n405 Madison Ave/ Suite 2200\nToledo, Ohio 43604\nTelephone (419) 244-9500\nFacsimile (419) 244-9510\nSworn to before me and subscribed in my presence by a person known to me this 8\nday of September, 2025.\ntiie Yau pA MMe, _\né RAN Laura A. Estrada ary Public\nA ets ‘|< Notary Public, State of Ohlo\nEge tcascy) 2 My Commission Expires:\niA é May 24, 2027\nae .\n2\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\na” LYNN MK TOD AR,\nCLERK CE SRS\nSTARK COUN Ei\n2025\nSEP IS PH 3.59\nIN THE COURT OF COMMON PLEAS OF STARK COUNTY, OHIO\nCITIZENS BANK, NA, ETC. CASE NO. 2025 CV 01937\nPlaintiff, JUDGE HEATH\nv.\nAFFIDAVIT FOR SERVICE\nTHE ESTATE OF EUGENE P. BY PUBLICATION\nSTEINMAN, ET AL.\nDefendants.\nSTATE OF OHIO )\n) ss:\nCOUNTY OF LUCAS )\n\nI, Johna M. Bella, being first duly sworn, according to law, deposes and states as follows:\n\n1.) That I am an attorney for Plaintiff in the above entitled action;\n\n2.) Plaintiff has no further information regarding Defendants the unknown spouse,\ncreditors, executors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or\nassigns, and their spouses, creditors, executors, executrices, administrators, heirs at law, next of kin,\nlegatees, devisees, and/or assigns, if any, of Eugene P. Steinman and the unknown spouse, creditors,\nexecutors, executrices, administrators, heirs at law, next of kin, devises, legatees, and/or assigns, and\ntheir spouses, creditors, executors, executrices, administrators, heirs at law, next of kin, legatees,\n\n“\\\nN\n&\n8\n£\nRy\n",
+        "--- PAGE 2 (OCR) ---\ni\né\ndevisees, and/or assigns, if any, of Beverly J. Steinman and is not, therefore, able to obtain an\naddress thereby rendering service by publication necessary and thus permissible under R.C. 2703. 14,\nAffiant further saith naught.\nZA\nBélla (0934567)\nORANSON, PARKER & BELLA\n405 Madison Ave/ Suite 2200\nToledo, Ohio 43604\nTelephone (419) 244-9500\nFacsimile (419) 244-9510\nSworn to before me and subscribed in my presence by a person known to me this 8\nday of September, 2025.\ntiie Yau pA MMe, _\né RAN Laura A. Estrada ary Public\nA ets ‘|< Notary Public, State of Ohlo\nEge tcascy) 2 My Commission Expires:\niA é May 24, 2027\nae .\n2\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[3871 characters - see 2025CV01937_document_row10_raw_text.txt]",
+  "best_extraction": "ocr"
+}

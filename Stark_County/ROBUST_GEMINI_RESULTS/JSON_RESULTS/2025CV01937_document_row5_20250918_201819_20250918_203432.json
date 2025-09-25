@@ -1,0 +1,49 @@
+{
+  "case_number": "2025CV01937",
+  "filing_date": null,
+  "case_type": "FORECLOSURE",
+  "court": "Court of Common Pleas, Stark County, Ohio",
+  "county": "CUYAHOGA",
+  "plaintiff": "Citizens Bank NA FKA RBS Citizens NA",
+  "primary_defendant": "Estate of Eugene P. Steinman",
+  "all_defendants": [
+    "Estate of Eugene P. Steinman",
+    "Thomas P. Semple",
+    "Jennifer Beggs",
+    "Unknown Spouse of Jennifer Beggs",
+    "Eric Steinman",
+    "Unknown Spouse of Eric Steinman",
+    "Unknown Tenants/Occupants of 1618 Oakmont Street NW, Canton, Ohio 44709",
+    "Unknown Spouse, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Devisees, Legatees, and/or Assigns, and their Spouses, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Legatees, Devisees, and/or Assigns of Beverly J. Steinman",
+    "Unknown Spouse, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Devisees, Legatees, and/or Assigns, and their Spouses, Creditors, Executors, Executrices, Administrators, Heirs at Law, Next of Kin, Legatees, Devisees, and/or Assigns of Eugene P. Steinman"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "JCHNA BELLA",
+      "bar_number": null,
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": "405 Madison Avenue, Suite 2200, Toledo, OH 43604"
+    }
+  ],
+  "document_type": "FORECLOSURE_COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:34:32.613685",
+  "folder_name": "2025CV01937_document_row5_20250918_201819",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row5_20250918_201819\\2025CV01937_document_row5_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": null,
+    "sheriff_sale": null,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": "Not Found: Per Jennifer no spouse",
+    "cause_of_action": "Foreclosure"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

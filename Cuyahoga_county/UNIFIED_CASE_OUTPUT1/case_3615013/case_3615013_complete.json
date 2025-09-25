@@ -1,0 +1,67 @@
+{
+  "case_metadata": {
+    "case_id": "3615013",
+    "submission_title": "Richard Renner vs Marlane Z. Renner, as Trustee of Daniel S. Renner",
+    "submission_date": "9/12/2025 5:55:21 PM",
+    "submission_category": "OTHER CIVIL",
+    "submission_status": "Received",
+    "download_documents": "3615013_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800382"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.074863",
+    "extraction_completed_at": "2025-09-15T00:13:45.962188",
+    "parsing_completed_at": "2025-09-15T00:23:32.997856",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615013_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615013_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615013_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": null,
+    "filing_date": null,
+    "case_type": "OTHER",
+    "court": "COURT OF COMMON PLEAS CUYAHOGA COUNTY, OHIO",
+    "county": "CUYAHOGA",
+    "plaintiff": "Richard Renner",
+    "primary_defendant": "Marlane Z. Renner",
+    "all_defendants": [
+      "Marlane Z. Renner as Trustee of Daniel S. Renner Revocable Trust"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": null,
+    "attorneys": [
+      {
+        "name": "Adam M. Fried",
+        "bar_number": "0065187",
+        "email": "afried@amfestatelaw.com",
+        "phone": "(216) 307-1900",
+        "office": "Fried Law Group, LLC"
+      },
+      {
+        "name": "Adrienne B. Kirshner",
+        "bar_number": "0075508",
+        "email": "akirshner@amfestatelaw.com",
+        "phone": null,
+        "office": "Fried Law Group, LLC"
+      }
+    ],
+    "document_type": "COMPLAINT",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615013_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.620652"
+}

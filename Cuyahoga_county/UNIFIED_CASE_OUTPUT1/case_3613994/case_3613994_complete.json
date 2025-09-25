@@ -1,0 +1,60 @@
+{
+  "case_metadata": {
+    "case_id": "3613994",
+    "submission_title": "Americredit Financial Services, Inc. vs Mylez Owens",
+    "submission_date": "9/12/2025 10:54:21 AM",
+    "submission_category": "JUDGEMENT LIEN",
+    "submission_status": "Received",
+    "download_documents": "3613994_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.799786"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:43.951751",
+    "extraction_completed_at": "2025-09-15T00:13:45.797332",
+    "parsing_completed_at": "2025-09-15T00:13:55.252787",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3613994_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3613994_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3613994_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": "CV 24 109379",
+    "filing_date": null,
+    "case_type": "GARNISHMENT",
+    "court": "CUYAHOGA COUNTY COMMON PLEAS COURT",
+    "county": "CUYAHOGA",
+    "plaintiff": "Americredit Financial Services., Inc. d/b/a GM Financial",
+    "primary_defendant": "Mylez C. Owens",
+    "all_defendants": [
+      "Mylez C. Owens"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$5,460.45",
+    "attorneys": [
+      {
+        "name": "Michael S. Berkowitz",
+        "bar_number": "0083216",
+        "email": "collections@eincrla.com",
+        "phone": "(216) 771-6500",
+        "office": "Keith D. Weiner & Associates Co., LPA"
+      }
+    ],
+    "document_type": "GARNISHMENT_PACKET",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3613994_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.296914"
+}

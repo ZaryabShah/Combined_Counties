@@ -1,0 +1,35 @@
+pdf_filename,file_size,page_count,total_characters,extraction_success,best_extraction,pypdf2_success,pdfplumber_success,ocr_success,methods_used,error_count
+2025CV01932_document_row3.pdf,486418,14,45897,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01932_document_row4.pdf,36268,1,3917,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01932_document_row6.pdf,14987,1,3773,True,pypdf2,True,True,False,PyPDF2; pdfplumber,0
+2025CV01932_document_row7.pdf,15607,1,3781,True,pypdf2,True,True,False,PyPDF2; pdfplumber,0
+2025CV01932_document_row8.pdf,15707,1,3781,True,pypdf2,True,True,False,PyPDF2; pdfplumber,0
+2025CV01933_document_row1.pdf,697950,21,61773,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01933_document_row2.pdf,44011,2,4414,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01934_document_row1.pdf,3394221,102,347036,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01934_document_row6.pdf,82283,2,6812,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01935_document_row2.pdf,233559,6,19653,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01935_document_row3.pdf,43057,1,3801,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01936_document_row2.pdf,1039840,15,91260,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01936_document_row3.pdf,43151,2,3912,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01937_document_row10.pdf,48720,2,3871,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01937_document_row2.pdf,1330784,37,129696,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01937_document_row3.pdf,39539,1,3667,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01937_document_row4.pdf,59235,2,4832,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01937_document_row5.pdf,112967,4,8827,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01937_document_row7.pdf,113799,4,9067,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01937_document_row9.pdf,62288,2,5882,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01938_document_row2.pdf,1893032,19,140106,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01938_document_row3.pdf,46553,1,3883,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01938_document_row4.pdf,15960,1,3769,True,pypdf2,True,True,False,PyPDF2; pdfplumber,0
+2025CV01939_document_row2.pdf,1075626,20,107718,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01939_document_row3.pdf,38756,1,3877,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01939_document_row4.pdf,14980,1,3781,True,pypdf2,True,True,False,PyPDF2; pdfplumber,0
+2025CV01940_document_row2.pdf,635812,14,72033,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01940_document_row3.pdf,36485,1,3885,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01940_document_row4.pdf,14080,1,3785,True,pypdf2,True,True,False,PyPDF2; pdfplumber,0
+2025CV01941_document_row2.pdf,794383,11,98271,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01941_document_row3.pdf,45461,2,4564,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01942_document_row1.pdf,2740537,51,231590,True,ocr,False,False,True,PyPDF2; pdfplumber; OCR,0
+2025CV01942_document_row2.pdf,14930,1,3769,True,pypdf2,True,True,False,PyPDF2; pdfplumber,0
+2025CV01942_document_row3.pdf,19099,1,3761,True,pypdf2,True,True,False,PyPDF2; pdfplumber,0

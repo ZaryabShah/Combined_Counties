@@ -1,0 +1,43 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01933\\2025CV01933_document_row2.pdf",
+  "pdf_filename": "2025CV01933_document_row2.pdf",
+  "file_size": 44011,
+  "extraction_timestamp": "2025-09-18T20:15:37.242526",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 2,
+  "total_characters": 4414,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n",
+        "--- PAGE 2 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n",
+        "--- PAGE 2 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "NRE\nLU BMY op,\n{ Mh Py\nanode Ce! Da:\nSTqS UE Of ALA\ntek Cy COURS,\nSTARK COUNTY COMMON PLEAS COURT Z “TY S\nCIVIL DESIGNATION FORM 025 ry “\\ HO\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTI ERs\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALL. Aig.\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. * /]\nCASE NUMBER 90250V01933 ‘\nPLAINTIFF.\nState of Ohiayex cel. Dave Yost Attorney Gaeral Hartnett\n-vs-\nBAE Contracting LLC and Dernarkuy Williams\nDEFENDANT\nHas this case been previously filed and dismissed? Yes Xx No. If yes, list case no. and\njudge.\nList all related pending case(s) including case number and judge. None\nCIVIL CATEGORIES: PLACE (X) INONE CATEGORY ONLY\n{} A. Professional Tort (} E. Foreclosure\n{ } Medical Malpractice\n{ } Dental Malpractice\n{ } Optometric Malpractice { } F. Administrative Appeal\n{ }Chiropractic Malpractice\n{ } Legal Malpractice { } G. Complex Litigation Classification Requested\n{ } Other Malpractice\n{ } B. Product Liability\n(0% H. Other Civil\n. {} C. Other Tort { } Contract Case\n{} Personal Injury {} Miscellaneous Civil\n{} Personal Injury- Auto { } Real Property\n{} Miscellaneous. { } Consumer Sales Practices Act\n{ } Credit Card Case\n{} D. Workers Compensation\nBrief Factual Summary: by DAE Gatroct Csbest«\nAsbettas Soran cules violets ons Suing aamotetior by aan\nhazrxa aboiqund cortract ) nth Deuark Witiawy Casbesta MALad ahatenedt specalot\nDescription of damages including all special damages to date:\nNo damagea. Tre State cequears civil penalty ond ingundtive reves,\nDo you think this case should be referred to the Court Mediation Program at this time? __Yes ONo\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322) ? Yes iv No\nObio Attorney Gener at's ( Lfece Nthat Olgua Cauile\nFirm Name (P¥int or Type) Attorney of Record (Print or Type)\n30 €ast a POSg\nAddress Coluwbu, OK UIQUS Signature\n614) 466 - 2766 O1os0 35S.\nTelephone Attorney Registration Number\nREV. 9/09\n\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\nNRE\nLU BMY op,\n{ Mh Py\nanode Ce! Da:\nSTqS UE Of ALA\ntek Cy COURS,\nSTARK COUNTY COMMON PLEAS COURT Z “TY S\nCIVIL DESIGNATION FORM 025 ry “\\ HO\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTI ERs\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALL. Aig.\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. * /]\nCASE NUMBER 90250V01933 ‘\nPLAINTIFF.\nState of Ohiayex cel. Dave Yost Attorney Gaeral Hartnett\n-vs-\nBAE Contracting LLC and Dernarkuy Williams\nDEFENDANT\nHas this case been previously filed and dismissed? Yes Xx No. If yes, list case no. and\njudge.\nList all related pending case(s) including case number and judge. None\nCIVIL CATEGORIES: PLACE (X) INONE CATEGORY ONLY\n{} A. Professional Tort (} E. Foreclosure\n{ } Medical Malpractice\n{ } Dental Malpractice\n{ } Optometric Malpractice { } F. Administrative Appeal\n{ }Chiropractic Malpractice\n{ } Legal Malpractice { } G. Complex Litigation Classification Requested\n{ } Other Malpractice\n{ } B. Product Liability\n(0% H. Other Civil\n. {} C. Other Tort { } Contract Case\n{} Personal Injury {} Miscellaneous Civil\n{} Personal Injury- Auto { } Real Property\n{} Miscellaneous. { } Consumer Sales Practices Act\n{ } Credit Card Case\n{} D. Workers Compensation\nBrief Factual Summary: by DAE Gatroct Csbest«\nAsbettas Soran cules violets ons Suing aamotetior by aan\nhazrxa aboiqund cortract ) nth Deuark Witiawy Casbesta MALad ahatenedt specalot\nDescription of damages including all special damages to date:\nNo damagea. Tre State cequears civil penalty ond ingundtive reves,\nDo you think this case should be referred to the Court Mediation Program at this time? __Yes ONo\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322) ? Yes iv No\nObio Attorney Gener at's ( Lfece Nthat Olgua Cauile\nFirm Name (P¥int or Type) Attorney of Record (Print or Type)\n30 €ast a POSg\nAddress Coluwbu, OK UIQUS Signature\n614) 466 - 2766 O1os0 35S.\nTelephone Attorney Registration Number\nREV. 9/09\n",
+        "--- PAGE 2 (OCR) ---\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[4414 characters - see 2025CV01933_document_row2_raw_text.txt]",
+  "best_extraction": "ocr"
+}

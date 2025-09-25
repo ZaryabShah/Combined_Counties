@@ -1,0 +1,374 @@
+{
+  "file_info": {
+    "source_file": "2025CV01938_details.html",
+    "extraction_date": "2025-09-19T01:02:51.651262",
+    "file_size_bytes": 514183
+  },
+  "case_basic_info": {
+    "case_number": "2025CV01938",
+    "all_case_numbers": [
+      "2025CV01938"
+    ],
+    "case_title": "SOFI BANK NA VS MICHAEL BLYTHE",
+    "court": "Stark County Common Pleas Court",
+    "judge": "Hartnett"
+  },
+  "case_details": {
+    "case_type": "Other Civil",
+    "filed_date": "Sep 2, 2025",
+    "case_status": "Open Case",
+    "next_action": "None"
+  },
+  "financial_info": {
+    "costs": "$225.84",
+    "costs_numeric": 225.84,
+    "payments": "$212.00",
+    "payments_numeric": 212.0,
+    "balance": "$13.84 Pay Now",
+    "balance_numeric": 13.84,
+    "pay_now_available": true
+  },
+  "parties": [
+    {
+      "type": "Plaintiff",
+      "name": "SOFI BANK NA",
+      "address": "2750 E COTTONWOOD PKWY  STE 300 COTTONWOOD HEIGHTS UT 84121",
+      "attorneys": [
+        {
+          "name": "TERRI GRUCA"
+        },
+        {
+          "name": "KIMBERLY KLEMENOK"
+        },
+        {
+          "name": "TRICIA MCKINNON"
+        },
+        {
+          "name": "MELINDA OVIATT"
+        }
+      ]
+    },
+    {
+      "type": "Defendant",
+      "name": "BLYTHE, MICHAEL",
+      "address": "2917 LONG AVENUE NE CANTON OH 44705",
+      "attorneys": []
+    }
+  ],
+  "attorneys": [
+    {
+      "name": "TERRI GRUCA",
+      "firm": "SHERMETA LAW GROUP PC",
+      "attorney_number": "0084810",
+      "phone": "248-519-1700",
+      "fax": "",
+      "address": "P O BOX 5016ROCHESTER MI 48308"
+    },
+    {
+      "name": "KIMBERLY KLEMENOK",
+      "firm": "SHERMETA LAW GROUP PLLC",
+      "attorney_number": "0069046",
+      "phone": "800-451-7992",
+      "fax": "",
+      "address": "P O BOX 5016ROCHESTER MI 48308"
+    },
+    {
+      "name": "TRICIA MCKINNON",
+      "firm": "SLG ACQUISITION PLLC",
+      "attorney_number": "0083441",
+      "phone": "248-519-1700",
+      "fax": "248-519-1701",
+      "address": "PO BOX 5016ROCHESTER HILLS MI 48308"
+    },
+    {
+      "name": "MELINDA OVIATT",
+      "firm": "SHERMETA LAW GROUP PC",
+      "attorney_number": "0070631",
+      "phone": "248-519-1700",
+      "fax": "",
+      "address": "P O BOX 5016ROCHESTER MI 48308"
+    },
+    {
+      "name": "TERRI GRUCA",
+      "firm": "SHERMETA LAW GROUP PC",
+      "attorney_number": "0084810",
+      "phone": "248-519-1700",
+      "fax": "",
+      "address": "P O BOX 5016ROCHESTER MI 48308"
+    },
+    {
+      "name": "KIMBERLY KLEMENOK",
+      "firm": "SHERMETA LAW GROUP PLLC",
+      "attorney_number": "0069046",
+      "phone": "800-451-7992",
+      "fax": "",
+      "address": "P O BOX 5016ROCHESTER MI 48308"
+    },
+    {
+      "name": "TRICIA MCKINNON",
+      "firm": "SLG ACQUISITION PLLC",
+      "attorney_number": "0083441",
+      "phone": "248-519-1700",
+      "fax": "248-519-1701",
+      "address": "PO BOX 5016ROCHESTER HILLS MI 48308"
+    },
+    {
+      "name": "MELINDA OVIATT",
+      "firm": "SHERMETA LAW GROUP PC",
+      "attorney_number": "0070631",
+      "phone": "248-519-1700",
+      "fax": "",
+      "address": "P O BOX 5016ROCHESTER MI 48308"
+    }
+  ],
+  "docket_entries": [
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$10.84",
+      "description": "POSTAGE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$25.00",
+      "description": "CLERK",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$6.00",
+      "description": "DATA COST",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$25.74",
+      "description": "H.B. 171 (LEGAL AID)",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$0.26",
+      "description": "H.B. 171 (CLERK)",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$20.00",
+      "description": "CLERK DATA COSTS",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$60.00",
+      "description": "COURT RESOLUTION FEE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$65.00",
+      "description": "COMPLAINT - COURT",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$10.00",
+      "description": "SECURITY",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$3.00",
+      "description": "ISSUING",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "type.": "",
+      "amount": "$323.00",
+      "receipt no.": "CV511339",
+      "amount refunded": "$0.00"
+    },
+    {
+      "date": "None"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "DEPOSIT RECEIVED FROM SHERMETA KILPATRICK & ASSOCIATES PLLC RECEIPT NO. CV511339 IN THE AMOUNT OF $323.00"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO MICHAEL BLYTHE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241849 (###447052025CV01938000!!!);"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "DESIGNATION FORM FILED"
+    },
+    {
+      "date": "Sep 16, 2025",
+      "pdf": "",
+      "docket entry": "SERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO MICHAEL  BLYTHE  2917 LONG AVENUE NE  CANTON OH 44705 ON 09-08-2025"
+    }
+  ],
+  "case_events": [
+    {
+      "text": "DEPOSIT RECEIVED FROM SHERMETA KILPATRICK & ASSOCIATES PLLC RECEIPT NO. CV511339 IN THE AMOUNT OF $323.00",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO MICHAEL BLYTHE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241849 (###447052025CV01938000!!!);",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "DESIGNATION FORM FILED",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "SERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO MICHAEL  BLYTHE  2917 LONG AVENUE NE  CANTON OH 44705 ON 09-08-2025",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "type": "service_tracking",
+      "tracking_numbers": [
+        "9414814903680975241849",
+        "9414814903680975241849"
+      ]
+    },
+    {
+      "type": "complaint_filed",
+      "description": "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO MICHAEL BLYTHE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241849 (###447052025CV01938000!!!);\n\n\n\nSep 2, 2025\n\nDESIGNATION FORM FILED\n\n\n\nSep 16, 2025\n\nSERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO MICHAEL  BLYTHE  2917 LONG AVENUE NE  CANTON OH 44705 ON 09-08-2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n Loading."
+    }
+  ],
+  "documents": [
+    {
+      "type": "link",
+      "href": "/#/profile",
+      "text": "User Profile"
+    },
+    {
+      "type": "link",
+      "href": "#/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "efile",
+      "href": "#/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "link",
+      "href": "/assets/pdf/TAYLOR1.pdf",
+      "text": "Taylor Alert Form"
+    },
+    {
+      "type": "link",
+      "href": "/assets/pdf/do not buy 8-5-21.zip",
+      "text": "Do Not Buy List"
+    },
+    {
+      "type": "link",
+      "href": "#/admin/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "efile",
+      "href": "#/admin/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "link",
+      "href": "/#/efile?start=true&caseNumber=2025CV01938",
+      "text": ""
+    },
+    {
+      "type": "efile",
+      "href": "/#/efile?start=true&caseNumber=2025CV01938",
+      "text": ""
+    }
+  ],
+  "json_data": {
+    "raw_json_explorer": "{+case: {...year: \"2025\",type: \"CV\",no: \"01938\",full: \"2025CV01938\"},+dates: {...filing: \"2025-09-02T00:00:00.000Z\",disposition: null},+balance: {...total: 13.84,costs: 13.84,paid: 212,+costBreakdown: [...]},+sentence: {...costs: 225.84,costsSuspended: 0},_id: \"68b73bb21230879fb72f9a3d\",key: 149159,court: \"CPC\",type: \"CV\",caption: \"SOFI BANK NA VS MICHAEL BLYTHE\",sealed: false,+participants: [...+ {...type: \"P\",+attorneys: [...+ {...+name: {...first: \"TERRI\",middle: \"PAULA\",last: \"GRUCA\",firm: \"SHERMETA LAW GROUP PC\"},+address: {...line1: \"P O BOX 5016\",line2: null,city: \"ROCHESTER\",state: \"MI\",zip: \"48308\"},+phone: {...+other: [...],work: \"248-519-1700\",fax: null},_id: \"55a8fbeb6f6bb1243b6136bf\",created: \"2015-07-17T12:58:19.962Z\",updated: \"2025-09-18T04:03:59.003Z\",supremeCourtNo: \"0084810\",email: \"OHLIT@SHERMETA.COM\",__v: 0,$$hashKey: \"object:4182\"},+ {...+name: {...first: \"KIMBERLY\",middle: \"A.\",last: \"KLEMENOK\",firm: \"SHERMETA LAW GROUP PLLC\"},+address: {...line1: \"P O BOX 5016\",line2: null,city: \"ROCHESTER\",state: \"MI\",zip: \"48308\"},+phone: {...+other: [...],work: \"800-451-7992\",fax: null},_id: \"55a928a4ffe788e03ac46be6\",created: \"2015-07-17T16:09:08.754Z\",updated: \"2025-09-18T14:37:34.720Z\",supremeCourtNo: \"0069046\",email: null,__v: 0,$$hashKey: \"object:4183\"},+ {...+name: {...first: \"TRICIA\",middle: \"N\",last: \"MCKINNON\",firm: \"SLG ACQUISITION PLLC\"},+address: {...line1: \"PO BOX 5016\",city: \"ROCHESTER HILLS\",state: \"MI\",zip: \"48308\"},+phone: {...+other: [...],work: \"248-519-1700\",fax: \"248-519-1701\"},_id: \"55ae4e813c1a32e63acebd16\",created: \"2015-07-21T13:52:01.762Z\",updated: \"2025-09-18T13:26:04.463Z\",supremeCourtNo: \"0083441\",email: null,__v: 0,$$hashKey: \"object:4184\"},+ {...+name: {...first: \"MELINDA\",middle: \"B\",last: \"OVIATT\",firm: \"SHERMETA LAW GROUP PC\"},+address: {...line1: \"P O BOX 5016\",line2: null,city: \"ROCHESTER\",state: \"MI\",zip: \"48308\"},+phone: {...+other: [...],work: \"248-519-1700\",fax: null},_id: \"666c4c1d62c2163f5d13fca7\",supremeCourtNo: \"0070631\",email: \"OHLIT@SHERMETA.COM\",updated: \"2025-09-18T04:03:59.010Z\",created: \"2024-06-14T13:56:45.177Z\",__v: 0,$$hashKey: \"object:4185\"}],+address: {...line1: \"2750 E COTTONWOOD PKWY  STE 300\",line2: null,city: \"COTTONWOOD HEIGHTS\",state: \"UT\",zip: \"84121\"},+name: {...first: null,middle: null,last: \"SOFI BANK NA\",suffix: null,full: \"SOFI BANK NA\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:4194\"},+ {...type: \"D\",+attorneys: [...],+address: {...line1: \"2917 LONG AVENUE NE\",line2: null,city: \"CANTON\",state: \"OH\",zip: \"44705\"},+name: {...first: \"MICHAEL\",middle: null,last: \"BLYTHE\",suffix: null,full: \"BLYTHE, MICHAEL\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:4195\"}],+dockets: [...+ {...key: 4315477,date: \"2025-09-02T00:00:00.000Z\",seq: 1,code: \"CASH\",text: \"DEPOSIT RECEIVED FROM SHERMETA KILPATRICK & ASSOCIATES PLLC RECEIPT NO. CV511339 IN THE AMOUNT OF $323.00\",_id: \"68cb84027a606c0d287480cd\",image: false},+ {...key: 4315499,date: \"2025-09-02T00:00:00.000Z\",seq: 2,code: \"5305\",text: \"COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO MICHAEL BLYTHE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241849 (###447052025CV01938000!!!);\",_id: \"68cb84027a606c0d287480ce\",image: true},+ {...key: 4315500,date: \"2025-09-02T00:00:00.000Z\",seq: 3,code: \"9999\",text: \"DESIGNATION FORM FILED\",_id: \"68cb84027a606c0d287480cf\",image: true},+ {...key: 4319060,date: \"2025-09-16T09:14:13.000Z\",seq: 4,code: \"6310C\",text: \"SERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO MICHAEL  BLYTHE  2917 LONG AVENUE NE  CANTON OH 44705 ON 09-08-2025\",_id: \"68cb84027a606c0d287480d0\",image: true}],+hearings: [...],+costs: [...+ {...key: 4667802,description: \"POSTAGE\",amount: 10.84,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d1\"},+ {...key: 4666873,description: \"CLERK\",amount: 25,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d2\"},+ {...key: 4666874,description: \"DATA COST\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d3\"},+ {...key: 4666875,description: \"H.B. 171 (LEGAL AID)\",amount: 25.74,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d4\"},+ {...key: 4666876,description: \"H.B. 171 (CLERK)\",amount: 0.26,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d5\"},+ {...key: 4666877,description: \"CLERK DATA COSTS\",amount: 20,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d6\"},+ {...key: 4666878,description: \"COURT RESOLUTION FEE\",amount: 60,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d7\"},+ {...key: 4666879,description: \"COMPLAINT - COURT\",amount: 65,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d8\"},+ {...key: 4666880,description: \"SECURITY\",amount: 10,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d9\"},+ {...key: 4667013,description: \"ISSUING\",amount: 3,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480da\"}],+receipts: [...+ {...amount: 323,date: \"2025-09-02T00:00:00.000Z\",receiptNo: \"CV511339\",+detail: [...],_id: \"68cb84027a606c0d287480db\"}],+charges: [...],+parentCases: [...],+childCases: [...],scCode: \"H\",judge: \"5787b4e37f31c601a03923a9\",updated: \"2025-09-18T04:01:06.968Z\",created: \"2025-09-02T18:47:14.731Z\",__v: 0,restangularEtag: \"W/\"13c1-yFVtu6aIbgOYBtdnDmZzHO/mGH4\"\",route: \"case\",reqParams: null,restangularized: true,fromServer: true,+parentResource: {...route: \"court\",parentResource: null,_id: \"CPC\"},restangularCollection: false}",
+    "case_number_from_json": "2025CV01938",
+    "filing_date": "2025-09-02T00:00:00.000Z",
+    "numeric_values": [
+      "2025",
+      "01938",
+      "48308",
+      "0084810",
+      "48308",
+      "0069046",
+      "48308",
+      "0083441",
+      "48308",
+      "0070631",
+      "84121",
+      "44705",
+      "5305",
+      "9999"
+    ]
+  },
+  "raw_text_content": [
+    "Briefcase",
+    "Complaints / Booking",
+    "Judges",
+    "Service Monitor",
+    "Case Information",
+    "Assigned to Judge Hartnett in Stark County Common Pleas Court",
+    "Filed by",
+    "Filed by",
+    "This case is sealed.",
+    "Case Type",
+    "Filed On",
+    "Case Status",
+    "Open Case",
+    "Balance",
+    "Lower Court Case Info",
+    "Case #",
+    "Assigned to Judge",
+    "Panel Judges",
+    "Attorney",
+    "Plaintiff",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Defendant",
+    "Case Status",
+    "Open Case",
+    "Attorney",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Balance",
+    "DEFENDANT IS IN STARK COUNTY JAIL",
+    "Case Financials",
+    "COURT RESOLUTION FEE",
+    "COMPLAINT - COURT",
+    "COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO MICHAEL BLYTHE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241849 (###447052025CV01938000!!!);",
+    "DESIGNATION FORM FILED",
+    "SERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO MICHAEL  BLYTHE  2917 LONG AVENUE NE  CANTON OH 44705 ON 09-08-2025",
+    "{+case: {...year: \"2025\",type: \"CV\",no: \"01938\",full: \"2025CV01938\"},+dates: {...filing: \"2025-09-02T00:00:00.000Z\",disposition: null},+balance: {...total: 13.84,costs: 13.84,paid: 212,+costBreakdown: [...]},+sentence: {...costs: 225.84,costsSuspended: 0},_id: \"68b73bb21230879fb72f9a3d\",key: 149159,court: \"CPC\",type: \"CV\",caption: \"SOFI BANK NA VS MICHAEL BLYTHE\",sealed: false,+participants: [...+ {...type: \"P\",+attorneys: [...+ {...+name: {...first: \"TERRI\",middle: \"PAULA\",last: \"GRUCA\",firm: \"SHERMETA LAW GROUP PC\"},+address: {...line1: \"P O BOX 5016\",line2: null,city: \"ROCHESTER\",state: \"MI\",zip: \"48308\"},+phone: {...+other: [...],work: \"248-519-1700\",fax: null},_id: \"55a8fbeb6f6bb1243b6136bf\",created: \"2015-07-17T12:58:19.962Z\",updated: \"2025-09-18T04:03:59.003Z\",supremeCourtNo: \"0084810\",email: \"OHLIT@SHERMETA.COM\",__v: 0,$$hashKey: \"object:4182\"},+ {...+name: {...first: \"KIMBERLY\",middle: \"A.\",last: \"KLEMENOK\",firm: \"SHERMETA LAW GROUP PLLC\"},+address: {...line1: \"P O BOX 5016\",line2: null,city: \"ROCHESTER\",state: \"MI\",zip: \"48308\"},+phone: {...+other: [...],work: \"800-451-7992\",fax: null},_id: \"55a928a4ffe788e03ac46be6\",created: \"2015-07-17T16:09:08.754Z\",updated: \"2025-09-18T14:37:34.720Z\",supremeCourtNo: \"0069046\",email: null,__v: 0,$$hashKey: \"object:4183\"},+ {...+name: {...first: \"TRICIA\",middle: \"N\",last: \"MCKINNON\",firm: \"SLG ACQUISITION PLLC\"},+address: {...line1: \"PO BOX 5016\",city: \"ROCHESTER HILLS\",state: \"MI\",zip: \"48308\"},+phone: {...+other: [...],work: \"248-519-1700\",fax: \"248-519-1701\"},_id: \"55ae4e813c1a32e63acebd16\",created: \"2015-07-21T13:52:01.762Z\",updated: \"2025-09-18T13:26:04.463Z\",supremeCourtNo: \"0083441\",email: null,__v: 0,$$hashKey: \"object:4184\"},+ {...+name: {...first: \"MELINDA\",middle: \"B\",last: \"OVIATT\",firm: \"SHERMETA LAW GROUP PC\"},+address: {...line1: \"P O BOX 5016\",line2: null,city: \"ROCHESTER\",state: \"MI\",zip: \"48308\"},+phone: {...+other: [...],work: \"248-519-1700\",fax: null},_id: \"666c4c1d62c2163f5d13fca7\",supremeCourtNo: \"0070631\",email: \"OHLIT@SHERMETA.COM\",updated: \"2025-09-18T04:03:59.010Z\",created: \"2024-06-14T13:56:45.177Z\",__v: 0,$$hashKey: \"object:4185\"}],+address: {...line1: \"2750 E COTTONWOOD PKWY  STE 300\",line2: null,city: \"COTTONWOOD HEIGHTS\",state: \"UT\",zip: \"84121\"},+name: {...first: null,middle: null,last: \"SOFI BANK NA\",suffix: null,full: \"SOFI BANK NA\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:4194\"},+ {...type: \"D\",+attorneys: [...],+address: {...line1: \"2917 LONG AVENUE NE\",line2: null,city: \"CANTON\",state: \"OH\",zip: \"44705\"},+name: {...first: \"MICHAEL\",middle: null,last: \"BLYTHE\",suffix: null,full: \"BLYTHE, MICHAEL\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:4195\"}],+dockets: [...+ {...key: 4315477,date: \"2025-09-02T00:00:00.000Z\",seq: 1,code: \"CASH\",text: \"DEPOSIT RECEIVED FROM SHERMETA KILPATRICK & ASSOCIATES PLLC RECEIPT NO. CV511339 IN THE AMOUNT OF $323.00\",_id: \"68cb84027a606c0d287480cd\",image: false},+ {...key: 4315499,date: \"2025-09-02T00:00:00.000Z\",seq: 2,code: \"5305\",text: \"COMPLAINT FILED SUMMONS AND COPIES OF COMPLAINT SENT TO MICHAEL BLYTHE BY CERTIFIED MAIL USPS Tracking Number: 9414814903680975241849 (###447052025CV01938000!!!);\",_id: \"68cb84027a606c0d287480ce\",image: true},+ {...key: 4315500,date: \"2025-09-02T00:00:00.000Z\",seq: 3,code: \"9999\",text: \"DESIGNATION FORM FILED\",_id: \"68cb84027a606c0d287480cf\",image: true},+ {...key: 4319060,date: \"2025-09-16T09:14:13.000Z\",seq: 4,code: \"6310C\",text: \"SERVICE COMPLETE FOR SERVICE ISSUED 09-02-2025 CERTIFIED MAIL TO MICHAEL  BLYTHE  2917 LONG AVENUE NE  CANTON OH 44705 ON 09-08-2025\",_id: \"68cb84027a606c0d287480d0\",image: true}],+hearings: [...],+costs: [...+ {...key: 4667802,description: \"POSTAGE\",amount: 10.84,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d1\"},+ {...key: 4666873,description: \"CLERK\",amount: 25,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d2\"},+ {...key: 4666874,description: \"DATA COST\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d3\"},+ {...key: 4666875,description: \"H.B. 171 (LEGAL AID)\",amount: 25.74,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d4\"},+ {...key: 4666876,description: \"H.B. 171 (CLERK)\",amount: 0.26,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d5\"},+ {...key: 4666877,description: \"CLERK DATA COSTS\",amount: 20,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d6\"},+ {...key: 4666878,description: \"COURT RESOLUTION FEE\",amount: 60,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d7\"},+ {...key: 4666879,description: \"COMPLAINT - COURT\",amount: 65,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d8\"},+ {...key: 4666880,description: \"SECURITY\",amount: 10,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480d9\"},+ {...key: 4667013,description: \"ISSUING\",amount: 3,date: \"2025-09-02T00:00:00.000Z\",_id: \"68cb84027a606c0d287480da\"}],+receipts: [...+ {...amount: 323,date: \"2025-09-02T00:00:00.000Z\",receiptNo: \"CV511339\",+detail: [...],_id: \"68cb84027a606c0d287480db\"}],+charges: [...],+parentCases: [...],+childCases: [...],scCode: \"H\",judge: \"5787b4e37f31c601a03923a9\",updated: \"2025-09-18T04:01:06.968Z\",created: \"2025-09-02T18:47:14.731Z\",__v: 0,restangularEtag: \"W/\"13c1-yFVtu6aIbgOYBtdnDmZzHO/mGH4\"\",route: \"case\",reqParams: null,restangularized: true,fromServer: true,+parentResource: {...route: \"court\",parentResource: null,_id: \"CPC\"},restangularCollection: false}"
+  ],
+  "meta_information": {
+    "page_title": "",
+    "meta_tags": {
+      "description": "Stark County CJIS",
+      "author": "Stark County",
+      "HandheldFriendly": "True",
+      "MobileOptimized": "320",
+      "viewport": "width=device-width, initial-scale=1"
+    }
+  }
+}

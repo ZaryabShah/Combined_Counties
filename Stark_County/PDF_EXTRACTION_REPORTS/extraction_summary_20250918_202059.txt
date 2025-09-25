@@ -1,0 +1,288 @@
+CUYAHOGA COUNTY PDF RAW DATA EXTRACTION REPORT
+============================================================
+Generated: 2025-09-18 20:20:59
+Total PDFs processed: 34
+Successful extractions: 34
+Failed extractions: 0
+Success rate: 100.0%
+
+EXTRACTION METHOD SUCCESS RATES:
+----------------------------------------
+  PYPDF2: 8/34 (23.5%)
+  PDFPLUMBER: 8/34 (23.5%)
+  OCR: 26/34 (76.5%)
+
+FILE DETAILS:
+----------------------------------------
+📄 2025CV01932_document_row3.pdf
+   Size: 486418 bytes
+   Pages: 14
+   Characters extracted: 45897
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01932_document_row3_20250918_201519
+
+📄 2025CV01932_document_row4.pdf
+   Size: 36268 bytes
+   Pages: 1
+   Characters extracted: 3917
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01932_document_row4_20250918_201520
+
+📄 2025CV01932_document_row6.pdf
+   Size: 14987 bytes
+   Pages: 1
+   Characters extracted: 3773
+   Best method: pypdf2
+   Success: ✅
+   Output: 2025CV01932_document_row6_20250918_201520
+
+📄 2025CV01932_document_row7.pdf
+   Size: 15607 bytes
+   Pages: 1
+   Characters extracted: 3781
+   Best method: pypdf2
+   Success: ✅
+   Output: 2025CV01932_document_row7_20250918_201520
+
+📄 2025CV01932_document_row8.pdf
+   Size: 15707 bytes
+   Pages: 1
+   Characters extracted: 3781
+   Best method: pypdf2
+   Success: ✅
+   Output: 2025CV01932_document_row8_20250918_201520
+
+📄 2025CV01933_document_row1.pdf
+   Size: 697950 bytes
+   Pages: 21
+   Characters extracted: 61773
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01933_document_row1_20250918_201537
+
+📄 2025CV01933_document_row2.pdf
+   Size: 44011 bytes
+   Pages: 2
+   Characters extracted: 4414
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01933_document_row2_20250918_201538
+
+📄 2025CV01934_document_row1.pdf
+   Size: 3394221 bytes
+   Pages: 102
+   Characters extracted: 347036
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01934_document_row1_20250918_201708
+
+📄 2025CV01934_document_row6.pdf
+   Size: 82283 bytes
+   Pages: 2
+   Characters extracted: 6812
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01934_document_row6_20250918_201710
+
+📄 2025CV01935_document_row2.pdf
+   Size: 233559 bytes
+   Pages: 6
+   Characters extracted: 19653
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01935_document_row2_20250918_201716
+
+📄 2025CV01935_document_row3.pdf
+   Size: 43057 bytes
+   Pages: 1
+   Characters extracted: 3801
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01935_document_row3_20250918_201717
+
+📄 2025CV01936_document_row2.pdf
+   Size: 1039840 bytes
+   Pages: 15
+   Characters extracted: 91260
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01936_document_row2_20250918_201739
+
+📄 2025CV01936_document_row3.pdf
+   Size: 43151 bytes
+   Pages: 2
+   Characters extracted: 3912
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01936_document_row3_20250918_201740
+
+📄 2025CV01937_document_row10.pdf
+   Size: 48720 bytes
+   Pages: 2
+   Characters extracted: 3871
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01937_document_row10_20250918_201741
+
+📄 2025CV01937_document_row2.pdf
+   Size: 1330784 bytes
+   Pages: 37
+   Characters extracted: 129696
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01937_document_row2_20250918_201814
+
+📄 2025CV01937_document_row3.pdf
+   Size: 39539 bytes
+   Pages: 1
+   Characters extracted: 3667
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01937_document_row3_20250918_201815
+
+📄 2025CV01937_document_row4.pdf
+   Size: 59235 bytes
+   Pages: 2
+   Characters extracted: 4832
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01937_document_row4_20250918_201816
+
+📄 2025CV01937_document_row5.pdf
+   Size: 112967 bytes
+   Pages: 4
+   Characters extracted: 8827
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01937_document_row5_20250918_201819
+
+📄 2025CV01937_document_row7.pdf
+   Size: 113799 bytes
+   Pages: 4
+   Characters extracted: 9067
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01937_document_row7_20250918_201822
+
+📄 2025CV01937_document_row9.pdf
+   Size: 62288 bytes
+   Pages: 2
+   Characters extracted: 5882
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01937_document_row9_20250918_201824
+
+📄 2025CV01938_document_row2.pdf
+   Size: 1893032 bytes
+   Pages: 19
+   Characters extracted: 140106
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01938_document_row2_20250918_201854
+
+📄 2025CV01938_document_row3.pdf
+   Size: 46553 bytes
+   Pages: 1
+   Characters extracted: 3883
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01938_document_row3_20250918_201855
+
+📄 2025CV01938_document_row4.pdf
+   Size: 15960 bytes
+   Pages: 1
+   Characters extracted: 3769
+   Best method: pypdf2
+   Success: ✅
+   Output: 2025CV01938_document_row4_20250918_201855
+
+📄 2025CV01939_document_row2.pdf
+   Size: 1075626 bytes
+   Pages: 20
+   Characters extracted: 107718
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01939_document_row2_20250918_201920
+
+📄 2025CV01939_document_row3.pdf
+   Size: 38756 bytes
+   Pages: 1
+   Characters extracted: 3877
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01939_document_row3_20250918_201921
+
+📄 2025CV01939_document_row4.pdf
+   Size: 14980 bytes
+   Pages: 1
+   Characters extracted: 3781
+   Best method: pypdf2
+   Success: ✅
+   Output: 2025CV01939_document_row4_20250918_201921
+
+📄 2025CV01940_document_row2.pdf
+   Size: 635812 bytes
+   Pages: 14
+   Characters extracted: 72033
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01940_document_row2_20250918_201936
+
+📄 2025CV01940_document_row3.pdf
+   Size: 36485 bytes
+   Pages: 1
+   Characters extracted: 3885
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01940_document_row3_20250918_201937
+
+📄 2025CV01940_document_row4.pdf
+   Size: 14080 bytes
+   Pages: 1
+   Characters extracted: 3785
+   Best method: pypdf2
+   Success: ✅
+   Output: 2025CV01940_document_row4_20250918_201937
+
+📄 2025CV01941_document_row2.pdf
+   Size: 794383 bytes
+   Pages: 11
+   Characters extracted: 98271
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01941_document_row2_20250918_201957
+
+📄 2025CV01941_document_row3.pdf
+   Size: 45461 bytes
+   Pages: 2
+   Characters extracted: 4564
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01941_document_row3_20250918_201959
+
+📄 2025CV01942_document_row1.pdf
+   Size: 2740537 bytes
+   Pages: 51
+   Characters extracted: 231590
+   Best method: ocr
+   Success: ✅
+   Output: 2025CV01942_document_row1_20250918_202059
+
+📄 2025CV01942_document_row2.pdf
+   Size: 14930 bytes
+   Pages: 1
+   Characters extracted: 3769
+   Best method: pypdf2
+   Success: ✅
+   Output: 2025CV01942_document_row2_20250918_202059
+
+📄 2025CV01942_document_row3.pdf
+   Size: 19099 bytes
+   Pages: 1
+   Characters extracted: 3761
+   Best method: pypdf2
+   Success: ✅
+   Output: 2025CV01942_document_row3_20250918_202059
+

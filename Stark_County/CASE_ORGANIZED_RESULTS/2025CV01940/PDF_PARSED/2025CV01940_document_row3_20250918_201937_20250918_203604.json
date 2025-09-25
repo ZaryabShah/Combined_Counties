@@ -1,0 +1,41 @@
+{
+  "case_number": "90250V01940",
+  "filing_date": null,
+  "case_type": "DEBT_COLLECTION",
+  "court": "STARK COUNTY COMMON PLEAS COURT",
+  "county": "CUYAHOGA",
+  "plaintiff": "AMERICAN EXPRESS NATIONAL BANK",
+  "primary_defendant": "Christopher King",
+  "all_defendants": [
+    "Christopher King"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Eden R. Si",
+      "bar_number": "0074919",
+      "email": null,
+      "phone": "(614) 898-5200",
+      "office": "Levy & Associates, LLC",
+      "address": "P.O. Box 182423\nColumbus, OH 43218-242"
+    }
+  ],
+  "document_type": "CIVIL DESIGNATION FORM",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:36:04.295707",
+  "folder_name": "2025CV01940_document_row3_20250918_201937",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01940_document_row3_20250918_201937\\2025CV01940_document_row3_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": null,
+    "sheriff_sale": null,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": "Credit Card Case"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

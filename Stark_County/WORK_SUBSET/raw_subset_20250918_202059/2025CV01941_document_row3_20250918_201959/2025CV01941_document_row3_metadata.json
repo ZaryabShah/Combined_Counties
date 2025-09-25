@@ -1,0 +1,43 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01941\\2025CV01941_document_row3.pdf",
+  "pdf_filename": "2025CV01941_document_row3.pdf",
+  "file_size": 45461,
+  "extraction_timestamp": "2025-09-18T20:19:57.733318",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 2,
+  "total_characters": 4564,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n",
+        "--- PAGE 2 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n",
+        "--- PAGE 2 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "os ch Yay 2 F\n‘ CLEBL!L. TO,\nSraga Ce DAR\n| * COUCURTs\nleg 5) * OHIO\n| STARK COUNTY COMMON PLEAS COURT Lp .2\nCIVIL DESIGNATION FORM Py 2:\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTIRETY. . 96\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALL\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING.\nCASE NUMBER 2025C0V01941\nCAPITAL ONE, N.A., SUCCESSOR BY MERGER TO DISCOVER BANK\nPLAINTIFF\n~s- | Farmer |\nCONG CLE\nDEFENDANT\nHas this case been previously filed and dismissed? Yes _X__No. If yes, list case no. and\njudge..\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES: PLACE (X) INONE CATEGORY ONLY\n{} A. Professional Tort {} E. Foreclosure\n{} Medical Malpractice\n{} Dental Malpractice\n{} Optometric Malpractice {} F. Administrative Appeal\n{} Chiropractic Malpractice\n{} Legal Malpractice {} G. Complex Litigation Classification Requested\n{} Other Malpractice\n{} B. Product Liability\n{X} H. Other Civil\n{} C. Other Tort {} Contract Case\n{} Personal Injury {} Miscellaneous Civil\n{} Personal Injury- Auto {} Real Property\n' {} Miscellaneous {} Consumer Sales Practices Act\n{X} Credit Card Case\n{} D. Workers Compensation\nBrief Factual Summary:\nDefendant applied for and received a CREDIT CARD from DISCOVER BANK.\nDefendant defaulted when he/she failed to make the required payments.\nDescription of damages including all special damages to date:\nWherefore, the Plaintiff prays for judgment against the Defendant in the amount of $16,175.75 together with interest\nfrom Date of Judgment at the rate of 8.00% per annum and court costs.\nDo you think this case should be referred to the Court Mediation Program at this time? ___Yes_X_No\nReasons:\n\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes_X_No\nALEXANDER WEINBERG, 0090421\nAttorney of Record\nSignature\nWeltman, Weinberg & Reis Co., L.P.A.\n5990 WEST CREEK ROAD — SUITE 200\nINDEPENDENCE, OHIO 44131\nPhone: 216-739-5100\nCONSUMER INQUIRIES: 800-334-0257\nFax: 216-739-5072\nEMAIL: BROATTY@WELTMAN.COM\nWWR# 041815897\n'\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\nos ch Yay 2 F\n‘ CLEBL!L. TO,\nSraga Ce DAR\n| * COUCURTs\nleg 5) * OHIO\n| STARK COUNTY COMMON PLEAS COURT Lp .2\nCIVIL DESIGNATION FORM Py 2:\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTIRETY. . 96\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALL\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING.\nCASE NUMBER 2025C0V01941\nCAPITAL ONE, N.A., SUCCESSOR BY MERGER TO DISCOVER BANK\nPLAINTIFF\n~s- | Farmer |\nCONG CLE\nDEFENDANT\nHas this case been previously filed and dismissed? Yes _X__No. If yes, list case no. and\njudge..\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES: PLACE (X) INONE CATEGORY ONLY\n{} A. Professional Tort {} E. Foreclosure\n{} Medical Malpractice\n{} Dental Malpractice\n{} Optometric Malpractice {} F. Administrative Appeal\n{} Chiropractic Malpractice\n{} Legal Malpractice {} G. Complex Litigation Classification Requested\n{} Other Malpractice\n{} B. Product Liability\n{X} H. Other Civil\n{} C. Other Tort {} Contract Case\n{} Personal Injury {} Miscellaneous Civil\n{} Personal Injury- Auto {} Real Property\n' {} Miscellaneous {} Consumer Sales Practices Act\n{X} Credit Card Case\n{} D. Workers Compensation\nBrief Factual Summary:\nDefendant applied for and received a CREDIT CARD from DISCOVER BANK.\nDefendant defaulted when he/she failed to make the required payments.\nDescription of damages including all special damages to date:\nWherefore, the Plaintiff prays for judgment against the Defendant in the amount of $16,175.75 together with interest\nfrom Date of Judgment at the rate of 8.00% per annum and court costs.\nDo you think this case should be referred to the Court Mediation Program at this time? ___Yes_X_No\nReasons:\n",
+        "--- PAGE 2 (OCR) ---\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes_X_No\nALEXANDER WEINBERG, 0090421\nAttorney of Record\nSignature\nWeltman, Weinberg & Reis Co., L.P.A.\n5990 WEST CREEK ROAD — SUITE 200\nINDEPENDENCE, OHIO 44131\nPhone: 216-739-5100\nCONSUMER INQUIRIES: 800-334-0257\nFax: 216-739-5072\nEMAIL: BROATTY@WELTMAN.COM\nWWR# 041815897\n'\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[4564 characters - see 2025CV01941_document_row3_raw_text.txt]",
+  "best_extraction": "ocr"
+}

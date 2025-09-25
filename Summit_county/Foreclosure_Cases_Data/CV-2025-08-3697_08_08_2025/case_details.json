@@ -1,0 +1,65 @@
+{
+  "basic_info": {
+    "case_caption": "CROWN ASSET MANAGEMENT, LLC VS KELLY ARGYRIOU",
+    "case_number": "CV-2025-08-3697",
+    "file_date": "08/08/2025",
+    "case_type": "MONEY DUE",
+    "judge": "ALISON E. MCCARTY"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "08/20/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served KELLY ARGYRIOU",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "CROWN ASSET MANAGEMENT, LLC",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail ARGYRIOU, KELLY",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000030D2",
+      "document_id": "vola00000046000030D2",
+      "raw_document_id": "vola00000046        000030D2"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "SARVER, EDEN",
+      "description": "CIVIL COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000026F7",
+      "document_id": "vola00000046000026F7",
+      "raw_document_id": "vola00000046        000026F7"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "SARVER, EDEN",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000026F8",
+      "document_id": "vola00000046000026F8",
+      "raw_document_id": "vola00000046        000026F8"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "SARVER, EDEN",
+      "description": "CASE DESIGNATION",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000026F9",
+      "document_id": "vola00000046000026F9",
+      "raw_document_id": "vola00000046        000026F9"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T01:12:58.506976",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3697&Suffix=&Type=",
+    "total_docket_entries": 5
+  }
+}

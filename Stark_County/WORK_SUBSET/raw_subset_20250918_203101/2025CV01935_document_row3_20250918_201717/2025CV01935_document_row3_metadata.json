@@ -1,0 +1,40 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01935\\2025CV01935_document_row3.pdf",
+  "pdf_filename": "2025CV01935_document_row3.pdf",
+  "file_size": 43057,
+  "extraction_timestamp": "2025-09-18T20:17:16.507244",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber",
+    "OCR"
+  ],
+  "page_count": 1,
+  "total_characters": 3801,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n"
+      ],
+      "success": false
+    },
+    "pdfplumber": {
+      "text": "\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\n"
+      ],
+      "success": false
+    },
+    "ocr": {
+      "text": "OV RS hg ~\n\"COUT\nSTARK COUNTY COMMON PLEAS COURT Les 5 Ob\nCIVIL DESIGNATION FORM SEp i)\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTIRETY:\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALL 7 [2 0:\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. S\nCASE NUMBER 625CV01935\nPLAINTIFF\nLeast Convultant! Corporation Haupt\n-Vs-\nGruttec Wow LC , tka.\nDEFENDANT\nHas this case been previously filed and dismissed? Yes _/ No. If yes, list case no. and\njudge —\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES: PLACE (X) IN ONE CATEGORY ONLY\n{} A. Professional Tort {} E. Foreclosure\n{} Medical Malpractice\n{ } Dental Malpractice\n{} Optometric Malpractice {} F. Administrative Appeal\n{ }Chiropractic Malpractice\n: { } Legal Malpractice { } G. Complex Litigation Classification Requested\n{} Other Malpractice\n{} B. Product Liability\n{ Va. Other Civil\n{} C. Other Tort (f Contract Case\n{} Personal Injury { } Miscellancous Civil\n{ } Personal Injury- Auto {} Real Property\n{ } Miscellaneous . { } Consumer Sales Practices Act\n{} Credit Card Case\n{} D. Workers Compensation\nBrief Factual Summary: iy y Q\nDescription of “Git including all special damages to date:\nYOHS Mey SE; tly fee top nla\nDo you think this case should be referred to the Court Mediation Program at this time? __ Yes _LNo\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes LO No\nSander Len LLC Mil C. Sander\nFirm Name (Print or Type) Attorney oj ‘ord (Print or Type)\n1020 Dennitor Ave, Ste. 203 : “a\nAddress Qlumbue 0H 43201 Signature 4\n~ Lb) FBS - 2525 27215 9 2\nTelephone Attorney Registration Number,\n: * REV. 9/09 ‘ \\ oe\n\n",
+      "page_texts": [
+        "--- PAGE 1 (OCR) ---\nOV RS hg ~\n\"COUT\nSTARK COUNTY COMMON PLEAS COURT Les 5 Ob\nCIVIL DESIGNATION FORM SEp i)\nPURSUANT TO LOCAL RULE 9.02, THIS FORM MUST BE FILLED OUT IN ITS ENTIRETY:\nIF THIS FORM IS NOT FILLED OUT IN ITS ENTIRETY, THE COMPLAINT AND ALL 7 [2 0:\nOTHER DOCUMENTS WILL BE RETURNED BY THE CLERK WITHOUT FILING. S\nCASE NUMBER 625CV01935\nPLAINTIFF\nLeast Convultant! Corporation Haupt\n-Vs-\nGruttec Wow LC , tka.\nDEFENDANT\nHas this case been previously filed and dismissed? Yes _/ No. If yes, list case no. and\njudge —\nList all related pending case(s) including case number and judge.\nCIVIL CATEGORIES: PLACE (X) IN ONE CATEGORY ONLY\n{} A. Professional Tort {} E. Foreclosure\n{} Medical Malpractice\n{ } Dental Malpractice\n{} Optometric Malpractice {} F. Administrative Appeal\n{ }Chiropractic Malpractice\n: { } Legal Malpractice { } G. Complex Litigation Classification Requested\n{} Other Malpractice\n{} B. Product Liability\n{ Va. Other Civil\n{} C. Other Tort (f Contract Case\n{} Personal Injury { } Miscellancous Civil\n{ } Personal Injury- Auto {} Real Property\n{ } Miscellaneous . { } Consumer Sales Practices Act\n{} Credit Card Case\n{} D. Workers Compensation\nBrief Factual Summary: iy y Q\nDescription of “Git including all special damages to date:\nYOHS Mey SE; tly fee top nla\nDo you think this case should be referred to the Court Mediation Program at this time? __ Yes _LNo\nReasons:\nIs this case based on a violation of the Ohio Mortgage Broker Act (ORC 1322)? Yes LO No\nSander Len LLC Mil C. Sander\nFirm Name (Print or Type) Attorney oj ‘ord (Print or Type)\n1020 Dennitor Ave, Ste. 203 : “a\nAddress Qlumbue 0H 43201 Signature 4\n~ Lb) FBS - 2525 27215 9 2\nTelephone Attorney Registration Number,\n: * REV. 9/09 ‘ \\ oe\n"
+      ],
+      "success": true
+    }
+  },
+  "combined_text": "[3801 characters - see 2025CV01935_document_row3_raw_text.txt]",
+  "best_extraction": "ocr"
+}

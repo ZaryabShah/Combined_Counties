@@ -1,0 +1,65 @@
+{
+  "case_number": "2025CV01934",
+  "filing_date": null,
+  "case_type": "OTHER",
+  "court": "Stark County Court of Common Pleas",
+  "county": "CUYAHOGA",
+  "plaintiff": "TRIDENT RESTORATION LLC",
+  "primary_defendant": "GREGORY A. DONAHUE",
+  "all_defendants": [
+    "GREGORY A. DONAHUE"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "J. Alex Quay",
+      "bar_number": null,
+      "email": "aquay@bdblaw.com",
+      "phone": null,
+      "office": null,
+      "address": null
+    },
+    {
+      "name": "Richard Arnold",
+      "bar_number": null,
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    },
+    {
+      "name": "Shawn Wilson",
+      "bar_number": null,
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    },
+    {
+      "name": "Ann Wehener",
+      "bar_number": null,
+      "email": "awehener@aghattorneys.com",
+      "phone": null,
+      "office": null,
+      "address": null
+    }
+  ],
+  "document_type": "ASSIGNMENT NOTICE",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:32:59.672385",
+  "folder_name": "2025CV01934_document_row6_20250918_201710",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01934_document_row6_20250918_201710\\2025CV01934_document_row6_ocr.txt",
+  "additional_info": {
+    "notes": "Telephonic Case Management Conference scheduled for September 30, 2025 at 9:30 a.m. before Magistrate Stephan P. Babik.  Civ.R. 26(F) discovery planning meeting required. Initial disclosures to be completed prior to the conference.  Plaintiff's counsel to initiate the call to Magistrate Babik at 330.451.7716.",
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": null
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

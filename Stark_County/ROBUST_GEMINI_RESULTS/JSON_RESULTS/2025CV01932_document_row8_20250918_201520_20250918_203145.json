@@ -1,0 +1,30 @@
+{
+  "case_number": "2025CV01932",
+  "filing_date": null,
+  "case_type": "OTHER",
+  "court": null,
+  "county": "CUYAHOGA",
+  "plaintiff": null,
+  "primary_defendant": null,
+  "all_defendants": [],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [],
+  "document_type": "MAIL_DELIVERY_CONFIRMATION",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:31:45.463084",
+  "folder_name": "2025CV01932_document_row8_20250918_201520",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01932_document_row8_20250918_201520\\2025CV01932_document_row8_pdfplumber.txt",
+  "additional_info": {
+    "notes": "Certified Mail delivery confirmation from Stark County Clerk of Courts Mail Room.  Delivered 09/09/2025 to Massillon, OH 44646.",
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": null
+  },
+  "ai_confidence": "LOW",
+  "processing_notes": []
+}

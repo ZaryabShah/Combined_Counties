@@ -1,0 +1,52 @@
+{
+  "case_number": "CV-2025-08-3711",
+  "filing_date": "2025-08-08",
+  "case_type": "OTHER",
+  "court": "COMMON PLEAS COURT SUMMIT COUNTY, OHIO",
+  "county": "SUMMIT",
+  "plaintiff": "DARREN A. EVANS",
+  "primary_defendant": "METAL DYNE POWERTRAIN COMPONENTS INC",
+  "all_defendants": [
+    "METAL DYNE POWERTRAIN COMPONENTS INC",
+    "STEPHANIE MCCLOUD, ADMINISTRATOR Ohio Bureau of Workers' Compensation"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Benjamin P. Wiborg",
+      "prosecutor_name": null,
+      "office": "NURENBERG, PARIS, HELLER & MCCARTHY CO., L.P.A.",
+      "assistant_name": null,
+      "bar_number": "0084149",
+      "title": "Esq.",
+      "address": "600 Superior Avenue, East, Suite 1200 Cleveland, Ohio 44114-2654",
+      "phone": "(216) 621-2300",
+      "email": "BWiborg@nphm.com"
+    }
+  ],
+  "document_type": "COMPLAINT (Workers' Compensation Appeal)",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T03:19:38.418087",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3711_08_08_2025\\vola00000046000030BE_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "HIGH",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [],
+  "relief_requested": [
+    "permitted to participate in the benefits and compensation provided by the Workers' Compensation laws of the State of Ohio",
+    "granted all costs of this action, including his attorneys' fees",
+    "granted a trial by jury"
+  ],
+  "exhibits": []
+}

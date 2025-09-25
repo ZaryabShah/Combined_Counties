@@ -1,0 +1,109 @@
+{
+  "case_metadata": {
+    "case_id": "3615121",
+    "submission_title": "Ford Motor Credit Company LLC vs Frank A Parkison",
+    "submission_date": "9/13/2025 7:47:07 AM",
+    "submission_category": "OTHER CIVIL",
+    "submission_status": "Received",
+    "download_documents": "3615121_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800684"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.143934",
+    "extraction_completed_at": "2025-09-15T00:13:46.031287",
+    "parsing_completed_at": "2025-09-15T00:26:26.916187",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615121_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615121_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615121_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": "554692-01",
+    "filing_date": null,
+    "case_type": "DEBT_COLLECTION",
+    "court": "Cuyahoga County Common Pleas Court",
+    "county": "CUYAHOGA",
+    "plaintiff": "Ford Motor Credit Company LLC",
+    "primary_defendant": "Frank A. Parkison",
+    "all_defendants": [
+      "Frank A. Parkison"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$16,807.07",
+    "attorneys": [
+      {
+        "name": "Anthony Barr",
+        "bar_number": "0074614",
+        "email": "collections@weinerlaw.com",
+        "phone": "(216) 771-6500",
+        "office": "Keith D. Weiner & Associates Co., LPA"
+      },
+      {
+        "name": "Joshua Blaha",
+        "bar_number": "83122",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Nerissa Harvey",
+        "bar_number": "0098324",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Michael S. Lewis",
+        "bar_number": "0079101",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Suzana Pastor",
+        "bar_number": "0073338",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Paul K. Rode",
+        "bar_number": "0080911",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Keith D. Weiner",
+        "bar_number": "0029000",
+        "email": null,
+        "phone": null,
+        "office": null
+      },
+      {
+        "name": "Michael S. Berkowitz",
+        "bar_number": "0083216",
+        "email": null,
+        "phone": null,
+        "office": null
+      }
+    ],
+    "document_type": "COMPLAINT",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615121_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.816888"
+}

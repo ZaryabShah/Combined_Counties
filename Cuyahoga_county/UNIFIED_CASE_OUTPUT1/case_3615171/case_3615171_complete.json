@@ -1,0 +1,88 @@
+{
+  "case_metadata": {
+    "case_id": "3615171",
+    "submission_title": "ONEMAIN FINANCIAL GROUP, LLC vs SHWAN M SMITH",
+    "submission_date": "9/13/2025 10:31:22 PM",
+    "submission_category": "OTHER CIVIL",
+    "submission_status": "Received",
+    "download_documents": "3615171_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800971"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.211248",
+    "extraction_completed_at": "2025-09-15T00:13:46.101879",
+    "parsing_completed_at": "2025-09-15T00:33:22.473204",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615171_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615171_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615171_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": null,
+    "filing_date": null,
+    "case_type": "DEBT_COLLECTION",
+    "court": "CUYAHOGA COUNTY COMMON PLEAS COURT Civil Division",
+    "county": "CUYAHOGA",
+    "plaintiff": "ONEMAIN FINANCIAL GROUP, LLC",
+    "primary_defendant": "Shwan M Smith",
+    "all_defendants": [
+      "Shwan M Smith"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$1,728.37",
+    "attorneys": [
+      {
+        "name": "Erin Ynderle",
+        "bar_number": "0081407",
+        "email": "legal@levylawfirms.com",
+        "phone": "(614) 898-5200",
+        "office": "Levy & Associates, LLC"
+      },
+      {
+        "name": "Ede Sarver",
+        "bar_number": "0074919",
+        "email": null,
+        "phone": null,
+        "office": "Levy & Associates, LLC"
+      },
+      {
+        "name": "Frank Zamary",
+        "bar_number": "0093443",
+        "email": null,
+        "phone": null,
+        "office": "Levy & Associates, LLC"
+      },
+      {
+        "name": "Hal Burke",
+        "bar_number": "0069015",
+        "email": null,
+        "phone": null,
+        "office": "Levy & Associates, LLC"
+      },
+      {
+        "name": "Robert R. Barnhorn",
+        "bar_number": "0079973",
+        "email": null,
+        "phone": null,
+        "office": "Levy & Associates, LLC"
+      }
+    ],
+    "document_type": "COMPLAINT",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615171_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:46.011365"
+}

@@ -1,0 +1,60 @@
+{
+  "case_metadata": {
+    "case_id": "3614955",
+    "submission_title": "CAPITAL ONE N.A. SUCCESSOR BY MERGER TO DISCOVER B vs OLLIE L. WELLS III",
+    "submission_date": "9/12/2025 4:22:14 PM",
+    "submission_category": "JUDGEMENT LIEN",
+    "submission_status": "Received",
+    "download_documents": "3614955_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800103"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.015172",
+    "extraction_completed_at": "2025-09-15T00:13:45.902727",
+    "parsing_completed_at": "2025-09-15T00:16:54.818729",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3614955_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614955_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614955_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": "CV-25-110621",
+    "filing_date": null,
+    "case_type": "GARNISHMENT",
+    "court": "Cuyahoga County Court of Common Pleas",
+    "county": "CUYAHOGA",
+    "plaintiff": "Capital One N.A.",
+    "primary_defendant": "OLLIE L WELLS III",
+    "all_defendants": [
+      "OLLIE L WELLS III"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$4,730.64",
+    "attorneys": [
+      {
+        "name": "KRIS VELAYUOHAN",
+        "bar_number": "0074606",
+        "email": null,
+        "phone": null,
+        "office": "COLUMBUS, OH 43213"
+      }
+    ],
+    "document_type": "GARNISHMENT_PACKET",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614955_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.466065"
+}

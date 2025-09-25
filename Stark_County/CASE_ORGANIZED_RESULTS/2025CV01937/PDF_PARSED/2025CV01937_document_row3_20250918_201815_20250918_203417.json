@@ -1,0 +1,41 @@
+{
+  "case_number": "9025CV01937",
+  "filing_date": null,
+  "case_type": "FORECLOSURE",
+  "court": "STARK COUNTY COMMON PLEAS COURT",
+  "county": "CUYAHOGA",
+  "plaintiff": "Citizens Bank, NA",
+  "primary_defendant": "The Estate of Eugene P. Steinman",
+  "all_defendants": [
+    "The Estate of Eugene P. Steinman"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "John Belly",
+      "bar_number": "0034567",
+      "email": null,
+      "phone": "419-244-9500",
+      "office": "Goranson, Parker & Bella",
+      "address": "405 Madison Avenue, Suite 2200"
+    }
+  ],
+  "document_type": "CIVIL DESIGNATION FORM",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:34:17.944566",
+  "folder_name": "2025CV01937_document_row3_20250918_201815",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01937_document_row3_20250918_201815\\2025CV01937_document_row3_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": null,
+    "sheriff_sale": null,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": "Default of mortgage payments"
+  },
+  "ai_confidence": "MEDIUM",
+  "processing_notes": []
+}

@@ -1,0 +1,689 @@
+2025-09-20 00:17:28,899 - __main__ - INFO - Loaded 71 cases from checkpoint
+2025-09-20 00:17:28,900 - __main__ - INFO - Loaded pipeline state checkpoint
+2025-09-20 00:17:28,900 - __main__ - INFO - Master Pipeline initialized
+2025-09-20 00:17:28,900 - __main__ - INFO - Base directory: C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county
+2025-09-20 00:17:28,900 - __main__ - INFO - Unified output: C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county\UNIFIED_CASE_OUTPUT1
+2025-09-20 00:17:28,900 - __main__ - INFO - Using proxy: us-pr.oxylabs.io:10001
+2025-09-20 00:17:28,900 - __main__ - INFO - Monitoring interval: 30 minutes
+2025-09-20 00:17:28,902 - __main__ - ERROR - Failed to initialize components: No module named 'cuyahoga_live_parser'
+2025-09-20 00:17:28,903 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county\main.py", line 273, in initialize_components
+    from cuyahoga_live_parser import CuyahogaLiveParser
+ModuleNotFoundError: No module named 'cuyahoga_live_parser'
+
+2025-09-20 00:19:22,037 - __main__ - INFO - Loaded 71 cases from checkpoint
+2025-09-20 00:19:22,038 - __main__ - INFO - Loaded pipeline state checkpoint
+2025-09-20 00:19:22,038 - __main__ - INFO - Master Pipeline initialized
+2025-09-20 00:19:22,038 - __main__ - INFO - Base directory: C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county
+2025-09-20 00:19:22,038 - __main__ - INFO - Unified output: C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county\UNIFIED_CASE_OUTPUT1
+2025-09-20 00:19:22,038 - __main__ - INFO - Using proxy: us-pr.oxylabs.io:10001
+2025-09-20 00:19:22,038 - __main__ - INFO - Monitoring interval: 30 minutes
+2025-09-20 00:19:22,593 - __main__ - INFO - ✅ Live Parser initialized
+2025-09-20 00:19:22,598 - __main__ - INFO - ✅ Downloader initialized
+2025-09-20 00:19:22,615 - pipeline_extractor - INFO - Found 7-Zip at: C:\Program Files\7-Zip\7z.exe
+2025-09-20 00:19:22,615 - pipeline_extractor - INFO - ZIP files directory: C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county\ZIP_FILES1
+2025-09-20 00:19:22,615 - pipeline_extractor - INFO - Extracted data directory: C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county\EXTRACTED_DATA1
+2025-09-20 00:19:22,615 - pipeline_extractor - INFO - 7-Zip path: C:\Program Files\7-Zip\7z.exe
+2025-09-20 00:19:22,616 - __main__ - INFO - ✅ ZIP Extractor initialized
+2025-09-20 00:19:23,161 - pipeline_ai_parser - INFO - 🔑 Setting up API key 1/5: AIzaSyD6Y5...eMio
+2025-09-20 00:19:24,742 - pipeline_ai_parser - INFO - ✅ API key 1 connection successful
+2025-09-20 00:19:24,742 - __main__ - INFO - ✅ AI Parser initialized with 5 API keys
+2025-09-20 00:24:05,972 - __main__ - INFO - Loaded 71 cases from checkpoint
+2025-09-20 00:24:05,973 - __main__ - INFO - Loaded pipeline state checkpoint
+2025-09-20 00:24:05,973 - __main__ - INFO - Master Pipeline initialized
+2025-09-20 00:24:05,973 - __main__ - INFO - Base directory: C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county
+2025-09-20 00:24:05,973 - __main__ - INFO - Unified output: C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county\UNIFIED_CASE_OUTPUT1
+2025-09-20 00:24:05,973 - __main__ - INFO - Using proxy: us-pr.oxylabs.io:10001
+2025-09-20 00:24:05,973 - __main__ - INFO - Monitoring interval: 30 minutes
+2025-09-20 00:24:06,549 - __main__ - INFO - Live Parser initialized
+2025-09-20 00:24:06,549 - __main__ - INFO - Downloader initialized
+2025-09-20 00:24:06,560 - pipeline_extractor - INFO - Found 7-Zip at: C:\Program Files\7-Zip\7z.exe
+2025-09-20 00:24:06,560 - pipeline_extractor - INFO - ZIP files directory: C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county\ZIP_FILES1
+2025-09-20 00:24:06,560 - pipeline_extractor - INFO - Extracted data directory: C:\Users\zarya\Desktop\Python\Combined_counties\Cuyahoga_county\EXTRACTED_DATA1
+2025-09-20 00:24:06,560 - pipeline_extractor - INFO - 7-Zip path: C:\Program Files\7-Zip\7z.exe
+2025-09-20 00:24:06,560 - __main__ - INFO - ZIP Extractor initialized
+2025-09-20 00:24:07,084 - pipeline_ai_parser - INFO - 🔑 Setting up API key 1/5: AIzaSyD6Y5...eMio
+2025-09-20 00:24:08,513 - pipeline_ai_parser - INFO - ✅ API key 1 connection successful
+2025-09-20 00:24:08,513 - __main__ - INFO - AI Parser initialized with 5 API keys
+2025-09-20 00:24:08,513 - __main__ - INFO - 🚀 Starting Cuyahoga Master Pipeline
+2025-09-20 00:24:08,513 - __main__ - INFO - ============================================================
+2025-09-20 00:24:08,513 - __main__ - INFO - 🔍 Stage 1: Discovering current cases...
+2025-09-20 00:24:08,513 - __main__ - INFO - Attempting case discovery (Attempt 1/3)
+2025-09-20 00:24:22,316 - __main__ - INFO - Found 106 current submissions
+2025-09-20 00:24:22,319 - __main__ - INFO - Discovered 106 new cases
+2025-09-20 00:24:22,375 - __main__ - INFO - 📥 Stage 2: Downloading case files...
+2025-09-20 00:24:22,375 - __main__ - INFO - Found 106 cases to download
+2025-09-20 00:24:22,375 - pipeline_downloader - INFO - Setting up download driver...
+2025-09-20 00:24:23,507 - pipeline_downloader - INFO - ✅ Download driver setup complete
+2025-09-20 00:24:23,508 - pipeline_downloader - INFO - Navigating to: https://cpdocket.cp.cuyahogacounty.gov/SubmittedEfilingComplaints.aspx
+2025-09-20 00:24:33,832 - pipeline_downloader - INFO - Found 106 download links on page
+2025-09-20 00:24:33,832 - pipeline_downloader - INFO - Processing case 3619395
+2025-09-20 00:24:33,832 - pipeline_downloader - INFO - Downloading files for case 3619395 (Attempt 1/3)
+2025-09-20 00:24:33,870 - pipeline_downloader - INFO - Found download link for case 3619395
+2025-09-20 00:24:52,052 - pipeline_downloader - INFO - Clicked download link for case 3619395
+2025-09-20 00:25:07,057 - pipeline_downloader - INFO - ✅ Download completed: 3619395_Documents.zip
+2025-09-20 00:25:07,057 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619395
+2025-09-20 00:25:10,058 - pipeline_downloader - INFO - Processing case 3619401
+2025-09-20 00:25:10,058 - pipeline_downloader - INFO - Downloading files for case 3619401 (Attempt 1/3)
+2025-09-20 00:25:10,097 - pipeline_downloader - INFO - Found download link for case 3619401
+2025-09-20 00:25:11,143 - pipeline_downloader - INFO - Clicked download link for case 3619401
+2025-09-20 00:25:26,148 - pipeline_downloader - INFO - ✅ Download completed: 3619401_Documents.zip
+2025-09-20 00:25:26,149 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619401
+2025-09-20 00:25:29,149 - pipeline_downloader - INFO - Processing case 3619404
+2025-09-20 00:25:29,149 - pipeline_downloader - INFO - Downloading files for case 3619404 (Attempt 1/3)
+2025-09-20 00:25:29,205 - pipeline_downloader - INFO - Found download link for case 3619404
+2025-09-20 00:25:30,239 - pipeline_downloader - INFO - Clicked download link for case 3619404
+2025-09-20 00:25:40,242 - pipeline_downloader - INFO - ✅ Download completed: 3619404_Documents.zip
+2025-09-20 00:25:40,243 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619404
+2025-09-20 00:25:43,244 - pipeline_downloader - INFO - Processing case 3619430
+2025-09-20 00:25:43,244 - pipeline_downloader - INFO - Downloading files for case 3619430 (Attempt 1/3)
+2025-09-20 00:25:43,309 - pipeline_downloader - INFO - Found download link for case 3619430
+2025-09-20 00:25:44,347 - pipeline_downloader - INFO - Clicked download link for case 3619430
+2025-09-20 00:25:54,351 - pipeline_downloader - INFO - ✅ Download completed: 3619430_Documents.zip
+2025-09-20 00:25:54,351 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619430
+2025-09-20 00:25:57,352 - pipeline_downloader - INFO - Processing case 3619444
+2025-09-20 00:25:57,352 - pipeline_downloader - INFO - Downloading files for case 3619444 (Attempt 1/3)
+2025-09-20 00:25:57,429 - pipeline_downloader - INFO - Found download link for case 3619444
+2025-09-20 00:25:58,464 - pipeline_downloader - INFO - Clicked download link for case 3619444
+2025-09-20 00:26:08,467 - pipeline_downloader - INFO - ✅ Download completed: 3619444_Documents.zip
+2025-09-20 00:26:08,467 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619444
+2025-09-20 00:26:11,468 - pipeline_downloader - INFO - Processing case 3619448
+2025-09-20 00:26:11,468 - pipeline_downloader - INFO - Downloading files for case 3619448 (Attempt 1/3)
+2025-09-20 00:26:11,552 - pipeline_downloader - INFO - Found download link for case 3619448
+2025-09-20 00:26:12,587 - pipeline_downloader - INFO - Clicked download link for case 3619448
+2025-09-20 00:26:17,588 - pipeline_downloader - INFO - ✅ Download completed: 3619448_Documents.zip
+2025-09-20 00:26:17,589 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619448
+2025-09-20 00:26:20,589 - pipeline_downloader - INFO - Processing case 3619458
+2025-09-20 00:26:20,590 - pipeline_downloader - INFO - Downloading files for case 3619458 (Attempt 1/3)
+2025-09-20 00:26:20,692 - pipeline_downloader - INFO - Found download link for case 3619458
+2025-09-20 00:26:21,728 - pipeline_downloader - INFO - Clicked download link for case 3619458
+2025-09-20 00:26:26,730 - pipeline_downloader - INFO - ✅ Download completed: 3619458_Documents.zip
+2025-09-20 00:26:26,730 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619458
+2025-09-20 00:26:29,731 - pipeline_downloader - INFO - Processing case 3619465
+2025-09-20 00:26:29,732 - pipeline_downloader - INFO - Downloading files for case 3619465 (Attempt 1/3)
+2025-09-20 00:26:29,844 - pipeline_downloader - INFO - Found download link for case 3619465
+2025-09-20 00:26:30,879 - pipeline_downloader - INFO - Clicked download link for case 3619465
+2025-09-20 00:26:40,883 - pipeline_downloader - INFO - ✅ Download completed: 3619465_Documents.zip
+2025-09-20 00:26:40,883 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619465
+2025-09-20 00:26:43,883 - pipeline_downloader - INFO - Processing case 3619509
+2025-09-20 00:26:43,884 - pipeline_downloader - INFO - Downloading files for case 3619509 (Attempt 1/3)
+2025-09-20 00:26:44,008 - pipeline_downloader - INFO - Found download link for case 3619509
+2025-09-20 00:26:45,043 - pipeline_downloader - INFO - Clicked download link for case 3619509
+2025-09-20 00:27:00,049 - pipeline_downloader - INFO - ✅ Download completed: 3619509_Documents.zip
+2025-09-20 00:27:00,049 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619509
+2025-09-20 00:27:03,049 - pipeline_downloader - INFO - Processing case 3619511
+2025-09-20 00:27:03,049 - pipeline_downloader - INFO - Downloading files for case 3619511 (Attempt 1/3)
+2025-09-20 00:27:03,189 - pipeline_downloader - INFO - Found download link for case 3619511
+2025-09-20 00:27:04,228 - pipeline_downloader - INFO - Clicked download link for case 3619511
+2025-09-20 00:27:14,232 - pipeline_downloader - INFO - ✅ Download completed: 3619511_Documents.zip
+2025-09-20 00:27:14,232 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619511
+2025-09-20 00:27:17,233 - pipeline_downloader - INFO - Processing case 3619516
+2025-09-20 00:27:17,233 - pipeline_downloader - INFO - Downloading files for case 3619516 (Attempt 1/3)
+2025-09-20 00:27:17,395 - pipeline_downloader - INFO - Found download link for case 3619516
+2025-09-20 00:27:18,435 - pipeline_downloader - INFO - Clicked download link for case 3619516
+2025-09-20 00:27:28,439 - pipeline_downloader - INFO - ✅ Download completed: 3619516_Documents.zip
+2025-09-20 00:27:28,439 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619516
+2025-09-20 00:27:31,440 - pipeline_downloader - INFO - Processing case 3619523
+2025-09-20 00:27:31,440 - pipeline_downloader - INFO - Downloading files for case 3619523 (Attempt 1/3)
+2025-09-20 00:27:31,601 - pipeline_downloader - INFO - Found download link for case 3619523
+2025-09-20 00:27:32,638 - pipeline_downloader - INFO - Clicked download link for case 3619523
+2025-09-20 00:27:42,642 - pipeline_downloader - INFO - ✅ Download completed: 3619523_Documents.zip
+2025-09-20 00:27:42,642 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619523
+2025-09-20 00:27:45,643 - pipeline_downloader - INFO - Processing case 3619532
+2025-09-20 00:27:45,643 - pipeline_downloader - INFO - Downloading files for case 3619532 (Attempt 1/3)
+2025-09-20 00:27:45,818 - pipeline_downloader - INFO - Found download link for case 3619532
+2025-09-20 00:27:46,856 - pipeline_downloader - INFO - Clicked download link for case 3619532
+2025-09-20 00:27:51,857 - pipeline_downloader - INFO - ✅ Download completed: 3619532_Documents.zip
+2025-09-20 00:27:51,858 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619532
+2025-09-20 00:27:54,859 - pipeline_downloader - INFO - Processing case 3619559
+2025-09-20 00:27:54,859 - pipeline_downloader - INFO - Downloading files for case 3619559 (Attempt 1/3)
+2025-09-20 00:27:55,039 - pipeline_downloader - INFO - Found download link for case 3619559
+2025-09-20 00:27:56,075 - pipeline_downloader - INFO - Clicked download link for case 3619559
+2025-09-20 00:28:06,079 - pipeline_downloader - INFO - ✅ Download completed: 3619559_Documents.zip
+2025-09-20 00:28:06,079 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619559
+2025-09-20 00:28:09,080 - pipeline_downloader - INFO - Processing case 3619597
+2025-09-20 00:28:09,080 - pipeline_downloader - INFO - Downloading files for case 3619597 (Attempt 1/3)
+2025-09-20 00:28:09,285 - pipeline_downloader - INFO - Found download link for case 3619597
+2025-09-20 00:28:10,320 - pipeline_downloader - INFO - Clicked download link for case 3619597
+2025-09-20 00:28:15,323 - pipeline_downloader - INFO - ✅ Download completed: 3619597_Documents.zip
+2025-09-20 00:28:15,323 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619597
+2025-09-20 00:28:18,323 - pipeline_downloader - INFO - Processing case 3619615
+2025-09-20 00:28:18,324 - pipeline_downloader - INFO - Downloading files for case 3619615 (Attempt 1/3)
+2025-09-20 00:28:18,545 - pipeline_downloader - INFO - Found download link for case 3619615
+2025-09-20 00:28:19,583 - pipeline_downloader - INFO - Clicked download link for case 3619615
+2025-09-20 00:28:24,585 - pipeline_downloader - INFO - ✅ Download completed: 3619615_Documents.zip
+2025-09-20 00:28:24,585 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619615
+2025-09-20 00:28:27,586 - pipeline_downloader - INFO - Processing case 3619628
+2025-09-20 00:28:27,586 - pipeline_downloader - INFO - Downloading files for case 3619628 (Attempt 1/3)
+2025-09-20 00:28:27,832 - pipeline_downloader - INFO - Found download link for case 3619628
+2025-09-20 00:28:28,866 - pipeline_downloader - INFO - Clicked download link for case 3619628
+2025-09-20 00:28:33,869 - pipeline_downloader - INFO - ✅ Download completed: 3619628_Documents.zip
+2025-09-20 00:28:33,869 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619628
+2025-09-20 00:28:36,869 - pipeline_downloader - INFO - Processing case 3619634
+2025-09-20 00:28:36,870 - pipeline_downloader - INFO - Downloading files for case 3619634 (Attempt 1/3)
+2025-09-20 00:28:37,129 - pipeline_downloader - INFO - Found download link for case 3619634
+2025-09-20 00:28:38,186 - pipeline_downloader - INFO - Clicked download link for case 3619634
+2025-09-20 00:28:43,188 - pipeline_downloader - INFO - ✅ Download completed: 3619634_Documents.zip
+2025-09-20 00:28:43,188 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619634
+2025-09-20 00:28:46,189 - pipeline_downloader - INFO - Processing case 3619641
+2025-09-20 00:28:46,190 - pipeline_downloader - INFO - Downloading files for case 3619641 (Attempt 1/3)
+2025-09-20 00:28:46,436 - pipeline_downloader - INFO - Found download link for case 3619641
+2025-09-20 00:28:47,470 - pipeline_downloader - INFO - Clicked download link for case 3619641
+2025-09-20 00:28:52,472 - pipeline_downloader - INFO - ✅ Download completed: 3619641_Documents.zip
+2025-09-20 00:28:52,472 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619641
+2025-09-20 00:28:55,473 - pipeline_downloader - INFO - Processing case 3619705
+2025-09-20 00:28:55,473 - pipeline_downloader - INFO - Downloading files for case 3619705 (Attempt 1/3)
+2025-09-20 00:28:55,736 - pipeline_downloader - INFO - Found download link for case 3619705
+2025-09-20 00:28:56,781 - pipeline_downloader - INFO - Clicked download link for case 3619705
+2025-09-20 00:29:01,784 - pipeline_downloader - INFO - ✅ Download completed: 3619705_Documents.zip
+2025-09-20 00:29:01,784 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619705
+2025-09-20 00:29:04,784 - pipeline_downloader - INFO - Processing case 3619449
+2025-09-20 00:29:04,784 - pipeline_downloader - INFO - Downloading files for case 3619449 (Attempt 1/3)
+2025-09-20 00:29:05,042 - pipeline_downloader - INFO - Found download link for case 3619449
+2025-09-20 00:29:06,083 - pipeline_downloader - INFO - Clicked download link for case 3619449
+2025-09-20 00:29:21,092 - pipeline_downloader - INFO - ✅ Download completed: 3619449_Documents.zip
+2025-09-20 00:29:21,093 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619449
+2025-09-20 00:29:24,093 - pipeline_downloader - INFO - Processing case 3619745
+2025-09-20 00:29:24,093 - pipeline_downloader - INFO - Downloading files for case 3619745 (Attempt 1/3)
+2025-09-20 00:29:24,364 - pipeline_downloader - INFO - Found download link for case 3619745
+2025-09-20 00:29:25,403 - pipeline_downloader - INFO - Clicked download link for case 3619745
+2025-09-20 00:29:30,405 - pipeline_downloader - INFO - ✅ Download completed: 3619745_Documents.zip
+2025-09-20 00:29:30,405 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619745
+2025-09-20 00:29:33,406 - pipeline_downloader - INFO - Processing case 3619775
+2025-09-20 00:29:33,406 - pipeline_downloader - INFO - Downloading files for case 3619775 (Attempt 1/3)
+2025-09-20 00:29:33,695 - pipeline_downloader - INFO - Found download link for case 3619775
+2025-09-20 00:29:34,731 - pipeline_downloader - INFO - Clicked download link for case 3619775
+2025-09-20 00:29:39,733 - pipeline_downloader - INFO - ✅ Download completed: 3619775_Documents.zip
+2025-09-20 00:29:39,733 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619775
+2025-09-20 00:29:42,734 - pipeline_downloader - INFO - Processing case 3619827
+2025-09-20 00:29:42,734 - pipeline_downloader - INFO - Downloading files for case 3619827 (Attempt 1/3)
+2025-09-20 00:29:43,035 - pipeline_downloader - INFO - Found download link for case 3619827
+2025-09-20 00:29:44,073 - pipeline_downloader - INFO - Clicked download link for case 3619827
+2025-09-20 00:30:14,093 - pipeline_downloader - INFO - Download progress: 30s elapsed, 0 active downloads
+2025-09-20 00:30:44,114 - pipeline_downloader - INFO - Download progress: 60s elapsed, 0 active downloads
+2025-09-20 00:31:14,136 - pipeline_downloader - INFO - Download progress: 90s elapsed, 0 active downloads
+2025-09-20 00:31:44,155 - pipeline_downloader - INFO - Download progress: 120s elapsed, 0 active downloads
+2025-09-20 00:31:59,162 - pipeline_downloader - INFO - ✅ Download completed: 3619827_Documents.zip
+2025-09-20 00:31:59,162 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619827
+2025-09-20 00:32:02,163 - pipeline_downloader - INFO - Processing case 3619854
+2025-09-20 00:32:02,164 - pipeline_downloader - INFO - Downloading files for case 3619854 (Attempt 1/3)
+2025-09-20 00:32:02,181 - pipeline_downloader - WARNING - No download link found for case 3619854
+2025-09-20 00:32:02,181 - pipeline_downloader - ERROR - Download attempt 1 failed for case 3619854: Download link not found for case 3619854
+2025-09-20 00:32:02,181 - pipeline_downloader - INFO - ⏳ Retrying download in 5 seconds...
+2025-09-20 00:32:09,346 - pipeline_downloader - INFO - Downloading files for case 3619854 (Attempt 2/3)
+2025-09-20 00:32:09,346 - pipeline_downloader - INFO - Setting up download driver...
+2025-09-20 00:32:10,519 - pipeline_downloader - INFO - ✅ Download driver setup complete
+2025-09-20 00:32:10,519 - pipeline_downloader - INFO - Navigating to: https://cpdocket.cp.cuyahogacounty.gov/SubmittedEfilingComplaints.aspx
+2025-09-20 00:32:31,195 - pipeline_downloader - INFO - Found 106 download links on page
+2025-09-20 00:32:31,518 - pipeline_downloader - INFO - Found download link for case 3619854
+2025-09-20 00:32:34,066 - pipeline_downloader - INFO - Clicked download link for case 3619854
+2025-09-20 00:32:39,069 - pipeline_downloader - INFO - ✅ Download completed: 3619854_Documents.zip
+2025-09-20 00:32:39,069 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619854
+2025-09-20 00:32:42,070 - pipeline_downloader - INFO - Processing case 3619860
+2025-09-20 00:32:42,070 - pipeline_downloader - INFO - Downloading files for case 3619860 (Attempt 1/3)
+2025-09-20 00:32:42,400 - pipeline_downloader - INFO - Found download link for case 3619860
+2025-09-20 00:32:43,438 - pipeline_downloader - INFO - Clicked download link for case 3619860
+2025-09-20 00:32:48,440 - pipeline_downloader - INFO - ✅ Download completed: 3619860_Documents.zip
+2025-09-20 00:32:48,440 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619860
+2025-09-20 00:32:51,441 - pipeline_downloader - INFO - Processing case 3619969
+2025-09-20 00:32:51,441 - pipeline_downloader - INFO - Downloading files for case 3619969 (Attempt 1/3)
+2025-09-20 00:32:51,761 - pipeline_downloader - INFO - Found download link for case 3619969
+2025-09-20 00:32:52,805 - pipeline_downloader - INFO - Clicked download link for case 3619969
+2025-09-20 00:32:57,808 - pipeline_downloader - INFO - ✅ Download completed: 3619969_Documents.zip
+2025-09-20 00:32:57,808 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619969
+2025-09-20 00:33:00,809 - pipeline_downloader - INFO - Processing case 3620059
+2025-09-20 00:33:00,809 - pipeline_downloader - INFO - Downloading files for case 3620059 (Attempt 1/3)
+2025-09-20 00:33:01,131 - pipeline_downloader - INFO - Found download link for case 3620059
+2025-09-20 00:33:02,181 - pipeline_downloader - INFO - Clicked download link for case 3620059
+2025-09-20 00:33:07,183 - pipeline_downloader - INFO - ✅ Download completed: 3620059_Documents.zip
+2025-09-20 00:33:07,183 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620059
+2025-09-20 00:33:10,184 - pipeline_downloader - INFO - Processing case 3620066
+2025-09-20 00:33:10,184 - pipeline_downloader - INFO - Downloading files for case 3620066 (Attempt 1/3)
+2025-09-20 00:33:10,524 - pipeline_downloader - INFO - Found download link for case 3620066
+2025-09-20 00:33:11,573 - pipeline_downloader - INFO - Clicked download link for case 3620066
+2025-09-20 00:33:21,578 - pipeline_downloader - INFO - ✅ Download completed: 3620066_Documents.zip
+2025-09-20 00:33:21,578 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620066
+2025-09-20 00:33:24,578 - pipeline_downloader - INFO - Processing case 3620084
+2025-09-20 00:33:24,578 - pipeline_downloader - INFO - Downloading files for case 3620084 (Attempt 1/3)
+2025-09-20 00:33:24,924 - pipeline_downloader - INFO - Found download link for case 3620084
+2025-09-20 00:33:25,964 - pipeline_downloader - INFO - Clicked download link for case 3620084
+2025-09-20 00:33:30,966 - pipeline_downloader - INFO - ✅ Download completed: 3620084_Documents.zip
+2025-09-20 00:33:30,966 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620084
+2025-09-20 00:33:33,966 - pipeline_downloader - INFO - Processing case 3620096
+2025-09-20 00:33:33,967 - pipeline_downloader - INFO - Downloading files for case 3620096 (Attempt 1/3)
+2025-09-20 00:33:34,327 - pipeline_downloader - INFO - Found download link for case 3620096
+2025-09-20 00:33:35,367 - pipeline_downloader - INFO - Clicked download link for case 3620096
+2025-09-20 00:33:40,369 - pipeline_downloader - INFO - ✅ Download completed: 3620096_Documents.zip
+2025-09-20 00:33:40,370 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620096
+2025-09-20 00:33:43,370 - pipeline_downloader - INFO - Processing case 3620071
+2025-09-20 00:33:43,370 - pipeline_downloader - INFO - Downloading files for case 3620071 (Attempt 1/3)
+2025-09-20 00:33:43,766 - pipeline_downloader - INFO - Found download link for case 3620071
+2025-09-20 00:33:44,808 - pipeline_downloader - INFO - Clicked download link for case 3620071
+2025-09-20 00:33:49,810 - pipeline_downloader - INFO - ✅ Download completed: 3620071_Documents.zip
+2025-09-20 00:33:49,811 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620071
+2025-09-20 00:33:52,812 - pipeline_downloader - INFO - Processing case 3620011
+2025-09-20 00:33:52,812 - pipeline_downloader - INFO - Downloading files for case 3620011 (Attempt 1/3)
+2025-09-20 00:33:53,191 - pipeline_downloader - INFO - Found download link for case 3620011
+2025-09-20 00:33:54,231 - pipeline_downloader - INFO - Clicked download link for case 3620011
+2025-09-20 00:33:59,234 - pipeline_downloader - INFO - ✅ Download completed: 3620011_Documents.zip
+2025-09-20 00:33:59,234 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620011
+2025-09-20 00:34:02,234 - pipeline_downloader - INFO - Processing case 3620142
+2025-09-20 00:34:02,235 - pipeline_downloader - INFO - Downloading files for case 3620142 (Attempt 1/3)
+2025-09-20 00:34:02,646 - pipeline_downloader - INFO - Found download link for case 3620142
+2025-09-20 00:34:03,694 - pipeline_downloader - INFO - Clicked download link for case 3620142
+2025-09-20 00:34:18,706 - pipeline_downloader - INFO - ✅ Download completed: 3620142_Documents.zip
+2025-09-20 00:34:18,706 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620142
+2025-09-20 00:34:21,707 - pipeline_downloader - INFO - Processing case 3620151
+2025-09-20 00:34:21,708 - pipeline_downloader - INFO - Downloading files for case 3620151 (Attempt 1/3)
+2025-09-20 00:34:22,118 - pipeline_downloader - INFO - Found download link for case 3620151
+2025-09-20 00:34:23,160 - pipeline_downloader - INFO - Clicked download link for case 3620151
+2025-09-20 00:34:33,170 - pipeline_downloader - INFO - ✅ Download completed: 3620151_Documents.zip
+2025-09-20 00:34:33,171 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620151
+2025-09-20 00:34:36,171 - pipeline_downloader - INFO - Processing case 3620158
+2025-09-20 00:34:36,172 - pipeline_downloader - INFO - Downloading files for case 3620158 (Attempt 1/3)
+2025-09-20 00:34:36,574 - pipeline_downloader - INFO - Found download link for case 3620158
+2025-09-20 00:34:37,618 - pipeline_downloader - INFO - Clicked download link for case 3620158
+2025-09-20 00:34:42,621 - pipeline_downloader - INFO - ✅ Download completed: 3620158_Documents.zip
+2025-09-20 00:34:42,622 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620158
+2025-09-20 00:34:45,622 - pipeline_downloader - INFO - Processing case 3619979
+2025-09-20 00:34:45,623 - pipeline_downloader - INFO - Downloading files for case 3619979 (Attempt 1/3)
+2025-09-20 00:34:46,075 - pipeline_downloader - INFO - Found download link for case 3619979
+2025-09-20 00:34:47,115 - pipeline_downloader - INFO - Clicked download link for case 3619979
+2025-09-20 00:34:57,120 - pipeline_downloader - INFO - ✅ Download completed: 3619979_Documents.zip
+2025-09-20 00:34:57,120 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619979
+2025-09-20 00:35:00,121 - pipeline_downloader - INFO - Processing case 3620159
+2025-09-20 00:35:00,121 - pipeline_downloader - INFO - Downloading files for case 3620159 (Attempt 1/3)
+2025-09-20 00:35:00,624 - pipeline_downloader - INFO - Found download link for case 3620159
+2025-09-20 00:35:01,670 - pipeline_downloader - INFO - Clicked download link for case 3620159
+2025-09-20 00:35:06,672 - pipeline_downloader - INFO - ✅ Download completed: 3620159_Documents.zip
+2025-09-20 00:35:06,672 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620159
+2025-09-20 00:35:09,673 - pipeline_downloader - INFO - Processing case 3620191
+2025-09-20 00:35:09,673 - pipeline_downloader - INFO - Downloading files for case 3620191 (Attempt 1/3)
+2025-09-20 00:35:10,178 - pipeline_downloader - INFO - Found download link for case 3620191
+2025-09-20 00:35:11,216 - pipeline_downloader - INFO - Clicked download link for case 3620191
+2025-09-20 00:35:36,245 - pipeline_downloader - INFO - ✅ Download completed: 3620191_Documents.zip
+2025-09-20 00:35:36,246 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620191
+2025-09-20 00:35:39,247 - pipeline_downloader - INFO - Processing case 3620215
+2025-09-20 00:35:39,248 - pipeline_downloader - INFO - Downloading files for case 3620215 (Attempt 1/3)
+2025-09-20 00:35:39,264 - pipeline_downloader - WARNING - No download link found for case 3620215
+2025-09-20 00:35:39,264 - pipeline_downloader - ERROR - Download attempt 1 failed for case 3620215: Download link not found for case 3620215
+2025-09-20 00:35:39,265 - pipeline_downloader - INFO - ⏳ Retrying download in 5 seconds...
+2025-09-20 00:35:46,401 - pipeline_downloader - INFO - Downloading files for case 3620215 (Attempt 2/3)
+2025-09-20 00:35:46,401 - pipeline_downloader - INFO - Setting up download driver...
+2025-09-20 00:35:47,529 - pipeline_downloader - INFO - ✅ Download driver setup complete
+2025-09-20 00:35:47,529 - pipeline_downloader - INFO - Navigating to: https://cpdocket.cp.cuyahogacounty.gov/SubmittedEfilingComplaints.aspx
+2025-09-20 00:35:58,472 - pipeline_downloader - INFO - Found 0 download links on page
+2025-09-20 00:35:58,472 - pipeline_downloader - ERROR - Download attempt 2 failed for case 3620215: Failed to navigate to target page
+2025-09-20 00:35:58,472 - pipeline_downloader - INFO - ⏳ Retrying download in 5 seconds...
+2025-09-20 00:36:05,611 - pipeline_downloader - INFO - Downloading files for case 3620215 (Attempt 3/3)
+2025-09-20 00:36:05,611 - pipeline_downloader - INFO - Setting up download driver...
+2025-09-20 00:36:06,704 - pipeline_downloader - INFO - ✅ Download driver setup complete
+2025-09-20 00:36:06,704 - pipeline_downloader - INFO - Navigating to: https://cpdocket.cp.cuyahogacounty.gov/SubmittedEfilingComplaints.aspx
+2025-09-20 00:36:17,660 - pipeline_downloader - INFO - Found 106 download links on page
+2025-09-20 00:36:18,128 - pipeline_downloader - INFO - Found download link for case 3620215
+2025-09-20 00:36:19,994 - pipeline_downloader - INFO - Clicked download link for case 3620215
+2025-09-20 00:36:24,996 - pipeline_downloader - INFO - ✅ Download completed: 3620215_Documents.zip
+2025-09-20 00:36:24,996 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620215
+2025-09-20 00:36:27,996 - pipeline_downloader - INFO - Processing case 3620266
+2025-09-20 00:36:27,997 - pipeline_downloader - INFO - Downloading files for case 3620266 (Attempt 1/3)
+2025-09-20 00:36:28,455 - pipeline_downloader - INFO - Found download link for case 3620266
+2025-09-20 00:36:29,492 - pipeline_downloader - INFO - Clicked download link for case 3620266
+2025-09-20 00:36:34,494 - pipeline_downloader - INFO - ✅ Download completed: 3620266_Documents.zip
+2025-09-20 00:36:34,494 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620266
+2025-09-20 00:36:37,494 - pipeline_downloader - INFO - Processing case 3620301
+2025-09-20 00:36:37,494 - pipeline_downloader - INFO - Downloading files for case 3620301 (Attempt 1/3)
+2025-09-20 00:36:37,994 - pipeline_downloader - INFO - Found download link for case 3620301
+2025-09-20 00:36:39,035 - pipeline_downloader - INFO - Clicked download link for case 3620301
+2025-09-20 00:36:44,037 - pipeline_downloader - INFO - ✅ Download completed: 3620301_Documents.zip
+2025-09-20 00:36:44,038 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620301
+2025-09-20 00:36:47,038 - pipeline_downloader - INFO - Processing case 3620334
+2025-09-20 00:36:47,039 - pipeline_downloader - INFO - Downloading files for case 3620334 (Attempt 1/3)
+2025-09-20 00:36:47,579 - pipeline_downloader - INFO - Found download link for case 3620334
+2025-09-20 00:36:48,620 - pipeline_downloader - INFO - Clicked download link for case 3620334
+2025-09-20 00:36:53,623 - pipeline_downloader - INFO - ✅ Download completed: 3620334_Documents.zip
+2025-09-20 00:36:53,623 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620334
+2025-09-20 00:36:56,624 - pipeline_downloader - INFO - Processing case 3620345
+2025-09-20 00:36:56,624 - pipeline_downloader - INFO - Downloading files for case 3620345 (Attempt 1/3)
+2025-09-20 00:36:57,187 - pipeline_downloader - INFO - Found download link for case 3620345
+2025-09-20 00:36:58,237 - pipeline_downloader - INFO - Clicked download link for case 3620345
+2025-09-20 00:37:03,240 - pipeline_downloader - INFO - ✅ Download completed: 3620345_Documents.zip
+2025-09-20 00:37:03,240 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620345
+2025-09-20 00:37:06,241 - pipeline_downloader - INFO - Processing case 3620342
+2025-09-20 00:37:06,241 - pipeline_downloader - INFO - Downloading files for case 3620342 (Attempt 1/3)
+2025-09-20 00:37:06,823 - pipeline_downloader - INFO - Found download link for case 3620342
+2025-09-20 00:37:07,861 - pipeline_downloader - INFO - Clicked download link for case 3620342
+2025-09-20 00:37:22,869 - pipeline_downloader - INFO - ✅ Download completed: 3620342_Documents.zip
+2025-09-20 00:37:22,869 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620342
+2025-09-20 00:37:25,869 - pipeline_downloader - INFO - Processing case 3620442
+2025-09-20 00:37:25,869 - pipeline_downloader - INFO - Downloading files for case 3620442 (Attempt 1/3)
+2025-09-20 00:37:26,382 - pipeline_downloader - INFO - Found download link for case 3620442
+2025-09-20 00:37:27,429 - pipeline_downloader - INFO - Clicked download link for case 3620442
+2025-09-20 00:37:32,431 - pipeline_downloader - INFO - ✅ Download completed: 3620442_Documents.zip
+2025-09-20 00:37:32,431 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620442
+2025-09-20 00:37:35,432 - pipeline_downloader - INFO - Processing case 3620443
+2025-09-20 00:37:35,433 - pipeline_downloader - INFO - Downloading files for case 3620443 (Attempt 1/3)
+2025-09-20 00:37:36,020 - pipeline_downloader - INFO - Found download link for case 3620443
+2025-09-20 00:37:37,058 - pipeline_downloader - INFO - Clicked download link for case 3620443
+2025-09-20 00:37:42,061 - pipeline_downloader - INFO - ✅ Download completed: 3620443_Documents.zip
+2025-09-20 00:37:42,061 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620443
+2025-09-20 00:37:45,061 - pipeline_downloader - INFO - Processing case 3620435
+2025-09-20 00:37:45,061 - pipeline_downloader - INFO - Downloading files for case 3620435 (Attempt 1/3)
+2025-09-20 00:37:45,606 - pipeline_downloader - INFO - Found download link for case 3620435
+2025-09-20 00:37:46,645 - pipeline_downloader - INFO - Clicked download link for case 3620435
+2025-09-20 00:37:56,657 - pipeline_downloader - INFO - ✅ Download completed: 3620435_Documents.zip
+2025-09-20 00:37:56,657 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620435
+2025-09-20 00:37:59,658 - pipeline_downloader - INFO - Processing case 3620483
+2025-09-20 00:37:59,658 - pipeline_downloader - INFO - Downloading files for case 3620483 (Attempt 1/3)
+2025-09-20 00:38:00,215 - pipeline_downloader - INFO - Found download link for case 3620483
+2025-09-20 00:38:01,263 - pipeline_downloader - INFO - Clicked download link for case 3620483
+2025-09-20 00:38:31,296 - pipeline_downloader - INFO - Download progress: 30s elapsed, 0 active downloads
+2025-09-20 00:39:01,328 - pipeline_downloader - INFO - Download progress: 60s elapsed, 0 active downloads
+2025-09-20 00:39:31,353 - pipeline_downloader - INFO - Download progress: 90s elapsed, 0 active downloads
+2025-09-20 00:40:01,375 - pipeline_downloader - INFO - Download progress: 120s elapsed, 0 active downloads
+2025-09-20 00:40:31,398 - pipeline_downloader - INFO - Download progress: 150s elapsed, 0 active downloads
+2025-09-20 00:41:01,419 - pipeline_downloader - INFO - Download progress: 180s elapsed, 0 active downloads
+2025-09-20 00:41:31,433 - pipeline_downloader - INFO - Download progress: 210s elapsed, 0 active downloads
+2025-09-20 00:42:01,445 - pipeline_downloader - INFO - Download progress: 240s elapsed, 0 active downloads
+2025-09-20 00:42:31,465 - pipeline_downloader - INFO - Download progress: 270s elapsed, 0 active downloads
+2025-09-20 00:43:01,483 - pipeline_downloader - INFO - Download progress: 300s elapsed, 0 active downloads
+2025-09-20 00:43:01,483 - pipeline_downloader - ERROR - Download timeout for 3620483_Documents.zip
+2025-09-20 00:43:01,483 - pipeline_downloader - ERROR - Download attempt 1 failed for case 3620483: Download timeout for case 3620483
+2025-09-20 00:43:01,483 - pipeline_downloader - INFO - ⏳ Retrying download in 5 seconds...
+2025-09-20 00:43:08,663 - pipeline_downloader - INFO - Downloading files for case 3620483 (Attempt 2/3)
+2025-09-20 00:43:08,663 - pipeline_downloader - INFO - Setting up download driver...
+2025-09-20 00:43:09,756 - pipeline_downloader - INFO - ✅ Download driver setup complete
+2025-09-20 00:43:09,756 - pipeline_downloader - INFO - Navigating to: https://cpdocket.cp.cuyahogacounty.gov/SubmittedEfilingComplaints.aspx
+2025-09-20 00:43:19,541 - pipeline_downloader - ERROR - Navigation failed: Message: unknown error: net::ERR_TUNNEL_CONNECTION_FAILED
+  (Session info: chrome=140.0.7339.128)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6326930f5+79493]
+	GetHandleVerifier [0x0x7ff632693150+79584]
+	(No symbol) [0x0x7ff6324101ba]
+	(No symbol) [0x0x7ff63240cec1]
+	(No symbol) [0x0x7ff6323fda29]
+	(No symbol) [0x0x7ff6323ff801]
+	(No symbol) [0x0x7ff6323fdd46]
+	(No symbol) [0x0x7ff6323fd797]
+	(No symbol) [0x0x7ff6323fd45b]
+	(No symbol) [0x0x7ff6323fafcc]
+	(No symbol) [0x0x7ff6323fb85c]
+	(No symbol) [0x0x7ff63241428a]
+	(No symbol) [0x0x7ff6324b997e]
+	(No symbol) [0x0x7ff63249070a]
+	(No symbol) [0x0x7ff6324b8b8b]
+	(No symbol) [0x0x7ff6324904e3]
+	(No symbol) [0x0x7ff632458e92]
+	(No symbol) [0x0x7ff632459c63]
+	GetHandleVerifier [0x0x7ff632950dbd+2954061]
+	GetHandleVerifier [0x0x7ff63294b02a+2930106]
+	GetHandleVerifier [0x0x7ff63296b357+3061991]
+	GetHandleVerifier [0x0x7ff6326ad60e+187294]
+	GetHandleVerifier [0x0x7ff6326b557f+219919]
+	GetHandleVerifier [0x0x7ff63269c294+116772]
+	GetHandleVerifier [0x0x7ff63269c449+117209]
+	GetHandleVerifier [0x0x7ff632682618+11176]
+	BaseThreadInitThunk [0x0x7ff95e8553e0+16]
+	RtlUserThreadStart [0x0x7ff95f0e485b+43]
+
+2025-09-20 00:43:19,541 - pipeline_downloader - ERROR - Download attempt 2 failed for case 3620483: Failed to navigate to target page
+2025-09-20 00:43:19,541 - pipeline_downloader - INFO - ⏳ Retrying download in 5 seconds...
+2025-09-20 00:43:26,682 - pipeline_downloader - INFO - Downloading files for case 3620483 (Attempt 3/3)
+2025-09-20 00:43:26,682 - pipeline_downloader - INFO - Setting up download driver...
+2025-09-20 00:43:27,749 - pipeline_downloader - INFO - ✅ Download driver setup complete
+2025-09-20 00:43:27,749 - pipeline_downloader - INFO - Navigating to: https://cpdocket.cp.cuyahogacounty.gov/SubmittedEfilingComplaints.aspx
+2025-09-20 00:43:38,032 - pipeline_downloader - INFO - Found 0 download links on page
+2025-09-20 00:43:38,032 - pipeline_downloader - ERROR - Download attempt 3 failed for case 3620483: Failed to navigate to target page
+2025-09-20 00:43:38,032 - pipeline_downloader - ERROR - ❌ All 3 download attempts failed for case 3620483
+2025-09-20 00:43:38,032 - pipeline_downloader - ERROR - Final download error for case 3620483: Failed to navigate to target page
+2025-09-20 00:43:39,032 - pipeline_downloader - INFO - Processing case 3620515
+2025-09-20 00:43:39,032 - pipeline_downloader - INFO - Downloading files for case 3620515 (Attempt 1/3)
+2025-09-20 00:43:41,754 - pipeline_downloader - WARNING - No download link found for case 3620515
+2025-09-20 00:43:41,754 - pipeline_downloader - ERROR - Download attempt 1 failed for case 3620515: Download link not found for case 3620515
+2025-09-20 00:43:41,754 - pipeline_downloader - INFO - ⏳ Retrying download in 5 seconds...
+2025-09-20 00:43:48,906 - pipeline_downloader - INFO - Downloading files for case 3620515 (Attempt 2/3)
+2025-09-20 00:43:48,906 - pipeline_downloader - INFO - Setting up download driver...
+2025-09-20 00:43:50,055 - pipeline_downloader - INFO - ✅ Download driver setup complete
+2025-09-20 00:43:50,056 - pipeline_downloader - INFO - Navigating to: https://cpdocket.cp.cuyahogacounty.gov/SubmittedEfilingComplaints.aspx
+2025-09-20 00:44:03,598 - pipeline_downloader - INFO - Found 0 download links on page
+2025-09-20 00:44:03,598 - pipeline_downloader - ERROR - Download attempt 2 failed for case 3620515: Failed to navigate to target page
+2025-09-20 00:44:03,598 - pipeline_downloader - INFO - ⏳ Retrying download in 5 seconds...
+2025-09-20 00:44:11,102 - pipeline_downloader - INFO - Downloading files for case 3620515 (Attempt 3/3)
+2025-09-20 00:44:11,102 - pipeline_downloader - INFO - Setting up download driver...
+2025-09-20 00:44:12,715 - pipeline_downloader - INFO - ✅ Download driver setup complete
+2025-09-20 00:44:12,715 - pipeline_downloader - INFO - Navigating to: https://cpdocket.cp.cuyahogacounty.gov/SubmittedEfilingComplaints.aspx
+2025-09-20 00:44:31,281 - pipeline_downloader - INFO - Found 106 download links on page
+2025-09-20 00:44:31,858 - pipeline_downloader - INFO - Found download link for case 3620515
+2025-09-20 00:44:34,669 - pipeline_downloader - INFO - Clicked download link for case 3620515
+2025-09-20 00:44:39,672 - pipeline_downloader - INFO - ✅ Download completed: 3620515_Documents.zip
+2025-09-20 00:44:39,672 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620515
+2025-09-20 00:44:42,673 - pipeline_downloader - INFO - Processing case 3620542
+2025-09-20 00:44:42,673 - pipeline_downloader - INFO - Downloading files for case 3620542 (Attempt 1/3)
+2025-09-20 00:44:43,244 - pipeline_downloader - INFO - Found download link for case 3620542
+2025-09-20 00:44:44,282 - pipeline_downloader - INFO - Clicked download link for case 3620542
+2025-09-20 00:44:49,285 - pipeline_downloader - INFO - ✅ Download completed: 3620542_Documents.zip
+2025-09-20 00:44:49,285 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620542
+2025-09-20 00:44:52,285 - pipeline_downloader - INFO - Processing case 3619868
+2025-09-20 00:44:52,286 - pipeline_downloader - INFO - Downloading files for case 3619868 (Attempt 1/3)
+2025-09-20 00:44:52,869 - pipeline_downloader - INFO - Found download link for case 3619868
+2025-09-20 00:44:55,007 - pipeline_downloader - INFO - Clicked download link for case 3619868
+2025-09-20 00:45:00,010 - pipeline_downloader - INFO - ✅ Download completed: 3619868_Documents.zip
+2025-09-20 00:45:00,010 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3619868
+2025-09-20 00:45:03,010 - pipeline_downloader - INFO - Processing case 3620619
+2025-09-20 00:45:03,011 - pipeline_downloader - INFO - Downloading files for case 3620619 (Attempt 1/3)
+2025-09-20 00:45:03,624 - pipeline_downloader - INFO - Found download link for case 3620619
+2025-09-20 00:45:04,662 - pipeline_downloader - INFO - Clicked download link for case 3620619
+2025-09-20 00:45:09,665 - pipeline_downloader - INFO - ✅ Download completed: 3620619_Documents.zip
+2025-09-20 00:45:09,666 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620619
+2025-09-20 00:45:12,667 - pipeline_downloader - INFO - Processing case 3620626
+2025-09-20 00:45:12,667 - pipeline_downloader - INFO - Downloading files for case 3620626 (Attempt 1/3)
+2025-09-20 00:45:13,262 - pipeline_downloader - INFO - Found download link for case 3620626
+2025-09-20 00:45:15,869 - pipeline_downloader - INFO - Clicked download link for case 3620626
+2025-09-20 00:45:20,872 - pipeline_downloader - INFO - ✅ Download completed: 3620626_Documents.zip
+2025-09-20 00:45:20,872 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620626
+2025-09-20 00:45:23,873 - pipeline_downloader - INFO - Processing case 3620650
+2025-09-20 00:45:23,873 - pipeline_downloader - INFO - Downloading files for case 3620650 (Attempt 1/3)
+2025-09-20 00:45:24,686 - pipeline_downloader - INFO - Found download link for case 3620650
+2025-09-20 00:45:25,729 - pipeline_downloader - INFO - Clicked download link for case 3620650
+2025-09-20 00:45:30,732 - pipeline_downloader - INFO - ✅ Download completed: 3620650_Documents.zip
+2025-09-20 00:45:30,732 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620650
+2025-09-20 00:45:33,733 - pipeline_downloader - INFO - Processing case 3620665
+2025-09-20 00:45:33,733 - pipeline_downloader - INFO - Downloading files for case 3620665 (Attempt 1/3)
+2025-09-20 00:45:34,361 - pipeline_downloader - INFO - Found download link for case 3620665
+2025-09-20 00:45:35,399 - pipeline_downloader - INFO - Clicked download link for case 3620665
+2025-09-20 00:45:40,403 - pipeline_downloader - INFO - ✅ Download completed: 3620665_Documents.zip
+2025-09-20 00:45:40,403 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620665
+2025-09-20 00:45:43,404 - pipeline_downloader - INFO - Processing case 3620694
+2025-09-20 00:45:43,404 - pipeline_downloader - INFO - Downloading files for case 3620694 (Attempt 1/3)
+2025-09-20 00:45:44,049 - pipeline_downloader - INFO - Found download link for case 3620694
+2025-09-20 00:45:45,087 - pipeline_downloader - INFO - Clicked download link for case 3620694
+2025-09-20 00:45:50,089 - pipeline_downloader - INFO - ✅ Download completed: 3620694_Documents.zip
+2025-09-20 00:45:50,090 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620694
+2025-09-20 00:45:53,090 - pipeline_downloader - INFO - Processing case 3620703
+2025-09-20 00:45:53,090 - pipeline_downloader - INFO - Downloading files for case 3620703 (Attempt 1/3)
+2025-09-20 00:45:53,763 - pipeline_downloader - INFO - Found download link for case 3620703
+2025-09-20 00:45:54,801 - pipeline_downloader - INFO - Clicked download link for case 3620703
+2025-09-20 00:45:59,804 - pipeline_downloader - INFO - ✅ Download completed: 3620703_Documents.zip
+2025-09-20 00:45:59,804 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620703
+2025-09-20 00:46:02,805 - pipeline_downloader - INFO - Processing case 3620705
+2025-09-20 00:46:02,805 - pipeline_downloader - INFO - Downloading files for case 3620705 (Attempt 1/3)
+2025-09-20 00:46:03,509 - pipeline_downloader - INFO - Found download link for case 3620705
+2025-09-20 00:46:04,576 - pipeline_downloader - INFO - Clicked download link for case 3620705
+2025-09-20 00:46:09,581 - pipeline_downloader - INFO - ✅ Download completed: 3620705_Documents.zip
+2025-09-20 00:46:09,581 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620705
+2025-09-20 00:46:12,582 - pipeline_downloader - INFO - Processing case 3620708
+2025-09-20 00:46:12,582 - pipeline_downloader - INFO - Downloading files for case 3620708 (Attempt 1/3)
+2025-09-20 00:46:13,282 - pipeline_downloader - INFO - Found download link for case 3620708
+2025-09-20 00:46:14,329 - pipeline_downloader - INFO - Clicked download link for case 3620708
+2025-09-20 00:46:19,331 - pipeline_downloader - INFO - ✅ Download completed: 3620708_Documents.zip
+2025-09-20 00:46:19,331 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620708
+2025-09-20 00:46:22,332 - pipeline_downloader - INFO - Processing case 3620720
+2025-09-20 00:46:22,332 - pipeline_downloader - INFO - Downloading files for case 3620720 (Attempt 1/3)
+2025-09-20 00:46:23,106 - pipeline_downloader - INFO - Found download link for case 3620720
+2025-09-20 00:46:24,159 - pipeline_downloader - INFO - Clicked download link for case 3620720
+2025-09-20 00:46:34,165 - pipeline_downloader - INFO - ✅ Download completed: 3620720_Documents.zip
+2025-09-20 00:46:34,165 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620720
+2025-09-20 00:46:37,165 - pipeline_downloader - INFO - Processing case 3620728
+2025-09-20 00:46:37,165 - pipeline_downloader - INFO - Downloading files for case 3620728 (Attempt 1/3)
+2025-09-20 00:46:37,929 - pipeline_downloader - INFO - Found download link for case 3620728
+2025-09-20 00:46:38,981 - pipeline_downloader - INFO - Clicked download link for case 3620728
+2025-09-20 00:46:43,984 - pipeline_downloader - INFO - ✅ Download completed: 3620728_Documents.zip
+2025-09-20 00:46:43,984 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620728
+2025-09-20 00:46:46,986 - pipeline_downloader - INFO - Processing case 3620857
+2025-09-20 00:46:46,986 - pipeline_downloader - INFO - Downloading files for case 3620857 (Attempt 1/3)
+2025-09-20 00:46:47,726 - pipeline_downloader - INFO - Found download link for case 3620857
+2025-09-20 00:46:48,769 - pipeline_downloader - INFO - Clicked download link for case 3620857
+2025-09-20 00:46:53,772 - pipeline_downloader - INFO - ✅ Download completed: 3620857_Documents.zip
+2025-09-20 00:46:53,772 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620857
+2025-09-20 00:46:56,773 - pipeline_downloader - INFO - Processing case 3620863
+2025-09-20 00:46:56,773 - pipeline_downloader - INFO - Downloading files for case 3620863 (Attempt 1/3)
+2025-09-20 00:46:57,546 - pipeline_downloader - INFO - Found download link for case 3620863
+2025-09-20 00:46:58,600 - pipeline_downloader - INFO - Clicked download link for case 3620863
+2025-09-20 00:47:03,602 - pipeline_downloader - INFO - ✅ Download completed: 3620863_Documents.zip
+2025-09-20 00:47:03,603 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620863
+2025-09-20 00:47:06,603 - pipeline_downloader - INFO - Processing case 3620924
+2025-09-20 00:47:06,604 - pipeline_downloader - INFO - Downloading files for case 3620924 (Attempt 1/3)
+2025-09-20 00:47:07,328 - pipeline_downloader - INFO - Found download link for case 3620924
+2025-09-20 00:47:08,372 - pipeline_downloader - INFO - Clicked download link for case 3620924
+2025-09-20 00:47:13,375 - pipeline_downloader - INFO - ✅ Download completed: 3620924_Documents.zip
+2025-09-20 00:47:13,375 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620924
+2025-09-20 00:47:16,375 - pipeline_downloader - INFO - Processing case 3620964
+2025-09-20 00:47:16,376 - pipeline_downloader - INFO - Downloading files for case 3620964 (Attempt 1/3)
+2025-09-20 00:47:17,131 - pipeline_downloader - INFO - Found download link for case 3620964
+2025-09-20 00:47:18,168 - pipeline_downloader - INFO - Clicked download link for case 3620964
+2025-09-20 00:47:23,171 - pipeline_downloader - INFO - ✅ Download completed: 3620964_Documents.zip
+2025-09-20 00:47:23,171 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620964
+2025-09-20 00:47:26,172 - pipeline_downloader - INFO - Processing case 3620988
+2025-09-20 00:47:26,172 - pipeline_downloader - INFO - Downloading files for case 3620988 (Attempt 1/3)
+2025-09-20 00:47:26,986 - pipeline_downloader - INFO - Found download link for case 3620988
+2025-09-20 00:47:28,031 - pipeline_downloader - INFO - Clicked download link for case 3620988
+2025-09-20 00:47:33,034 - pipeline_downloader - INFO - ✅ Download completed: 3620988_Documents.zip
+2025-09-20 00:47:33,034 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3620988
+2025-09-20 00:47:36,035 - pipeline_downloader - INFO - Processing case 3621010
+2025-09-20 00:47:36,035 - pipeline_downloader - INFO - Downloading files for case 3621010 (Attempt 1/3)
+2025-09-20 00:47:36,802 - pipeline_downloader - INFO - Found download link for case 3621010
+2025-09-20 00:47:37,840 - pipeline_downloader - INFO - Clicked download link for case 3621010
+2025-09-20 00:47:42,843 - pipeline_downloader - INFO - ✅ Download completed: 3621010_Documents.zip
+2025-09-20 00:47:42,843 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621010
+2025-09-20 00:47:45,844 - pipeline_downloader - INFO - Processing case 3621040
+2025-09-20 00:47:45,845 - pipeline_downloader - INFO - Downloading files for case 3621040 (Attempt 1/3)
+2025-09-20 00:47:46,612 - pipeline_downloader - INFO - Found download link for case 3621040
+2025-09-20 00:47:47,652 - pipeline_downloader - INFO - Clicked download link for case 3621040
+2025-09-20 00:47:52,655 - pipeline_downloader - INFO - ✅ Download completed: 3621040_Documents.zip
+2025-09-20 00:47:52,655 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621040
+2025-09-20 00:47:55,656 - pipeline_downloader - INFO - Processing case 3621066
+2025-09-20 00:47:55,656 - pipeline_downloader - INFO - Downloading files for case 3621066 (Attempt 1/3)
+2025-09-20 00:47:56,506 - pipeline_downloader - INFO - Found download link for case 3621066
+2025-09-20 00:47:57,553 - pipeline_downloader - INFO - Clicked download link for case 3621066
+2025-09-20 00:48:07,557 - pipeline_downloader - INFO - ✅ Download completed: 3621066_Documents.zip
+2025-09-20 00:48:07,557 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621066
+2025-09-20 00:48:10,558 - pipeline_downloader - INFO - Processing case 3621098
+2025-09-20 00:48:10,558 - pipeline_downloader - INFO - Downloading files for case 3621098 (Attempt 1/3)
+2025-09-20 00:48:11,460 - pipeline_downloader - INFO - Found download link for case 3621098
+2025-09-20 00:48:12,498 - pipeline_downloader - INFO - Clicked download link for case 3621098
+2025-09-20 00:48:17,500 - pipeline_downloader - INFO - ✅ Download completed: 3621098_Documents.zip
+2025-09-20 00:48:17,500 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621098
+2025-09-20 00:48:20,500 - pipeline_downloader - INFO - Processing case 3621100
+2025-09-20 00:48:20,501 - pipeline_downloader - INFO - Downloading files for case 3621100 (Attempt 1/3)
+2025-09-20 00:48:21,345 - pipeline_downloader - INFO - Found download link for case 3621100
+2025-09-20 00:48:22,392 - pipeline_downloader - INFO - Clicked download link for case 3621100
+2025-09-20 00:48:27,394 - pipeline_downloader - INFO - ✅ Download completed: 3621100_Documents.zip
+2025-09-20 00:48:27,394 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621100
+2025-09-20 00:48:30,394 - pipeline_downloader - INFO - Processing case 3621115
+2025-09-20 00:48:30,394 - pipeline_downloader - INFO - Downloading files for case 3621115 (Attempt 1/3)
+2025-09-20 00:48:31,255 - pipeline_downloader - INFO - Found download link for case 3621115
+2025-09-20 00:48:32,299 - pipeline_downloader - INFO - Clicked download link for case 3621115
+2025-09-20 00:48:37,300 - pipeline_downloader - INFO - ✅ Download completed: 3621115_Documents.zip
+2025-09-20 00:48:37,301 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621115
+2025-09-20 00:48:40,301 - pipeline_downloader - INFO - Processing case 3621142
+2025-09-20 00:48:40,301 - pipeline_downloader - INFO - Downloading files for case 3621142 (Attempt 1/3)
+2025-09-20 00:48:41,178 - pipeline_downloader - INFO - Found download link for case 3621142
+2025-09-20 00:48:42,217 - pipeline_downloader - INFO - Clicked download link for case 3621142
+2025-09-20 00:48:47,218 - pipeline_downloader - INFO - ✅ Download completed: 3621142_Documents.zip
+2025-09-20 00:48:47,218 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621142
+2025-09-20 00:48:50,218 - pipeline_downloader - INFO - Processing case 3621154
+2025-09-20 00:48:50,219 - pipeline_downloader - INFO - Downloading files for case 3621154 (Attempt 1/3)
+2025-09-20 00:48:51,105 - pipeline_downloader - INFO - Found download link for case 3621154
+2025-09-20 00:48:52,149 - pipeline_downloader - INFO - Clicked download link for case 3621154
+2025-09-20 00:48:57,150 - pipeline_downloader - INFO - ✅ Download completed: 3621154_Documents.zip
+2025-09-20 00:48:57,150 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621154
+2025-09-20 00:49:00,152 - pipeline_downloader - INFO - Processing case 3621170
+2025-09-20 00:49:00,152 - pipeline_downloader - INFO - Downloading files for case 3621170 (Attempt 1/3)
+2025-09-20 00:49:01,052 - pipeline_downloader - INFO - Found download link for case 3621170
+2025-09-20 00:49:02,091 - pipeline_downloader - INFO - Clicked download link for case 3621170
+2025-09-20 00:49:12,095 - pipeline_downloader - INFO - ✅ Download completed: 3621170_Documents.zip
+2025-09-20 00:49:12,095 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621170
+2025-09-20 00:49:15,096 - pipeline_downloader - INFO - Processing case 3621212
+2025-09-20 00:49:15,096 - pipeline_downloader - INFO - Downloading files for case 3621212 (Attempt 1/3)
+2025-09-20 00:49:15,995 - pipeline_downloader - INFO - Found download link for case 3621212
+2025-09-20 00:49:17,047 - pipeline_downloader - INFO - Clicked download link for case 3621212
+2025-09-20 00:49:22,049 - pipeline_downloader - INFO - ✅ Download completed: 3621212_Documents.zip
+2025-09-20 00:49:22,049 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621212
+2025-09-20 00:49:25,049 - pipeline_downloader - INFO - Processing case 3621220
+2025-09-20 00:49:25,049 - pipeline_downloader - INFO - Downloading files for case 3621220 (Attempt 1/3)
+2025-09-20 00:49:25,961 - pipeline_downloader - INFO - Found download link for case 3621220
+2025-09-20 00:49:26,998 - pipeline_downloader - INFO - Clicked download link for case 3621220
+2025-09-20 00:49:32,000 - pipeline_downloader - INFO - ✅ Download completed: 3621220_Documents.zip
+2025-09-20 00:49:32,000 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621220
+2025-09-20 00:49:35,001 - pipeline_downloader - INFO - Processing case 3621227
+2025-09-20 00:49:35,001 - pipeline_downloader - INFO - Downloading files for case 3621227 (Attempt 1/3)
+2025-09-20 00:49:35,920 - pipeline_downloader - INFO - Found download link for case 3621227
+2025-09-20 00:49:36,971 - pipeline_downloader - INFO - Clicked download link for case 3621227
+2025-09-20 00:49:41,972 - pipeline_downloader - INFO - ✅ Download completed: 3621227_Documents.zip
+2025-09-20 00:49:41,972 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621227
+2025-09-20 00:49:44,973 - pipeline_downloader - INFO - Processing case 3621237
+2025-09-20 00:49:44,973 - pipeline_downloader - INFO - Downloading files for case 3621237 (Attempt 1/3)
+2025-09-20 00:49:45,913 - pipeline_downloader - INFO - Found download link for case 3621237
+2025-09-20 00:49:46,952 - pipeline_downloader - INFO - Clicked download link for case 3621237
+2025-09-20 00:49:51,954 - pipeline_downloader - INFO - ✅ Download completed: 3621237_Documents.zip
+2025-09-20 00:49:51,954 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621237
+2025-09-20 00:49:54,954 - pipeline_downloader - INFO - Processing case 3621231
+2025-09-20 00:49:54,954 - pipeline_downloader - INFO - Downloading files for case 3621231 (Attempt 1/3)
+2025-09-20 00:49:55,892 - pipeline_downloader - INFO - Found download link for case 3621231
+2025-09-20 00:49:56,930 - pipeline_downloader - INFO - Clicked download link for case 3621231
+2025-09-20 00:50:06,936 - pipeline_downloader - INFO - ✅ Download completed: 3621231_Documents.zip
+2025-09-20 00:50:06,936 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621231
+2025-09-20 00:50:09,937 - pipeline_downloader - INFO - Processing case 3621225
+2025-09-20 00:50:09,938 - pipeline_downloader - INFO - Downloading files for case 3621225 (Attempt 1/3)
+2025-09-20 00:50:11,006 - pipeline_downloader - INFO - Found download link for case 3621225
+2025-09-20 00:50:12,042 - pipeline_downloader - INFO - Clicked download link for case 3621225
+2025-09-20 00:50:17,044 - pipeline_downloader - INFO - ✅ Download completed: 3621225_Documents.zip
+2025-09-20 00:50:17,044 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621225
+2025-09-20 00:50:20,044 - pipeline_downloader - INFO - Processing case 3621283
+2025-09-20 00:50:20,044 - pipeline_downloader - INFO - Downloading files for case 3621283 (Attempt 1/3)
+2025-09-20 00:50:20,976 - pipeline_downloader - INFO - Found download link for case 3621283
+2025-09-20 00:50:22,016 - pipeline_downloader - INFO - Clicked download link for case 3621283
+2025-09-20 00:50:32,023 - pipeline_downloader - INFO - ✅ Download completed: 3621283_Documents.zip
+2025-09-20 00:50:32,023 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621283
+2025-09-20 00:50:35,023 - pipeline_downloader - INFO - Processing case 3621298
+2025-09-20 00:50:35,024 - pipeline_downloader - INFO - Downloading files for case 3621298 (Attempt 1/3)
+2025-09-20 00:50:36,041 - pipeline_downloader - INFO - Found download link for case 3621298
+2025-09-20 00:50:37,093 - pipeline_downloader - INFO - Clicked download link for case 3621298
+2025-09-20 00:50:42,095 - pipeline_downloader - INFO - ✅ Download completed: 3621298_Documents.zip
+2025-09-20 00:50:42,095 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621298
+2025-09-20 00:50:45,096 - pipeline_downloader - INFO - Processing case 3621311
+2025-09-20 00:50:45,096 - pipeline_downloader - INFO - Downloading files for case 3621311 (Attempt 1/3)
+2025-09-20 00:50:46,135 - pipeline_downloader - INFO - Found download link for case 3621311
+2025-09-20 00:50:47,194 - pipeline_downloader - INFO - Clicked download link for case 3621311
+2025-09-20 00:50:57,197 - pipeline_downloader - INFO - ✅ Download completed: 3621311_Documents.zip
+2025-09-20 00:50:57,198 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621311
+2025-09-20 00:51:00,198 - pipeline_downloader - INFO - Processing case 3621338
+2025-09-20 00:51:00,198 - pipeline_downloader - INFO - Downloading files for case 3621338 (Attempt 1/3)
+2025-09-20 00:51:01,204 - pipeline_downloader - INFO - Found download link for case 3621338
+2025-09-20 00:51:02,250 - pipeline_downloader - INFO - Clicked download link for case 3621338
+2025-09-20 00:51:17,258 - pipeline_downloader - INFO - ✅ Download completed: 3621338_Documents.zip
+2025-09-20 00:51:17,258 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621338
+2025-09-20 00:51:20,259 - pipeline_downloader - INFO - Processing case 3621340
+2025-09-20 00:51:20,260 - pipeline_downloader - INFO - Downloading files for case 3621340 (Attempt 1/3)
+2025-09-20 00:51:21,330 - pipeline_downloader - INFO - Found download link for case 3621340
+2025-09-20 00:51:22,377 - pipeline_downloader - INFO - Clicked download link for case 3621340
+2025-09-20 00:51:27,378 - pipeline_downloader - INFO - ✅ Download completed: 3621340_Documents.zip
+2025-09-20 00:51:27,379 - pipeline_downloader - INFO - ✅ Successfully downloaded case 3621340
+2025-09-20 00:51:30,380 - pipeline_downloader - INFO - Processing case 3621347
+2025-09-20 00:51:30,380 - pipeline_downloader - INFO - Downloading files for case 3621347 (Attempt 1/3)
+2025-09-20 00:51:31,500 - pipeline_downloader - INFO - Found download link for case 3621347
+2025-09-20 00:51:32,540 - pipeline_downloader - INFO - Clicked download link for case 3621347
+2025-09-20 00:52:02,558 - pipeline_downloader - INFO - Download progress: 30s elapsed, 0 active downloads
+2025-09-20 00:52:32,585 - pipeline_downloader - INFO - Download progress: 60s elapsed, 0 active downloads
+2025-09-20 00:53:02,612 - pipeline_downloader - INFO - Download progress: 90s elapsed, 0 active downloads
+2025-09-20 00:53:32,628 - pipeline_downloader - INFO - Download progress: 120s elapsed, 0 active downloads
+2025-09-20 00:54:02,654 - pipeline_downloader - INFO - Download progress: 150s elapsed, 0 active downloads

@@ -1,0 +1,127 @@
+{
+  "basic_info": {
+    "case_caption": "DARREN A. EVANS VS METALDYNE POWERTRAIN COMPONENTS INC.",
+    "case_number": "CV-2025-08-3711",
+    "file_date": "08/08/2025",
+    "case_type": "WORKERS COMPENSATION",
+    "judge": "TAMMY O'BRIEN"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "09/08/2025",
+      "filed_by": "EVANS, DARREN",
+      "description": "CASE REFERRED TO COURT MEDIATOR FOR MEDIATION. TOB",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        0000671C",
+      "document_id": "vola000000480000671C",
+      "raw_document_id": "vola00000048        0000671C"
+    },
+    {
+      "date": "09/05/2025",
+      "filed_by": "THOMAS, SARAH",
+      "description": "NOTICE OF APPEARANCE OF ATTORNEY SARAH E THOMAS AS COUNSEL FOR DEFENDANT ADMINISTRATOR, OHIO BUREAU OF WORKERS’ COMPENSATION",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00004E68",
+      "document_id": "vola0000004800004E68",
+      "raw_document_id": "vola00000048        00004E68"
+    },
+    {
+      "date": "09/05/2025",
+      "filed_by": "THOMAS, SARAH",
+      "description": "ANSWER OF DEFENDANT, ADMINISTRATOR, BUREAU OF WORKERS’ COMPENSATION",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00004E69",
+      "document_id": "vola0000004800004E69",
+      "raw_document_id": "vola00000048        00004E69"
+    },
+    {
+      "date": "08/26/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served STEPHANIE MCCLOUD, ADMIN",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served METALDYNE POWERTRAIN COMPONENTS INC.",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/18/2025",
+      "filed_by": "MATASICH, STEPHEN",
+      "description": "NOTICE OF APPEARANCE OF ATTORNEY STEPHEN E MATASICH AS COUNSEL FOR DEFENDANT MD INVESTORS CORPORATION",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        0000039B",
+      "document_id": "vola000000470000039B",
+      "raw_document_id": "vola00000047        0000039B"
+    },
+    {
+      "date": "08/18/2025",
+      "filed_by": "MATASICH, STEPHEN",
+      "description": "DEFENDANT MD INVESTORS CORPORATION'S ANSWER TO PLAINTIFF'S COMPLAINT",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000047        0000039C",
+      "document_id": "vola000000470000039C",
+      "raw_document_id": "vola00000047        0000039C"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "EVANS, DARREN",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail MCCLOUD, ADMIN, STEPHANIE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000033D6",
+      "document_id": "vola00000046000033D6",
+      "raw_document_id": "vola00000046        000033D6"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "EVANS, DARREN",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail METALDYNE POWERTRAIN COMPONENTS INC.",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000033D3",
+      "document_id": "vola00000046000033D3",
+      "raw_document_id": "vola00000046        000033D3"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "WIBORG, BENJAMIN",
+      "description": "CIVIL COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000030BE",
+      "document_id": "vola00000046000030BE",
+      "raw_document_id": "vola00000046        000030BE"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "WIBORG, BENJAMIN",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000030BF",
+      "document_id": "vola00000046000030BF",
+      "raw_document_id": "vola00000046        000030BF"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "WIBORG, BENJAMIN",
+      "description": "NOTICE OF APPEAL (WORKERS' COMPENSATION)",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000030C0",
+      "document_id": "vola00000046000030C0",
+      "raw_document_id": "vola00000046        000030C0"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T03:18:41.679073",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3711&Suffix=&Type=",
+    "total_docket_entries": 12
+  }
+}

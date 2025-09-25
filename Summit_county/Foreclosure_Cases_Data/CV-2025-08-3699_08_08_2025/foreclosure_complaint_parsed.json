@@ -1,0 +1,54 @@
+{
+  "case_number": "CV-2025-08-3699",
+  "filing_date": "2025-08-08",
+  "case_type": "PERSONAL_INJURY",
+  "court": "COMMON PLEAS COURT OF SUMMIT COUNTY OHIO",
+  "county": "SUMMIT",
+  "plaintiff": "CHRISTOPHER SPECK",
+  "primary_defendant": "SUMMA HEALTH SYSTEM",
+  "all_defendants": [
+    "SUMMA HEALTH SYSTEM",
+    "SUMMA AKRON CITY HOSPITAL",
+    "SUMMA PHYSICIANS, INC.",
+    "SUMMA HEALTH MEDICAL GROUP",
+    "PHILLIP KHALIL, D.O.",
+    "KELLY BRIGGS GLAS, M.D."
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "David E. Oeschger",
+      "prosecutor_name": null,
+      "office": "The Becker Law Firm, LPA",
+      "assistant_name": null,
+      "bar_number": "0085698",
+      "title": null,
+      "address": "1111 Superior Ave. East, Suite 400\nCleveland, Ohio 44114",
+      "phone": "(440) 323-7070",
+      "email": "doeschger@beckerlawlpa.com"
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T01:14:29.571205",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3699_08_08_2025\\vola0000004600002722_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "HIGH",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [],
+  "relief_requested": [
+    "judgment against these Defendants jointly and/or severally in an amount in excess of Twenty-Five Thousand Dollars on each count of the Complaint, along with attorneys’ fees and costs"
+  ],
+  "exhibits": []
+}

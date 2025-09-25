@@ -1,0 +1,41 @@
+{
+  "case_number": "625CV01935",
+  "filing_date": null,
+  "case_type": "OTHER",
+  "court": "STARK COUNTY COMMON PLEAS COURT",
+  "county": "CUYAHOGA",
+  "plaintiff": "Least Consultant Corporation Haupt",
+  "primary_defendant": "Gruttec Wow LC",
+  "all_defendants": [
+    "Gruttec Wow LC"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Mil C. Sander",
+      "bar_number": "27215",
+      "email": null,
+      "phone": null,
+      "office": "Sander Len LLC",
+      "address": "1020 Dennitor Ave, Ste. 203, Columbus OH 43201"
+    }
+  ],
+  "document_type": "CIVIL DESIGNATION FORM",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:33:29.487312",
+  "folder_name": "2025CV01935_document_row3_20250918_201717",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01935_document_row3_20250918_201717\\2025CV01935_document_row3_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": null
+  },
+  "ai_confidence": "MEDIUM",
+  "processing_notes": []
+}

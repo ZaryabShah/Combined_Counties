@@ -1,0 +1,65 @@
+{
+  "basic_info": {
+    "case_caption": "CITY OF NORTON, OHIO VS DONALD J. SROCK, II",
+    "case_number": "CV-2025-08-3705",
+    "file_date": "08/08/2025",
+    "case_type": "INJUNCTION",
+    "judge": "MARY MARGARET ROWLANDS"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "08/14/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "FedEx Service - Served DONALD J. SROCK",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "CITY OF NORTON, OHIO",
+      "description": "SUMMONS ISSUED BY FEDEX SROCK, II, DONALD J.",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003162",
+      "document_id": "vola0000004600003162",
+      "raw_document_id": "vola00000046        00003162"
+    },
+    {
+      "date": "08/11/2025",
+      "filed_by": "MCLEOD, GRANT",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        0000315A",
+      "document_id": "vola000000460000315A",
+      "raw_document_id": "vola00000046        0000315A"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "MCLEOD, GRANT",
+      "description": "CIVIL COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        0000303D",
+      "document_id": "vola000000460000303D",
+      "raw_document_id": "vola00000046        0000303D"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "MCLEOD, GRANT",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        0000303E",
+      "document_id": "vola000000460000303E",
+      "raw_document_id": "vola00000046        0000303E"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T01:14:56.510364",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3705&Suffix=&Type=",
+    "total_docket_entries": 5
+  }
+}

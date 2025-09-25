@@ -1,0 +1,49 @@
+{
+  "run_id": "20250920_001921",
+  "start_time": "2025-09-20T00:19:21.966803",
+  "end_time": "2025-09-20T00:19:47.293375",
+  "duration_seconds": 25.326572,
+  "counties_run": 3,
+  "counties_successful": 1,
+  "total_cases_processed": 0,
+  "total_files_copied": 0,
+  "county_results": [
+    {
+      "county_name": "Cuyahoga",
+      "success": false,
+      "start_time": "2025-09-20T00:19:21.968247",
+      "end_time": "2025-09-20T00:19:26.956849",
+      "duration_seconds": 4.988602,
+      "cases_processed": 0,
+      "files_copied": 0,
+      "error_message": "Pipeline failed with return code 1: 2025-09-20 00:19:22,037 - __main__ - INFO - Loaded 71 cases from checkpoint\n2025-09-20 00:19:22,038 - __main__ - INFO - Loaded pipeline state checkpoint\n2025-09-20 00:19:22,038 - __main__ - INFO - Master Pipeline initialized\n2025-09-20 00:19:22,038 - __main__ - INFO - Base directory: C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\n2025-09-20 00:19:22,038 - __main__ - INFO - Unified output: C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\\UNIFIED_CASE_OUTPUT1\n2025-09-20 00:19:22,038 - __main__ - INFO - Using proxy: us-pr.oxylabs.io:10001\n2025-09-20 00:19:22,038 - __main__ - INFO - Monitoring interval: 30 minutes\n2025-09-20 00:19:22,593 - __main__ - INFO - \\u2705 Live Parser initialized\n2025-09-20 00:19:22,598 - __main__ - INFO - \\u2705 Downloader initialized\n2025-09-20 00:19:22,615 - pipeline_extractor - INFO - Found 7-Zip at: C:\\Program Files\\7-Zip\\7z.exe\n2025-09-20 00:19:22,615 - pipeline_extractor - INFO - ZIP files directory: C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\\ZIP_FILES1\n2025-09-20 00:19:22,615 - pipeline_extractor - INFO - Extracted data directory: C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\\EXTRACTED_DATA1\n2025-09-20 00:19:22,615 - pipeline_extractor - INFO - 7-Zip path: C:\\Program Files\\7-Zip\\7z.exe\n2025-09-20 00:19:22,616 - __main__ - INFO - \\u2705 ZIP Extractor initialized\n2025-09-20 00:19:23,161 - pipeline_ai_parser - INFO - \\U0001f511 Setting up API key 1/5: AIzaSyD6Y5...eMio\n2025-09-20 00:19:24,742 - pipeline_ai_parser - INFO - \\u2705 API key 1 connection successful\n2025-09-20 00:19:24,742 - __main__ - INFO - \\u2705 AI Parser initialized with 5 API keys\nTraceback (most recent call last):\n  File \"C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\\main.py\", line 805, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\\main.py\", line 780, in main\n    print(\"\\u2705 Pipeline initialized successfully\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\zarya\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode character '\\u2705' in position 0: character maps to <undefined>\n",
+      "output_path": null
+    },
+    {
+      "county_name": "Stark",
+      "success": false,
+      "start_time": "2025-09-20T00:19:26.957380",
+      "end_time": "2025-09-20T00:19:27.033651",
+      "duration_seconds": 0.076271,
+      "cases_processed": 0,
+      "files_copied": 0,
+      "error_message": "Pipeline failed with return code 1: C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Stark_County\\main.py:18: SyntaxWarning: invalid escape sequence '\\.'\n  .\\.venv\\Scripts\\python.exe run_pipeline.py --max-cycles 1\nTraceback (most recent call last):\n  File \"C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Stark_County\\main.py\", line 878, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Stark_County\\main.py\", line 855, in main\n    log(\"\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\")\n    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Stark_County\\main.py\", line 80, in log\n    print(f\"[{ts}] {msg}\", flush=True)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\zarya\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode characters in position 22-77: character maps to <undefined>\n",
+      "output_path": null
+    },
+    {
+      "county_name": "Summit",
+      "success": true,
+      "start_time": "2025-09-20T00:19:27.034159",
+      "end_time": "2025-09-20T00:19:47.292829",
+      "duration_seconds": 20.25867,
+      "cases_processed": 0,
+      "files_copied": 0,
+      "error_message": null,
+      "output_path": "C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Results\\Summit\\2025-09-20"
+    }
+  ],
+  "errors": [
+    "Cuyahoga: Pipeline failed with return code 1: 2025-09-20 00:19:22,037 - __main__ - INFO - Loaded 71 cases from checkpoint\n2025-09-20 00:19:22,038 - __main__ - INFO - Loaded pipeline state checkpoint\n2025-09-20 00:19:22,038 - __main__ - INFO - Master Pipeline initialized\n2025-09-20 00:19:22,038 - __main__ - INFO - Base directory: C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\n2025-09-20 00:19:22,038 - __main__ - INFO - Unified output: C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\\UNIFIED_CASE_OUTPUT1\n2025-09-20 00:19:22,038 - __main__ - INFO - Using proxy: us-pr.oxylabs.io:10001\n2025-09-20 00:19:22,038 - __main__ - INFO - Monitoring interval: 30 minutes\n2025-09-20 00:19:22,593 - __main__ - INFO - \\u2705 Live Parser initialized\n2025-09-20 00:19:22,598 - __main__ - INFO - \\u2705 Downloader initialized\n2025-09-20 00:19:22,615 - pipeline_extractor - INFO - Found 7-Zip at: C:\\Program Files\\7-Zip\\7z.exe\n2025-09-20 00:19:22,615 - pipeline_extractor - INFO - ZIP files directory: C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\\ZIP_FILES1\n2025-09-20 00:19:22,615 - pipeline_extractor - INFO - Extracted data directory: C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\\EXTRACTED_DATA1\n2025-09-20 00:19:22,615 - pipeline_extractor - INFO - 7-Zip path: C:\\Program Files\\7-Zip\\7z.exe\n2025-09-20 00:19:22,616 - __main__ - INFO - \\u2705 ZIP Extractor initialized\n2025-09-20 00:19:23,161 - pipeline_ai_parser - INFO - \\U0001f511 Setting up API key 1/5: AIzaSyD6Y5...eMio\n2025-09-20 00:19:24,742 - pipeline_ai_parser - INFO - \\u2705 API key 1 connection successful\n2025-09-20 00:19:24,742 - __main__ - INFO - \\u2705 AI Parser initialized with 5 API keys\nTraceback (most recent call last):\n  File \"C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\\main.py\", line 805, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Cuyahoga_county\\main.py\", line 780, in main\n    print(\"\\u2705 Pipeline initialized successfully\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\zarya\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode character '\\u2705' in position 0: character maps to <undefined>\n",
+    "Stark: Pipeline failed with return code 1: C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Stark_County\\main.py:18: SyntaxWarning: invalid escape sequence '\\.'\n  .\\.venv\\Scripts\\python.exe run_pipeline.py --max-cycles 1\nTraceback (most recent call last):\n  File \"C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Stark_County\\main.py\", line 878, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Stark_County\\main.py\", line 855, in main\n    log(\"\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\\u2500\")\n    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\zarya\\Desktop\\Python\\Combined_counties\\Stark_County\\main.py\", line 80, in log\n    print(f\"[{ts}] {msg}\", flush=True)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\zarya\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode characters in position 22-77: character maps to <undefined>\n"
+  ]
+}

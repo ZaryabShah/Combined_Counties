@@ -1,0 +1,88 @@
+{
+  "case_metadata": {
+    "case_id": "3615144",
+    "submission_title": "ONEMAIN FINANCIAL GROUP, LLC vs ERIK WILLIAMS",
+    "submission_date": "9/13/2025 12:39:05 PM",
+    "submission_category": "OTHER CIVIL",
+    "submission_status": "Received",
+    "download_documents": "3615144_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800845"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.180878",
+    "extraction_completed_at": "2025-09-15T00:13:46.069616",
+    "parsing_completed_at": "2025-09-15T00:30:20.567592",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3615144_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615144_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615144_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": null,
+    "filing_date": null,
+    "case_type": "DEBT_COLLECTION",
+    "court": "CUYAHOGA COUNTY COMMON PLEAS COURT",
+    "county": "CUYAHOGA",
+    "plaintiff": "ONEMAIN FINANCIAL GROUP, LLC",
+    "primary_defendant": "ERIK WILLIAMS",
+    "all_defendants": [
+      "ERIK WILLIAMS"
+    ],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": "$4,477.66",
+    "attorneys": [
+      {
+        "name": "Lifin Underle",
+        "bar_number": "0081407",
+        "email": "legal@levylawfirms.com",
+        "phone": "(866) 767-3538",
+        "office": "Levy & Associates, LLC"
+      },
+      {
+        "name": "Oiede Sarver",
+        "bar_number": "0074919",
+        "email": "legal@levylawfirms.com",
+        "phone": "(866) 767-3538",
+        "office": "Levy & Associates, LLC"
+      },
+      {
+        "name": "Frank Zamary",
+        "bar_number": "0093443",
+        "email": "legal@levylawfirms.com",
+        "phone": "(866) 767-3538",
+        "office": "Levy & Associates, LLC"
+      },
+      {
+        "name": "OHal Burke",
+        "bar_number": "0069015",
+        "email": "legal@levylawfirms.com",
+        "phone": "(866) 767-3538",
+        "office": "Levy & Associates, LLC"
+      },
+      {
+        "name": "Robert R. Bamhorn",
+        "bar_number": "0079973",
+        "email": "legal@levylawfirms.com",
+        "phone": "(866) 767-3538",
+        "office": "Levy & Associates, LLC"
+      }
+    ],
+    "document_type": "COMPLAINT",
+    "extraction_method": "gemini_ai",
+    "ai_confidence": "HIGH",
+    "processing_notes": [
+      "Processed 1/1 PDFs successfully"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3615144_Documents_09_15_2025\\COMPLAINT.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.923994"
+}

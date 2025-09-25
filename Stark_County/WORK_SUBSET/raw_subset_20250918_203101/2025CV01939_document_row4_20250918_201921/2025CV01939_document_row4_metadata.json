@@ -1,0 +1,37 @@
+{
+  "pdf_path": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\Cases_Data_FINAL\\2025CV01939\\2025CV01939_document_row4.pdf",
+  "pdf_filename": "2025CV01939_document_row4.pdf",
+  "file_size": 14980,
+  "extraction_timestamp": "2025-09-18T20:19:21.051623",
+  "methods_used": [
+    "PyPDF2",
+    "pdfplumber"
+  ],
+  "page_count": 1,
+  "total_characters": 3781,
+  "extraction_success": true,
+  "error_messages": [],
+  "raw_text": {
+    "pypdf2": {
+      "text": " \n \n \n \n \nDate Produced: 09/08/2025 \n \nSTARK COUNTY CLERK OF COURTS MAIL ROOM: \n \nThe following is the delivery information for Certified Mail™/RRE item number 9414 8149 0368 0975\n2417 95. Our records indicate that this item was delivered on 09/06/2025 at 09:51 a.m. in MASSILLON,\nOH 44646. The scanned image of the recipient information is provided below. \n \nSignature of Recipient :  \n  \n \n \n \n \n \nAddress of Recipient :  \n  \n \n \n \n \n \nThank you for selecting the Postal Service for your mailing needs.  If you require additional assistance,\nplease contact your local post office or Postal Service representative. \n \nSincerely, \nUnited States Postal Service \n \nThe customer reference number shown below is not validated or endorsed by the United States Postal\nService. It is solely for customer use. \n \nCustomer Reference Number: 2025CV01939\n",
+      "page_texts": [
+        "--- PAGE 1 (PyPDF2) ---\n \n \n \n \n \nDate Produced: 09/08/2025 \n \nSTARK COUNTY CLERK OF COURTS MAIL ROOM: \n \nThe following is the delivery information for Certified Mail™/RRE item number 9414 8149 0368 0975\n2417 95. Our records indicate that this item was delivered on 09/06/2025 at 09:51 a.m. in MASSILLON,\nOH 44646. The scanned image of the recipient information is provided below. \n \nSignature of Recipient :  \n  \n \n \n \n \n \nAddress of Recipient :  \n  \n \n \n \n \n \nThank you for selecting the Postal Service for your mailing needs.  If you require additional assistance,\nplease contact your local post office or Postal Service representative. \n \nSincerely, \nUnited States Postal Service \n \nThe customer reference number shown below is not validated or endorsed by the United States Postal\nService. It is solely for customer use. \n \nCustomer Reference Number: 2025CV01939"
+      ],
+      "success": true
+    },
+    "pdfplumber": {
+      "text": "Date Produced: 09/08/2025\nSTARK COUNTY CLERK OF COURTS MAIL ROOM:\nThe following is the delivery information for Certified Mail™/RRE item number 9414 8149 0368 0975\n2417 95. Our records indicate that this item was delivered on 09/06/2025 at 09:51 a.m. in MASSILLON,\nOH 44646. The scanned image of the recipient information is provided below.\nSignature of Recipient :\nAddress of Recipient :\nThank you for selecting the Postal Service for your mailing needs. If you require additional assistance,\nplease contact your local post office or Postal Service representative.\nSincerely,\nUnited States Postal Service\nThe customer reference number shown below is not validated or endorsed by the United States Postal\nService. It is solely for customer use.\nCustomer Reference Number: 2025CV01939\n",
+      "page_texts": [
+        "--- PAGE 1 (pdfplumber) ---\nDate Produced: 09/08/2025\nSTARK COUNTY CLERK OF COURTS MAIL ROOM:\nThe following is the delivery information for Certified Mail™/RRE item number 9414 8149 0368 0975\n2417 95. Our records indicate that this item was delivered on 09/06/2025 at 09:51 a.m. in MASSILLON,\nOH 44646. The scanned image of the recipient information is provided below.\nSignature of Recipient :\nAddress of Recipient :\nThank you for selecting the Postal Service for your mailing needs. If you require additional assistance,\nplease contact your local post office or Postal Service representative.\nSincerely,\nUnited States Postal Service\nThe customer reference number shown below is not validated or endorsed by the United States Postal\nService. It is solely for customer use.\nCustomer Reference Number: 2025CV01939"
+      ],
+      "success": true
+    },
+    "ocr": {
+      "text": "",
+      "page_texts": [],
+      "success": false
+    }
+  },
+  "combined_text": "[3781 characters - see 2025CV01939_document_row4_raw_text.txt]",
+  "best_extraction": "pypdf2"
+}

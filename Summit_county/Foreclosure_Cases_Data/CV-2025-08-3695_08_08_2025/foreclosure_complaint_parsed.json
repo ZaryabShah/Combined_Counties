@@ -1,0 +1,36 @@
+{
+  "case_number": "2025-08-36956",
+  "filing_date": null,
+  "case_type": "OTHER",
+  "court": "THE COURT OF COMMON PLEAS summitcounr,ono",
+  "county": "SUMMIT",
+  "plaintiff": null,
+  "primary_defendant": null,
+  "all_defendants": [],
+  "property_address": "3438 East Tuscarawas extension Barberton Ohio 44203",
+  "parcel_number": null,
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": null,
+  "judgment_amount": null,
+  "attorneys": [],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T01:12:50.762414",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3695_08_08_2025\\vola0000004600002976_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "MEDIUM",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [],
+  "relief_requested": [
+    "injunction",
+    "variance"
+  ],
+  "exhibits": []
+}

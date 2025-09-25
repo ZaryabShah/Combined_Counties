@@ -1,0 +1,52 @@
+{
+  "case_number": "2025C0V01932",
+  "filing_date": null,
+  "case_type": "PERSONAL_INJURY",
+  "court": "COURT OF COMMON PLEAS STARK COUNTY, OHIO",
+  "county": "CUYAHOGA",
+  "plaintiff": "Tiffany R. Wright",
+  "primary_defendant": "E-Tank, LTD",
+  "all_defendants": [
+    "E-Tank, LTD",
+    "E-Tank, INC",
+    "E-Tank Logistics Company",
+    "Jacob J. Senay"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Jordan D. Lebovitz",
+      "bar_number": "0091247",
+      "email": "jordanlebovitz@nphm.com",
+      "phone": "(216) 621-2300",
+      "office": "NURENBERG, PARIS, HELLER & McCARTHY CO., L.P.A.",
+      "address": "600 Superior Avenue East Suite 1200 Cleveland, Ohio 44114"
+    },
+    {
+      "name": "Joshua D. Payne",
+      "bar_number": "0101244",
+      "email": "jpayne@nphm.com",
+      "phone": "(216) 621-2300",
+      "office": "NURENBERG, PARIS, HELLER & McCARTHY CO., L.P.A.",
+      "address": "600 Superior Avenue East Suite 1200 Cleveland, Ohio 44114"
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:31:19.628110",
+  "folder_name": "2025CV01932_document_row3_20250918_201519",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01932_document_row3_20250918_201519\\2025CV01932_document_row3_ocr.txt",
+  "additional_info": {
+    "notes": null,
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": "Negligence/Vicarious Liability, Negligent Infliction of Emotional Distress, Direct Liability"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

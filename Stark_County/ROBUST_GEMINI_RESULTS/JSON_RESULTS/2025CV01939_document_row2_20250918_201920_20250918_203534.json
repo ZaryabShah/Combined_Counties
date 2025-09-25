@@ -1,0 +1,73 @@
+{
+  "case_number": "2020CV019396",
+  "filing_date": null,
+  "case_type": "DEBT_COLLECTION",
+  "court": "STARK COUNTY COMMON PLEAS COURT",
+  "county": "CUYAHOGA",
+  "plaintiff": "Crown Asset Management, LLC",
+  "primary_defendant": "Daniel Peterson",
+  "all_defendants": [
+    "Daniel Peterson"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": "$35,857.98",
+  "attorneys": [
+    {
+      "name": "Erin Enders",
+      "bar_number": "0081407",
+      "email": "legal@levylawfirms.com",
+      "phone": "(866) 767-3538",
+      "office": "Levy & Associates, LLC",
+      "address": "P.O. Box 182423\nColumbus, OH 43218-2423"
+    },
+    {
+      "name": "Eden Silver",
+      "bar_number": "0074919",
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    },
+    {
+      "name": "Frank Zemary",
+      "bar_number": "0093443",
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    },
+    {
+      "name": "Hal Burke",
+      "bar_number": "0069015",
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    },
+    {
+      "name": "Robert R Bamhom",
+      "bar_number": "0079973",
+      "email": null,
+      "phone": null,
+      "office": null,
+      "address": null
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:35:34.706911",
+  "folder_name": "2025CV01939_document_row2_20250918_201920",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01939_document_row2_20250918_201920\\2025CV01939_document_row2_ocr.txt",
+  "additional_info": {
+    "notes": "The original loan was with FinWise Bank.  Upstart Network Inc acted as Master Servicer.  The Promissory Note details a loan of $38,900 with 60 monthly payments of $995.05, starting January 1, 2023.  The loan agreement includes an arbitration clause.  Daniel Peterson signed the Promissory Note electronically on 11/29/2022.",
+    "has_promissory_note": true,
+    "sheriff_sale": false,
+    "default_amount": "$35,857.98",
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": "Breach of contract (failure to pay debt)"
+  },
+  "ai_confidence": "HIGH",
+  "processing_notes": []
+}

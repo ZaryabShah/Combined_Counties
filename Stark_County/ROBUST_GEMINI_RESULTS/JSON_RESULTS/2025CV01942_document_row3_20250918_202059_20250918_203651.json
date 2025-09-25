@@ -1,0 +1,30 @@
+{
+  "case_number": "2025CV01942",
+  "filing_date": null,
+  "case_type": "OTHER",
+  "court": null,
+  "county": "CUYAHOGA",
+  "plaintiff": null,
+  "primary_defendant": null,
+  "all_defendants": [],
+  "property_address": null,
+  "parcel_number": null,
+  "judgment_amount": null,
+  "attorneys": [],
+  "document_type": "MAILING_RECEIPT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T20:36:51.174258",
+  "folder_name": "2025CV01942_document_row3_20250918_202059",
+  "source_file": "C:\\Users\\zarya\\Desktop\\Python\\Stark_County_final\\WORK_SUBSET\\raw_subset_20250918_203101\\2025CV01942_document_row3_20250918_202059\\2025CV01942_document_row3_pdfplumber.txt",
+  "additional_info": {
+    "notes": "Certified Mail delivery receipt from Stark County Clerk of Courts Mail Room.  Item delivered 09/08/2025 to Dublin, OH 43016.",
+    "has_promissory_note": false,
+    "sheriff_sale": false,
+    "default_amount": null,
+    "foreclosure_sale_date": null,
+    "service_of_process": null,
+    "cause_of_action": null
+  },
+  "ai_confidence": "LOW",
+  "processing_notes": []
+}

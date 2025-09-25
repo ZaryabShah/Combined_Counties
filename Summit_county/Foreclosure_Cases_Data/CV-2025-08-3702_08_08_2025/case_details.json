@@ -1,0 +1,92 @@
+{
+  "basic_info": {
+    "case_caption": "DAISLANAE BROWN VS KELLY CRAWFORD",
+    "case_number": "CV-2025-08-3702",
+    "file_date": "08/08/2025",
+    "case_type": "PERSONAL INJURY",
+    "judge": "JOY M OLDFIELD"
+  },
+  "parties": {
+    "plaintiffs": [],
+    "defendants": []
+  },
+  "docket_entries": [
+    {
+      "date": "09/04/2025",
+      "filed_by": "BROWN, DAISLANAE",
+      "description": "A ZOOM VIDEO FIRST PRETRIAL; IS SCHEDULED FOR OCTOBER 16, 2025 AT 1:45 P.M. JMO",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00003EA1",
+      "document_id": "vola0000004800003EA1",
+      "raw_document_id": "vola00000048        00003EA1"
+    },
+    {
+      "date": "09/03/2025",
+      "filed_by": "LINDSEY, MARK",
+      "description": "NOTICE OF APPEARANCE OF MARK C. LINDSEY COUNSEL FOR DEFENDANTS CAITLYN PENROD AND KELLY CRAWFORD.",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00002EE5",
+      "document_id": "vola0000004800002EE5",
+      "raw_document_id": "vola00000048        00002EE5"
+    },
+    {
+      "date": "09/03/2025",
+      "filed_by": "LINDSEY, MARK",
+      "description": "ANSWER OF CAITLYN PENROD AND KELLY CRAWFORD TO PLAINTIFF’S COMPLAINT",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000048        00002EE6",
+      "document_id": "vola0000004800002EE6",
+      "raw_document_id": "vola00000048        00002EE6"
+    },
+    {
+      "date": "08/20/2025",
+      "filed_by": "SUMMIT COUNTY CLERK OF COURTS",
+      "description": "Certified Mail Service - Served KELLY CRAWFORD",
+      "has_document": false,
+      "document_link": "",
+      "document_id": ""
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "BROWN, DAISLANAE",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail CRAWFORD, KELLY",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003246",
+      "document_id": "vola0000004600003246",
+      "raw_document_id": "vola00000046        00003246"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "BROWN, DAISLANAE",
+      "description": "SUMMONS ISSUED BY CERTIFIED MAIL BY Certified Mail PENROD, CAITLYN",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        00003244",
+      "document_id": "vola0000004600003244",
+      "raw_document_id": "vola00000046        00003244"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "SMITH, CLARISSA",
+      "description": "CIVIL COMPLAINT FILED",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000028BC",
+      "document_id": "vola00000046000028BC",
+      "raw_document_id": "vola00000046        000028BC"
+    },
+    {
+      "date": "08/08/2025",
+      "filed_by": "SMITH, CLARISSA",
+      "description": "INSTRUCTIONS TO CLERK FOR SERVICE",
+      "has_document": true,
+      "document_link": "https://clerkweb.summitoh.net/PublicSite/DisplayImage.asp?gstrPDFOH=vola00000046        000028BD",
+      "document_id": "vola00000046000028BD",
+      "raw_document_id": "vola00000046        000028BD"
+    }
+  ],
+  "documents": [],
+  "metadata": {
+    "parsed_at": "2025-09-18T01:14:37.214574",
+    "source_url": "https://clerkweb.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2025-08-3702&Suffix=&Type=",
+    "total_docket_entries": 8
+  }
+}

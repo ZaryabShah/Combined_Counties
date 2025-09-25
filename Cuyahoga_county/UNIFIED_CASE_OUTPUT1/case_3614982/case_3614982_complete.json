@@ -1,0 +1,50 @@
+{
+  "case_metadata": {
+    "case_id": "3614982",
+    "submission_title": "CAPITAL ONE N.A. SUCCESSOR BY MERGER TO DISCOVER B vs ROBERT L. KRISBY",
+    "submission_date": "9/12/2025 4:30:12 PM",
+    "submission_category": "JUDGEMENT LIEN",
+    "submission_status": "Received",
+    "download_documents": "3614982_Documents.zip",
+    "discovered_at": "2025-09-14T23:51:38.800137"
+  },
+  "pipeline_info": {
+    "pipeline_stage": "parsed",
+    "download_completed_at": "2025-09-15T00:13:44.022818",
+    "extraction_completed_at": "2025-09-15T00:13:45.910039",
+    "parsing_completed_at": "2025-09-15T00:17:25.729060",
+    "retry_count": 0,
+    "errors": []
+  },
+  "file_info": {
+    "zip_file_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\ZIP_FILES1\\3614982_Documents.zip",
+    "extracted_folder_path": "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614982_Documents_09_15_2025",
+    "pdf_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614982_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "parsed_data": {
+    "case_number": "25-113779",
+    "filing_date": null,
+    "case_type": "OTHER",
+    "court": "CUYAHOGA COUNTY COMMON PLEAS COURT",
+    "county": "CUYAHOGA",
+    "plaintiff": "(ADDRESS)",
+    "primary_defendant": null,
+    "all_defendants": [],
+    "property_address": null,
+    "parcel_number": null,
+    "judgment_amount": null,
+    "attorneys": [],
+    "document_type": "UNKNOWN",
+    "extraction_method": "fallback_regex",
+    "ai_confidence": "LOW",
+    "processing_notes": [
+      "AI parsing failed, used fallback extraction"
+    ],
+    "source_files": [
+      "C:\\Users\\zarya\\Desktop\\Python\\Parser_County\\EXTRACTED_DATA1\\3614982_Documents_09_15_2025\\GARNISHMENT PACKET.PDF"
+    ]
+  },
+  "output_created_at": "2025-09-15T00:33:45.487333"
+}

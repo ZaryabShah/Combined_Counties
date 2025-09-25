@@ -1,0 +1,66 @@
+{
+  "case_number": "2024LL",
+  "filing_date": null,
+  "case_type": "DEBT_COLLECTION",
+  "court": "SUMMIT COUNTY COMMON PLEAS",
+  "county": "SUMMIT",
+  "plaintiff": "ForaFinancial Asset Securitization 2024 LLC",
+  "primary_defendant": "EqualCare Services LLC",
+  "all_defendants": [
+    "EqualCare Services LLC",
+    "Hassan Anderson"
+  ],
+  "property_address": "1238 Brittain Rd, Akron OH 44310",
+  "parcel_number": null,
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": 8.0,
+  "judgment_amount": "81,232.16",
+  "attorneys": [
+    {
+      "name": "Ernest V. Thomas, III",
+      "prosecutor_name": null,
+      "office": "Thomas & Thomas Attorneys at Law",
+      "assistant_name": null,
+      "bar_number": "0011371",
+      "title": null,
+      "address": "2323 Park Avenue\nCincinnati, OH 45206",
+      "phone": "513/961-5311",
+      "email": "rick@tt-law.com"
+    },
+    {
+      "name": "Mark Sheriff",
+      "prosecutor_name": null,
+      "office": "Thomas & Thomas Attorneys at Law",
+      "assistant_name": null,
+      "bar_number": "0019273",
+      "title": null,
+      "address": "2323 Park Avenue\nCincinnati, OH 45206",
+      "phone": "513/961-5311",
+      "email": "rick@tt-law.com"
+    }
+  ],
+  "document_type": "FORECLOSURE_COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T03:29:04.702995",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3712_08_08_2025\\vola00000046000030CD_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "MEDIUM",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [],
+  "relief_requested": [
+    "judgment against Defendants, EqualCare Services LLC and Hassan Anderson, jointly and severally, for the sum of $81,232.16, plus prejudgment interest of 8% from February 20, 2025 until the entry of judgment and post-judgment interest at the statutory rate, its reasonable attorneys’ fees herein incurred, costs herein and any other relief the Court deems just and equitable."
+  ],
+  "exhibits": [
+    "Exhibit A",
+    "Exhibit B",
+    "Exhibit C",
+    "Exhibit D"
+  ]
+}

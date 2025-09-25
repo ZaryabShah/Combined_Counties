@@ -1,0 +1,50 @@
+{
+  "case_number": "CV-2025-08-3702",
+  "filing_date": "2025-08-08",
+  "case_type": "PERSONAL_INJURY",
+  "court": "COURT OF COMMON PLEAS CIVIL DIVISION SUMMIT COUNTY, OHIO",
+  "county": "SUMMIT",
+  "plaintiff": "DAISLANAE BROWN",
+  "primary_defendant": "KELLY CRAWFORD",
+  "all_defendants": [
+    "KELLY CRAWFORD",
+    "CAITLYN PENROD"
+  ],
+  "property_address": null,
+  "parcel_number": null,
+  "lien_holder": null,
+  "tax_certificate_number": null,
+  "tax_certificate_sale_date": null,
+  "redemption_price": null,
+  "redemption_good_through": null,
+  "interest_rate_percent": null,
+  "judgment_amount": null,
+  "attorneys": [
+    {
+      "name": "Clarissa A. Smith",
+      "prosecutor_name": null,
+      "office": null,
+      "assistant_name": null,
+      "bar_number": "0095891",
+      "title": "Esq.",
+      "address": "1220 W. Sixth Street Ste. 308 Cleveland, Ohio 44113",
+      "phone": "(216) 327-1706",
+      "email": "Clarissa.a.smithesq@gmail.com"
+    }
+  ],
+  "document_type": "COMPLAINT",
+  "extraction_method": "gemini_ai",
+  "processed_at": "2025-09-18T01:14:49.028974",
+  "source_files": [
+    "Foreclosure_Cases_Data\\CV-2025-08-3702_08_08_2025\\vola00000046000028BC_Foreclosure_Complaint.pdf"
+  ],
+  "ai_confidence": "HIGH",
+  "processing_notes": [
+    "Successfully processed 1/1 PDF files"
+  ],
+  "statutes": [],
+  "relief_requested": [
+    "judgment against Defendants jointly and severally in an amount in excess of $25,000.00 plus interest and costs"
+  ],
+  "exhibits": []
+}

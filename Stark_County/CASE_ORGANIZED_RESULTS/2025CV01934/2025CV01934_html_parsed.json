@@ -1,0 +1,367 @@
+{
+  "file_info": {
+    "source_file": "2025CV01934_details.html",
+    "extraction_date": "2025-09-19T01:02:51.303320",
+    "file_size_bytes": 512521
+  },
+  "case_basic_info": {
+    "case_number": "2025CV01934",
+    "all_case_numbers": [
+      "2025CV01934"
+    ],
+    "case_title": "TRIDENT RESTORATION LLC VS GREGORY A DONAHUE",
+    "court": "Stark County Common Pleas Court",
+    "judge": "Heath"
+  },
+  "case_details": {
+    "case_type": "Other Civil",
+    "filed_date": "Sep 2, 2025",
+    "case_status": "Open Case",
+    "next_action": "Sep 30th, 2025"
+  },
+  "financial_info": {
+    "costs": "$226.92",
+    "costs_numeric": 226.92,
+    "payments": "$0.00",
+    "payments_numeric": 0.0,
+    "balance": "$226.92 Pay Now",
+    "balance_numeric": 226.92,
+    "pay_now_available": true
+  },
+  "parties": [
+    {
+      "type": "Plaintiff",
+      "name": "TRIDENT RESTORATION LLC",
+      "address": "228 S THOMAS ROAD TALLMADGE OH 44278",
+      "attorneys": [
+        {
+          "name": "J QUAY"
+        }
+      ]
+    },
+    {
+      "type": "Defendant",
+      "name": "DONAHUE, GREGORY A",
+      "address": "10844 EIGHT CORNER SCHOOLHOUSE RD MAGNOLIA OH 44643",
+      "attorneys": [
+        {
+          "name": "RICHARD ARNOLD"
+        },
+        {
+          "name": "SHAWN WILSON"
+        },
+        {
+          "name": "ANN WEHENER"
+        }
+      ]
+    }
+  ],
+  "attorneys": [
+    {
+      "name": "J QUAY",
+      "firm": "BUCKINGHAM DOOLITTLE AND BURROUGHS LLP",
+      "attorney_number": "0085130",
+      "phone": "330-376-5300",
+      "fax": "",
+      "address": "3800 EMBASSY PARKWAY SUITE 300AKRON OH 44333"
+    },
+    {
+      "name": "RICHARD ARNOLD",
+      "firm": "ARNOLD GRUBER AND HAREN LTD",
+      "attorney_number": "0063367",
+      "phone": "330-563-4149",
+      "fax": "",
+      "address": "4580 STEPHENS CIRCLE NW SUITE 100CANTON OH 44718"
+    },
+    {
+      "name": "SHAWN WILSON",
+      "firm": "ARNOLD GRUBER AND HAREN LTD",
+      "attorney_number": "0069558",
+      "phone": "330-563-4149",
+      "fax": "",
+      "address": "4580 STEPHENS CIRCLE NW SUITE 100CANTON OH 44718"
+    },
+    {
+      "name": "ANN WEHENER",
+      "firm": "ARNOLD GRUBER AND HAREN LTD",
+      "attorney_number": "0063216",
+      "phone": "330-563-4149",
+      "fax": "",
+      "address": "4580 STEPHENS CIRCLE NW SUITE 100CANTON OH 44718"
+    },
+    {
+      "name": "J QUAY",
+      "firm": "BUCKINGHAM DOOLITTLE AND BURROUGHS LLP",
+      "attorney_number": "0085130",
+      "phone": "330-376-5300",
+      "fax": "",
+      "address": "3800 EMBASSY PARKWAY SUITE 300AKRON OH 44333"
+    }
+  ],
+  "docket_entries": [
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$12.00",
+      "description": "ISSUING",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$25.00",
+      "description": "CLERK",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$6.00",
+      "description": "DATA COST",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$25.74",
+      "description": "H.B. 171 (LEGAL AID)",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$0.26",
+      "description": "H.B. 171 (CLERK)",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$20.00",
+      "description": "CLERK DATA COSTS",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$60.00",
+      "description": "COURT RESOLUTION FEE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$65.00",
+      "description": "COMPLAINT - COURT",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$10.00",
+      "description": "SECURITY",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 2, 2025",
+      "amount": "$2.92",
+      "description": "POSTAGE",
+      "suspended": ""
+    },
+    {
+      "date": "Sep 11, 2025",
+      "type.": "",
+      "amount": "$323.00",
+      "receipt no.": "CV511764",
+      "amount refunded": "$0.00"
+    },
+    {
+      "date": "None"
+    },
+    {
+      "date": "Sep 2, 2025",
+      "pdf": "",
+      "docket entry": "CASE TRANSFERRED FROM SUMMIT COUNTY COMMON PLEAS COURT WITH ORIGINAL PLEADINGS ATTACHED. NOTICE OF TRANSFER J QUAY BY ORDINARY MAIL; RICHARD ARNOLD BY ORDINARY MAIL; SHAWN WILSON BY ORDINARY MAIL; ANN WEHENER BY ORDINARY MAIL;"
+    },
+    {
+      "date": "Sep 3, 2025",
+      "pdf": "",
+      "docket entry": "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO J QUAY"
+    },
+    {
+      "date": "Sep 3, 2025",
+      "pdf": "",
+      "docket entry": "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO RICHARD ARNOLD"
+    },
+    {
+      "date": "Sep 3, 2025",
+      "pdf": "",
+      "docket entry": "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO SHAWN WILSON"
+    },
+    {
+      "date": "Sep 3, 2025",
+      "pdf": "",
+      "docket entry": "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO ANN WEHENER"
+    },
+    {
+      "date": "Sep 9, 2025",
+      "pdf": "",
+      "docket entry": "ASSIGNMENT NOTICE FILED. TELEPHONIC CASE MANAGEMENT CONFERENCE ON 9-30-25 AT 9:30 AM"
+    },
+    {
+      "date": "Sep 11, 2025",
+      "pdf": "",
+      "docket entry": "DEPOSIT RECEIVED FROM ARNOLD GRUBER LTD RECEIPT NO. CV511764 IN THE AMOUNT OF $323.00"
+    }
+  ],
+  "case_events": [
+    {
+      "text": "CASE TRANSFERRED FROM SUMMIT COUNTY COMMON PLEAS COURT WITH ORIGINAL PLEADINGS ATTACHED. NOTICE OF TRANSFER J QUAY BY ORDINARY MAIL; RICHARD ARNOLD BY ORDINARY MAIL; SHAWN WILSON BY ORDINARY MAIL; ANN WEHENER BY ORDINARY MAIL;",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO J QUAY",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO RICHARD ARNOLD",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO SHAWN WILSON",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO ANN WEHENER",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "ASSIGNMENT NOTICE FILED. TELEPHONIC CASE MANAGEMENT CONFERENCE ON 9-30-25 AT 9:30 AM",
+      "extracted_from": "ng-bind-html"
+    },
+    {
+      "text": "DEPOSIT RECEIVED FROM ARNOLD GRUBER LTD RECEIPT NO. CV511764 IN THE AMOUNT OF $323.00",
+      "extracted_from": "ng-bind-html"
+    }
+  ],
+  "documents": [
+    {
+      "type": "link",
+      "href": "/#/profile",
+      "text": "User Profile"
+    },
+    {
+      "type": "link",
+      "href": "#/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "efile",
+      "href": "#/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "link",
+      "href": "/assets/pdf/TAYLOR1.pdf",
+      "text": "Taylor Alert Form"
+    },
+    {
+      "type": "link",
+      "href": "/assets/pdf/do not buy 8-5-21.zip",
+      "text": "Do Not Buy List"
+    },
+    {
+      "type": "link",
+      "href": "#/admin/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "efile",
+      "href": "#/admin/efile",
+      "text": "E-File"
+    },
+    {
+      "type": "link",
+      "href": "/#/efile?start=true&caseNumber=2025CV01934",
+      "text": ""
+    },
+    {
+      "type": "efile",
+      "href": "/#/efile?start=true&caseNumber=2025CV01934",
+      "text": ""
+    }
+  ],
+  "json_data": {
+    "raw_json_explorer": "{+case: {...year: \"2025\",type: \"CV\",no: \"01934\",full: \"2025CV01934\"},+dates: {...filing: \"2025-09-02T00:00:00.000Z\",disposition: null},+balance: {...total: 226.92,costs: 226.92,paid: 0,+costBreakdown: [...]},+sentence: {...costs: 226.92,costsSuspended: 0},_id: \"68b7171387c12706ac296ca0\",key: 149155,court: \"CPC\",type: \"CV\",caption: \"TRIDENT RESTORATION LLC VS GREGORY A DONAHUE\",sealed: false,+participants: [...+ {...type: \"P\",+attorneys: [...+ {...+name: {...first: \"J\",middle: \"ALEX\",last: \"QUAY\",firm: \"BUCKINGHAM DOOLITTLE AND BURROUGHS LLP\"},+address: {...line1: \"3800 EMBASSY PARKWAY SUITE 300\",line2: null,city: \"AKRON\",state: \"OH\",zip: \"44333\"},+phone: {...+other: [...],work: \"330-376-5300\",fax: null},_id: \"5845e1e5c3a6dc2885b795aa\",created: \"2016-12-05T21:53:41.726Z\",updated: \"2025-09-18T14:45:35.169Z\",supremeCourtNo: \"0085130\",email: null,__v: 0,$$hashKey: \"object:1867\"}],+address: {...line1: \"228 S THOMAS ROAD\",line2: null,city: \"TALLMADGE\",state: \"OH\",zip: \"44278\"},+name: {...first: null,middle: null,last: \"TRIDENT RESTORATION LLC\",suffix: null,full: \"TRIDENT RESTORATION LLC\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:1870\"},+ {...type: \"D\",+attorneys: [...+ {...+name: {...first: \"RICHARD\",middle: \"WAYNE\",last: \"ARNOLD\",firm: \"ARNOLD GRUBER AND HAREN LTD\"},+address: {...line1: \"4580 STEPHENS CIRCLE NW SUITE 100\",line2: null,city: \"CANTON\",state: \"OH\",zip: \"44718\"},+phone: {...+other: [...],work: \"330-563-4149\",fax: null},_id: \"55b373431e6fbaea78dcb392\",created: \"2015-07-25T11:30:11.110Z\",updated: \"2025-09-18T04:03:20.550Z\",supremeCourtNo: \"0063367\",email: \"RARNOLD@ASALAWFIRM.COM\",__v: 0,$$hashKey: \"object:1876\"},+ {...+name: {...first: \"SHAWN\",middle: \"ANETTE\",last: \"WILSON\",firm: \"ARNOLD GRUBER AND HAREN LTD\"},+address: {...line1: \"4580 STEPHENS CIRCLE NW SUITE 100\",line2: null,city: \"CANTON\",state: \"OH\",zip: \"44718\"},+phone: {...+other: [...],work: \"330-563-4149\",fax: null},_id: \"55b38ea6fea5362b7953a948\",created: \"2015-07-25T13:27:02.897Z\",updated: \"2025-09-18T04:02:01.316Z\",supremeCourtNo: \"0069558\",email: null,__v: 0,$$hashKey: \"object:1877\"},+ {...+name: {...first: \"ANN\",middle: \"LYNN\",last: \"WEHENER\",firm: \"ARNOLD GRUBER AND HAREN LTD\"},+address: {...line1: \"4580 STEPHENS CIRCLE NW SUITE 100\",line2: null,city: \"CANTON\",state: \"OH\",zip: \"44718\"},+phone: {...+other: [...],work: \"330-563-4149\",fax: null},_id: \"564a6ab1f399bcfa488545ee\",created: \"2015-11-16T23:45:53.165Z\",updated: \"2025-09-18T04:03:20.554Z\",supremeCourtNo: \"0063216\",__v: 0,email: \"ALWEHENER@DAYKETTERER.COM\",$$hashKey: \"object:1878\"}],+address: {...line1: \"10844 EIGHT CORNER SCHOOLHOUSE RD\",line2: null,city: \"MAGNOLIA\",state: \"OH\",zip: \"44643\"},+name: {...first: \"GREGORY\",middle: \"A\",last: \"DONAHUE\",suffix: null,full: \"DONAHUE, GREGORY A\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:1871\"}],+dockets: [...+ {...key: 4315549,date: \"2025-09-02T00:00:00.000Z\",seq: 1,code: null,text: \"CASE TRANSFERRED FROM SUMMIT COUNTY COMMON PLEAS COURT WITH ORIGINAL PLEADINGS ATTACHED. NOTICE OF TRANSFER J QUAY BY ORDINARY MAIL; RICHARD ARNOLD BY ORDINARY MAIL; SHAWN WILSON BY ORDINARY MAIL; ANN WEHENER BY ORDINARY MAIL;\",_id: \"68c63e1d3b2fa1bf1018894e\",image: true},+ {...key: 4315551,date: \"2025-09-03T10:48:37.000Z\",seq: 2,code: \"9991\",text: \"CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO J QUAY\",_id: \"68c63e1d3b2fa1bf1018894f\",image: false},+ {...key: 4315552,date: \"2025-09-03T10:48:37.000Z\",seq: 3,code: \"9991\",text: \"CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO RICHARD ARNOLD\",_id: \"68c63e1d3b2fa1bf10188950\",image: false},+ {...key: 4315553,date: \"2025-09-03T10:48:37.000Z\",seq: 4,code: \"9991\",text: \"CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO SHAWN WILSON\",_id: \"68c63e1d3b2fa1bf10188951\",image: false},+ {...key: 4315554,date: \"2025-09-03T10:48:37.000Z\",seq: 5,code: \"9991\",text: \"CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO ANN WEHENER\",_id: \"68c63e1d3b2fa1bf10188952\",image: false},+ {...key: 4317501,date: \"2025-09-09T00:00:00.000Z\",seq: 6,code: \"8599\",text: \"ASSIGNMENT NOTICE FILED. TELEPHONIC CASE MANAGEMENT CONFERENCE ON 9-30-25 AT 9:30 AM\",_id: \"68c63e1d3b2fa1bf10188953\",image: true},+ {...key: 4318008,date: \"2025-09-11T00:00:00.000Z\",seq: 7,code: \"CASH\",text: \"DEPOSIT RECEIVED FROM ARNOLD GRUBER LTD RECEIPT NO. CV511764 IN THE AMOUNT OF $323.00\",_id: \"68c63e1d3b2fa1bf10188954\",image: false}],+hearings: [...+ {...key: 249857,date: \"2025-09-30T13:30:00.000Z\",dateWithoutTime: \"2025-09-30T00:00:00.000Z\",type: \"HRG\",_id: \"68c63e1d3b2fa1bf10188955\"}],+costs: [...+ {...key: 4667094,description: \"ISSUING\",amount: 12,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf10188956\"},+ {...key: 4666792,description: \"CLERK\",amount: 25,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf10188957\"},+ {...key: 4666793,description: \"DATA COST\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf10188958\"},+ {...key: 4666794,description: \"H.B. 171 (LEGAL AID)\",amount: 25.74,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf10188959\"},+ {...key: 4666795,description: \"H.B. 171 (CLERK)\",amount: 0.26,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895a\"},+ {...key: 4666796,description: \"CLERK DATA COSTS\",amount: 20,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895b\"},+ {...key: 4666797,description: \"COURT RESOLUTION FEE\",amount: 60,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895c\"},+ {...key: 4666798,description: \"COMPLAINT - COURT\",amount: 65,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895d\"},+ {...key: 4666799,description: \"SECURITY\",amount: 10,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895e\"},+ {...key: 4667095,description: \"POSTAGE\",amount: 2.92,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895f\"}],+receipts: [...+ {...amount: 323,date: \"2025-09-11T00:00:00.000Z\",receiptNo: \"CV511764\",+detail: [...],_id: \"68c63e1d3b2fa1bf10188960\"}],+charges: [...],+parentCases: [...],+childCases: [...],scCode: \"H\",judge: \"54be8ba4fc99ccdb0adff359\",updated: \"2025-09-14T04:01:33.999Z\",created: \"2025-09-02T16:10:59.532Z\",__v: 0,restangularEtag: \"W/\"1710-zGu+MjbQyBn5I/eCvOzY7j3Igrg\"\",route: \"case\",reqParams: null,restangularized: true,fromServer: true,+parentResource: {...route: \"court\",parentResource: null,_id: \"CPC\"},restangularCollection: false}",
+    "case_number_from_json": "2025CV01934",
+    "filing_date": "2025-09-02T00:00:00.000Z",
+    "numeric_values": [
+      "2025",
+      "01934",
+      "44333",
+      "0085130",
+      "44278",
+      "44718",
+      "0063367",
+      "44718",
+      "0069558",
+      "44718",
+      "0063216",
+      "44643",
+      "9991",
+      "9991",
+      "9991",
+      "9991",
+      "8599"
+    ]
+  },
+  "raw_text_content": [
+    "Briefcase",
+    "Complaints / Booking",
+    "Judges",
+    "Service Monitor",
+    "Case Information",
+    "Assigned to Judge Heath in Stark County Common Pleas Court",
+    "Filed by",
+    "Filed by",
+    "This case is sealed.",
+    "Case Type",
+    "Filed On",
+    "Case Status",
+    "Open Case",
+    "Balance",
+    "Lower Court Case Info",
+    "Case #",
+    "Assigned to Judge",
+    "Panel Judges",
+    "Attorney",
+    "Plaintiff",
+    "Attorney Details",
+    "Attorney #",
+    "Defendant",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Attorney Details",
+    "Attorney #",
+    "Case Status",
+    "Open Case",
+    "Attorney",
+    "Attorney Details",
+    "Attorney #",
+    "Balance",
+    "DEFENDANT IS IN STARK COUNTY JAIL",
+    "Case Financials",
+    "COURT RESOLUTION FEE",
+    "COMPLAINT - COURT",
+    "CASE TRANSFERRED FROM SUMMIT COUNTY COMMON PLEAS COURT WITH ORIGINAL PLEADINGS ATTACHED. NOTICE OF TRANSFER J QUAY BY ORDINARY MAIL; RICHARD ARNOLD BY ORDINARY MAIL; SHAWN WILSON BY ORDINARY MAIL; ANN WEHENER BY ORDINARY MAIL;",
+    "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO J QUAY",
+    "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO RICHARD ARNOLD",
+    "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO SHAWN WILSON",
+    "CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO ANN WEHENER",
+    "ASSIGNMENT NOTICE FILED. TELEPHONIC CASE MANAGEMENT CONFERENCE ON 9-30-25 AT 9:30 AM",
+    "{+case: {...year: \"2025\",type: \"CV\",no: \"01934\",full: \"2025CV01934\"},+dates: {...filing: \"2025-09-02T00:00:00.000Z\",disposition: null},+balance: {...total: 226.92,costs: 226.92,paid: 0,+costBreakdown: [...]},+sentence: {...costs: 226.92,costsSuspended: 0},_id: \"68b7171387c12706ac296ca0\",key: 149155,court: \"CPC\",type: \"CV\",caption: \"TRIDENT RESTORATION LLC VS GREGORY A DONAHUE\",sealed: false,+participants: [...+ {...type: \"P\",+attorneys: [...+ {...+name: {...first: \"J\",middle: \"ALEX\",last: \"QUAY\",firm: \"BUCKINGHAM DOOLITTLE AND BURROUGHS LLP\"},+address: {...line1: \"3800 EMBASSY PARKWAY SUITE 300\",line2: null,city: \"AKRON\",state: \"OH\",zip: \"44333\"},+phone: {...+other: [...],work: \"330-376-5300\",fax: null},_id: \"5845e1e5c3a6dc2885b795aa\",created: \"2016-12-05T21:53:41.726Z\",updated: \"2025-09-18T14:45:35.169Z\",supremeCourtNo: \"0085130\",email: null,__v: 0,$$hashKey: \"object:1867\"}],+address: {...line1: \"228 S THOMAS ROAD\",line2: null,city: \"TALLMADGE\",state: \"OH\",zip: \"44278\"},+name: {...first: null,middle: null,last: \"TRIDENT RESTORATION LLC\",suffix: null,full: \"TRIDENT RESTORATION LLC\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:1870\"},+ {...type: \"D\",+attorneys: [...+ {...+name: {...first: \"RICHARD\",middle: \"WAYNE\",last: \"ARNOLD\",firm: \"ARNOLD GRUBER AND HAREN LTD\"},+address: {...line1: \"4580 STEPHENS CIRCLE NW SUITE 100\",line2: null,city: \"CANTON\",state: \"OH\",zip: \"44718\"},+phone: {...+other: [...],work: \"330-563-4149\",fax: null},_id: \"55b373431e6fbaea78dcb392\",created: \"2015-07-25T11:30:11.110Z\",updated: \"2025-09-18T04:03:20.550Z\",supremeCourtNo: \"0063367\",email: \"RARNOLD@ASALAWFIRM.COM\",__v: 0,$$hashKey: \"object:1876\"},+ {...+name: {...first: \"SHAWN\",middle: \"ANETTE\",last: \"WILSON\",firm: \"ARNOLD GRUBER AND HAREN LTD\"},+address: {...line1: \"4580 STEPHENS CIRCLE NW SUITE 100\",line2: null,city: \"CANTON\",state: \"OH\",zip: \"44718\"},+phone: {...+other: [...],work: \"330-563-4149\",fax: null},_id: \"55b38ea6fea5362b7953a948\",created: \"2015-07-25T13:27:02.897Z\",updated: \"2025-09-18T04:02:01.316Z\",supremeCourtNo: \"0069558\",email: null,__v: 0,$$hashKey: \"object:1877\"},+ {...+name: {...first: \"ANN\",middle: \"LYNN\",last: \"WEHENER\",firm: \"ARNOLD GRUBER AND HAREN LTD\"},+address: {...line1: \"4580 STEPHENS CIRCLE NW SUITE 100\",line2: null,city: \"CANTON\",state: \"OH\",zip: \"44718\"},+phone: {...+other: [...],work: \"330-563-4149\",fax: null},_id: \"564a6ab1f399bcfa488545ee\",created: \"2015-11-16T23:45:53.165Z\",updated: \"2025-09-18T04:03:20.554Z\",supremeCourtNo: \"0063216\",__v: 0,email: \"ALWEHENER@DAYKETTERER.COM\",$$hashKey: \"object:1878\"}],+address: {...line1: \"10844 EIGHT CORNER SCHOOLHOUSE RD\",line2: null,city: \"MAGNOLIA\",state: \"OH\",zip: \"44643\"},+name: {...first: \"GREGORY\",middle: \"A\",last: \"DONAHUE\",suffix: null,full: \"DONAHUE, GREGORY A\"},+birth: {...date: null},+service: [...],$$hashKey: \"object:1871\"}],+dockets: [...+ {...key: 4315549,date: \"2025-09-02T00:00:00.000Z\",seq: 1,code: null,text: \"CASE TRANSFERRED FROM SUMMIT COUNTY COMMON PLEAS COURT WITH ORIGINAL PLEADINGS ATTACHED. NOTICE OF TRANSFER J QUAY BY ORDINARY MAIL; RICHARD ARNOLD BY ORDINARY MAIL; SHAWN WILSON BY ORDINARY MAIL; ANN WEHENER BY ORDINARY MAIL;\",_id: \"68c63e1d3b2fa1bf1018894e\",image: true},+ {...key: 4315551,date: \"2025-09-03T10:48:37.000Z\",seq: 2,code: \"9991\",text: \"CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO J QUAY\",_id: \"68c63e1d3b2fa1bf1018894f\",image: false},+ {...key: 4315552,date: \"2025-09-03T10:48:37.000Z\",seq: 3,code: \"9991\",text: \"CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO RICHARD ARNOLD\",_id: \"68c63e1d3b2fa1bf10188950\",image: false},+ {...key: 4315553,date: \"2025-09-03T10:48:37.000Z\",seq: 4,code: \"9991\",text: \"CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO SHAWN WILSON\",_id: \"68c63e1d3b2fa1bf10188951\",image: false},+ {...key: 4315554,date: \"2025-09-03T10:48:37.000Z\",seq: 5,code: \"9991\",text: \"CERTIFICATE OF MAILING FOR SERVICE ISSUED 09-02-2025 TO ANN WEHENER\",_id: \"68c63e1d3b2fa1bf10188952\",image: false},+ {...key: 4317501,date: \"2025-09-09T00:00:00.000Z\",seq: 6,code: \"8599\",text: \"ASSIGNMENT NOTICE FILED. TELEPHONIC CASE MANAGEMENT CONFERENCE ON 9-30-25 AT 9:30 AM\",_id: \"68c63e1d3b2fa1bf10188953\",image: true},+ {...key: 4318008,date: \"2025-09-11T00:00:00.000Z\",seq: 7,code: \"CASH\",text: \"DEPOSIT RECEIVED FROM ARNOLD GRUBER LTD RECEIPT NO. CV511764 IN THE AMOUNT OF $323.00\",_id: \"68c63e1d3b2fa1bf10188954\",image: false}],+hearings: [...+ {...key: 249857,date: \"2025-09-30T13:30:00.000Z\",dateWithoutTime: \"2025-09-30T00:00:00.000Z\",type: \"HRG\",_id: \"68c63e1d3b2fa1bf10188955\"}],+costs: [...+ {...key: 4667094,description: \"ISSUING\",amount: 12,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf10188956\"},+ {...key: 4666792,description: \"CLERK\",amount: 25,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf10188957\"},+ {...key: 4666793,description: \"DATA COST\",amount: 6,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf10188958\"},+ {...key: 4666794,description: \"H.B. 171 (LEGAL AID)\",amount: 25.74,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf10188959\"},+ {...key: 4666795,description: \"H.B. 171 (CLERK)\",amount: 0.26,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895a\"},+ {...key: 4666796,description: \"CLERK DATA COSTS\",amount: 20,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895b\"},+ {...key: 4666797,description: \"COURT RESOLUTION FEE\",amount: 60,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895c\"},+ {...key: 4666798,description: \"COMPLAINT - COURT\",amount: 65,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895d\"},+ {...key: 4666799,description: \"SECURITY\",amount: 10,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895e\"},+ {...key: 4667095,description: \"POSTAGE\",amount: 2.92,date: \"2025-09-02T00:00:00.000Z\",_id: \"68c63e1d3b2fa1bf1018895f\"}],+receipts: [...+ {...amount: 323,date: \"2025-09-11T00:00:00.000Z\",receiptNo: \"CV511764\",+detail: [...],_id: \"68c63e1d3b2fa1bf10188960\"}],+charges: [...],+parentCases: [...],+childCases: [...],scCode: \"H\",judge: \"54be8ba4fc99ccdb0adff359\",updated: \"2025-09-14T04:01:33.999Z\",created: \"2025-09-02T16:10:59.532Z\",__v: 0,restangularEtag: \"W/\"1710-zGu+MjbQyBn5I/eCvOzY7j3Igrg\"\",route: \"case\",reqParams: null,restangularized: true,fromServer: true,+parentResource: {...route: \"court\",parentResource: null,_id: \"CPC\"},restangularCollection: false}"
+  ],
+  "meta_information": {
+    "page_title": "",
+    "meta_tags": {
+      "description": "Stark County CJIS",
+      "author": "Stark County",
+      "HandheldFriendly": "True",
+      "MobileOptimized": "320",
+      "viewport": "width=device-width, initial-scale=1"
+    }
+  }
+}

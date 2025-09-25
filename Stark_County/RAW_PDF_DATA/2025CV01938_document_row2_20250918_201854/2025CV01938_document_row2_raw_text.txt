@@ -1,0 +1,1746 @@
+PDF FILE: 2025CV01938_document_row2.pdf
+EXTRACTION TIMESTAMP: 2025-09-18T20:18:24.412695
+FILE SIZE: 1893032 bytes
+PAGE COUNT: 19
+METHODS USED: PyPDF2, pdfplumber, OCR
+BEST METHOD: ocr
+================================================================================
+
+
+==================== OCR EXTRACTION ====================
+i
+=e
+STR CECOURR
+IN THE STARK COUNTY COURT OF COMMON PLEAS “ATV OND ;
+Stark County, Ohio U5 Sep 2
+“e Py 2: :
+0 4
+2750 EAST COTTONWOOD PKWY, STE 300 CIVIL COMPLAINT
+COTTONWOOD HEIGHTS, UT 84121 FOR MONEY Hartnett
+PLAINTIFF
+vs.
+MICHAEL BLYTHE
+2917 LONG AVENUE NE
+CANTON, OH 44705
+DEFENDANT.
+1. The Defendant entered into a loan agreement with Plaintiff on January 23, 2023 with account
+number ***#*#*3060, a copy of which is attached hereto.
+2. Plaintiff completed performance under the terms and conditions of the agreement.
+3. Defendant defaulted on the terms of the loan agreement by failing to pay as promised.
+4, Although demand for payment has been made, Defendant has failed to liquidate the balance due
+and owing.
+5. There is presently due and owing the sum of $26,300.94.
+WHEREFORE, Plaintiff prays for Judgment in the amount of $26,300.94 plus costs and all other
+proper relief.
+Shermeta Law Group, PLLC
+Date: 26.2025 Ainbeoly A. Kaamenck
+Tricia N. Méciejewski (0083441)
+Terri P. Gruca (0084810)
+Melinda B. Oviatt (0070631)
+Kimberly A. Klemenok (0069046) .
+Attorneys for Plaintiff
+P.O. Box 5016
+Rochester, MI 48308-5016
+E-mail: ohlit@shermeta.com
+File #073096
+
+i 7 ze THIS IS A COPY
+DocuSign Envelope ID; 7D4E6E07-2CCA-41EE-B723-0A21148A9783 Faas scopy dew ofthe Authoritative Copy held
+by the designated custodian
+SOFI PERSONAL LOAN TRUTH IN LENDING ACT DISCLOSURE
+Date: January 22, 2023
+BORROWER: CREDITOR:
+MICHAEL BLYTHE SoFi Bank, N.A.
+2917 Long Avenue NE 2750 East Cottonwood Pkwy, Suite 300
+Canton, OH 44705 Cottonwood Heights, UT 84121
+Men ANNUAL] Soe
+ANNUAL E INANCE CHARGE | AMOUNT FINANCED TOTAL OF
+| PERCENTAGE RATE | | (0 PAYMENTS&
+Tig cost ofyour credit as ihe: jollar atnount the | The amount of credit The dollar ggqunt om
+| le ee |
+CS gas scheduled’, Sk,
+ee SL “iuleoo
+Prepayments: Le SO 2, Estimates: -
+If you pay the Joan off early;fo zit have to pay ‘All numerical calculations except for the AutoPay
+apenalty. cn Bae Discount are estimates. The Annual Percentage Rate
+a 4 calculation assumes a 12 month 360 day
+& = a year
+Fixed Interesf/Rate: Thisis atbixed Interest Rate although interest will accrue daily based on the actual
+transaéliog, Your Fixed Interest Rate is 10.13%. Your number of days in the calendar year.
+Hixed Interest Rate will ngfthange over the term of See your Joan agreement for any additional
+fe loan. < ‘Slax wad information about nonpayment, default, any required
+A E payment in full before the scheduled date and
+en gy prepayment refunds and penalties.
+AutoPay Discount: JTEMIZATION OF AMOUNT FINANCED
+If you make monthly principal and interest payments | Amount Given to You
+by an automatic, monthly deduction from a savings | Directly $35,000.00
+or checking account, the Fixed Interest Rate will be
+reduced by (0.25%) for so long as you continue to Amount paid to other(s) ;
+make such automatic, electronic monthly payments. on your behalf:
+Amount Financed
+ti Rm ie
+Prepaid finance charges
+oo = (Origination Fee) fF = $0.00)
+Page 1/15
+Version Effective Date 5/11/2022
+
+DocuSi : z B723-0A2" THIS IS A COPY
+ign Envelope ID: 7DAESED7-2CCA41EE 114849763 This is a copy view of the Authoritative Copy held
+by the designated custodian
+Lender: bat prior to disbursement, or (if) by refusing to disburse loan
+proceeds to the holders of my Prior Debts if doing so is
+SOFTBANK, N.A. prohibited by law.
+2150 East Cotfonond Pkwy, Suite 300 4 Upiated Fael ann pated payed ination
+[Cottonwood Heights, OT 84121 showing that additional amounts remain owing on the Prior
+www.sofi.com Debis I bave identified for payoff, I will promptly pay the
+holders of my Prior Debts the additional arsounts that remain
+Borrower Name: owing on my Prior Debts and you will not be responsible in any
+way for paying off those amounts.
+MICHAEL BLYTHE 3. HOW I AGREE TO THE TERMS OF THIS LOAN. If
+‘you agree to make a Loan to me, you will send me a Difelosure
+Statement under the Federal Truth in Lending AGH\ The
+Loan Agreement for SoFi Bank, N.A. Personal Loan Discl State will tell me the Total en Amo nh the
+« ‘i The Disek Statement is inéarporated "Nereitezby Wahi
+This Loan Agreement applies to, and is a part of, my ra sa My con cation Saahis ii "Ac esiat
+‘Application. My signature on the Application certifies that I ea when a ee eS
+have read undersan and agree to this Loan Agena holders of my Prior Duis. To the, gxtent any'talemmation in the
+"ne Fe ae wise indicated, Disclosure StatGinent TaiaflictsSowith the infoiyystion in this
+hereunder, including the Borrower and any Co-Borrower/Joint Loan Aspens the, Disclosure State
+Applicant, unless the language refers to only one or the other. govems. FN
+‘The words “you,” “Youn” “yours,” end “Lender” mem SOFI <@%_ puriiTIONSeA,
+BANK, N.A., Cottonwood Heights, Utah, its successors and Sa SSO SES nA oolicati .
+_ nd 2g pplisation” mégiy the Application, whether in paper ot
+assigns, and any other holder of my Loan. & elect, ofp, which Incorporates this Loan Agreement, by
+=] which I request that you make a Loan to me, and agree to repay
+A. AGREEMENT TO PAY =~ &- bat gree tc
+agree to pay you, or YOUR SUCCESSORS ORIASSIGNS, Seonuat a you make on the terms set forth in this Leen
+the sum of the total principal amognlelighe Loa 2. “Disbursement Date” means the date you issue money to
+includes an amount equal to the LaifrOriginalign Fee, if #6) tne or to the holders of my Prior Debts.
+desorbed in the Discos a ami under HS, 5° “pisclvare Statement” means te clas-end consumer
+ca in a Leonedeheiitll intetes@0N" the “Tl Mt oat credit disclosure statement as required by the federal Truth-in-
+‘Amount; interest pany unpaid a SP rest added to the Lending Act provided to me in connection with the Loan.
+seyany unpaeEee - 4. “Co-Borrower/Joint Applicant” means for purposes of
+Total Loan Ampiint; reasonable costs pf collection and this Agreement, a co-borrower or joint applicant.
+a ae fees, chafges andiposts as provided in 5. “Loan? means all sums disbursed to me or the holders of
+hig Hoan Abivemeee £ my Prior Debts, all amounts added to the principal balance,
+fe 5 tie including any loan origination fee, and all interest and other
+I, IMPORTANT -REABSTHIS CAREFULLY, amounts due as provided in this Loan Agreement
+14, By completfag and signing the Application, and submiiting 6. “Loan Amount Requested” means the dollar amount of
+it Tezyou, eithees eotly or through some other person, I am the Loan req a by me in my Application,
+req. esting tiihyou make @ Loan to me on the terms described 1 MA ” this Loan A\ ent setting the
+in this Loan Agreement and in an amount equal to all or part of terms applicat te to my Lom, ‘The Te 6 AY ” also
+the Loan Amount Requested. When you receive my includes the Application and the Disclosure Statement relating
+‘Application, you are not agreeing to Jend me money. You have to the Loan I obtain subject to the terms of this Ay t In
+the right not to make a Loan or to lend an amount less than the the event of any inco IE es bebween eis L
+Loan Amount Requested. If you decide to make a Loan to me, “Agreement and the Disclosure Statement, the terms of the
+you will disburse the Loan funds either @) directly to me Disclosure Statement shall govern.
+Zrectronically of by sending a check to me, or (b) directly to the ae oment Peri the petiod begiming on the
+eareie wepon anal debts as specified by me in Disbursement Date and continving for the number of scheduled
+my AP} ion ). * : "
+AE ee Tay application witht any fee or penalty installment payments as set forth in my Disclosure Statement.
+rior to funding of the loan, as long as 1 provide you with D. INTEREST
+______.__ifisfent advance natice to stop the loan funding. 7 ST soni . ;
++= ~3)"Desieasng the Total Lan Amoiunt~ You-can-decrease the=—-- 1 decease cx sieare tan anne oe
+Total Loan Amount (j) based on updated payof? information Disclosure Statement for the term of my Loan, on the principal
+you subsequently ose onthe PiorDebtsThavedeatfied in ange of my Loan oustanding fom tne to tne. Ire wil
+my Application, (i) if 1 ask you in writing to remove a Prior be calculated on a daily simple interest basis according to the
+Debt from this Loan afer I provide this signed Loan Agresmest ste oe aces each day during the tenn ofthe
+Page 2/15
+Version Effective Date 5/11/2022
+
+: € THIS IS A COPY
+DocuSign Envelope ID: 7D4E6E07-2CCA-41EE-B723-0A21148A9783 caisiee copy view of fhe Authorttative Copy eld
+by the designated custociian :
+Loan. The daily interest rate will be equal to the annual interest using periods in which I have enabled payroll direct deposits -
+rate in effect on that day, divided by the actual number of days of at Jeast $1,000/month to a Direct Deposit Account in -
+in that calendar year. accordance with SoFi’s reasonable procedures and requirements
+2. Capitalization —I agree that you may, at your option, and to be determined at SoFi’s sole discretion. This discount will be
+unless otherwise prohibited by applicable law, add all accrued ost during periods in which SoFi determines I have tuned off
+and unpaid interest to the principal balance of my Loan direct deposits to my Direct Deposit Account. 1 am not required i
+(“capitalized interest”) at the end of any authorized period of to enroll in direct deposits to receive a Loan.
+forbearance. In all cases, thereafter, interest will accrue on the
+new principal balance. In addition, to the extent permitted by F. ORIGINATION FEE i
+applicable law, if 1 am in default on my Loan, you may, at your ‘You may charge me a loan origination fee when loan proceeds i
+option, add all accrued and unpaid interest to the principal are disbursed. The total amount of the estimated loan '
+balance of my Loan upon such default. Thereafter, interest will origination fee, if any, will be disclosed to me on my Disclosure
+aceme on the new principal balance at the Fixed Interest Rate. Statement. The amount of the loan origination fee, if any, will :
+3. Calculation — The Fixed Interest Rate will be identified on ‘be deducted from my loan proceeds and paid to the Lender i
+the Disclosure Statement you send me. If my loan has a Fixed when my Loan is disbursed. If I prepay this Loan in full or in |
+Interest Rate it will not increase or decrease over the life of my part af any time, I understand that I will not be entitled to a j
+Loan. if at any time the Fixed Interest Rate as provided in this refund of any part of this loan origination fee unless requfired by i
+Section is not permitted by applicable law, interest will accrue law. S i
+at the highest rate allowed by applicable law. a © L
+G. RIGHT TO PREPAY ee, i
+E, TERMS OF REPAYMENT T have the right to prepay all or any gixt of my'Zipani“akanyetir L
+1. Repayment Poriod - The Repayment Period will begin on without penalty. Any partial pifimentepill be ipleditetegninst i
+the Disbursement Date and will continue for the period my Loan Balance as descx ed'in Sections, WA Ey i
+specified in the Disclosure Statement, The amounts shown on = a we . |
+my monthly statements will be consecutive monthly H. FORBEARANCES, Ps eS |
+installments of principal and interest in approximately equal ‘You may gis mea, forbegiadirin ‘three (3) monthrincrements if {
+amounts over the number of months in the Repayment Period. Jam tempOfarily Utable tamake my schéduled loan payments i
+Daring the Repayment Period, you will send me monthly _for unemplisjment “Gkguests far foybafatice must be submited ;
+statements electronically (showing Total Loan Amount and the iq accordance witli, you Gestonable procedures and i
+amount of my monthly payment that is due), I will make Teqiizements3 and fesdecision to grant my request for H
+monthly payments in the amounts and no Jater than the payméat forbeszance ‘Shall be solély at your discretion. During ony i
+due dates shown on my electronic billing statements until] period “tf, fatbearance, regularly scheduled payments of i
+| hhave paid all of the principal and interest and anyother charges pfincipal ofBiy Loan may be deferred to the extent permitted |
+| I may owe on my Loan. a, eRe, dy applicable law. Except as described above, I understand that i
+| 2. Amounts Owing at the End of theStepapment Pertgd; T will remain responsible for all interest accruing during any }
+| Since interest accrues daily upon.dk@Aitipaid piiiicipal balanee, period of forbearance and thet to the extent permitted by i
+of my Loan, if I make payments liek my payment due dates, 12 applicable law you may add any interest that 1 do not pay Hl
+may owe additional intergstelf I ha¥esnoL paid other fees and™” during any forbearance period to the principal balance as :
+charges, 1 will also,<iye additinital atglints for those fees and described in Section D.2. 1 understand that any periods of :
+charges. In such céfes you will iggreastithe amount of my last forbearance will extend my Repayment Period as defined in :
+monthly payment the amount eessaryete repay my Loan in Section E.1 unless prohibited by applicable law. |
+3Z Application OfRayments Fo the extent permitted by L_ COLLECTION COSTS :
+dpplicable law, payimebis..will@he applied first to fees and Unless prohibited by applicable law, I agree to pay you all i
+Gligrges, then tqfaccried Sinterest to the date payment is amounts, including reasonable attomeys’ fees, and collection i
+Egtived, and thelgany remainder to the principal balance of my agency, court and other collection costs that you incur in i
+ORE a collecting or enforcing the terms of my Loan (collectively, :
+4, “BatjgyfGe' Benefits — 1 may be entitled to the following “Collection Costs") to the extent permitted by applicable law. i
+borrower benefit by meeting the criteria listed below: The Collection Costs that I agree to pay may also include fees i
+Electronic Payment Benefit (AutoPay): If 1 agree to make and costs incurred in connection with any appellate or i
+monthly principal and interest payments by an automatic, bankruptcy proceedings to the extent permitted by applicable :
+monthly deduction from a savings or checking account and law. i
+follow your procedures to do so, my Fixed Interest Rate will be :
+reduced by 0.25% for so long as I continue to make such J. DEFAULT
+automatic, electronic monthly payments. This benefit will To the extent permitted by applicable Jaw, I will be in default
+discontinve and be lost for periods in which I do not pay by and you have the right to give me notice that the whole
+automatic deduction from my savings or checking account. This outstanding principal balance, accrued interest, and all other
+benefit is suspended during periods of forbearance. Direct amounts payable to you under this Agreement, are duc and
+Deposit Discount: To be eligible to potentially receive an payable at once (subject to any applicable law which may give
+___.. additional, 0.25% interest rate reduction for setting up direct me aright to cure my default) ift (1) I fail to make any monthly
+~~ —~Genosit with a SOFT Checking and Savinigs-account offered by---—— “payment to:you- within thirty (30).days-of-its.due date; or (Q)-Lo =
+SoFi Bank, N.A. or cligible cash management account offered fail to notify you in writing of a change in my name, address,
+by SoFi Securities, LLC (‘Direct Deposit Account”), I must telephone number, or employment status; or (3) I become the
+have an open Direct Deposit Account within 30 days of the subject of proceedings under the United States Bankruptcy
+funding of my Loan. Once eligible, I will receive this discount Code or assign my assets for the benefit of my creditors; or (4) 1
+Page 3/15
+Version Effective Date 5/11/2022
+|
+
+ic : 2CCA-4 THIS IS A COPY
+Doousign Envelope ID: 7D4ESEO7 NEE-E7ZS-0A21 140A8783 This is a copy view of the Authoritative Copy held
+by the designated custoctian .
+break any of my other agreements in my Application or this INCLUDING THIS AGREEMENT, WILL BE GOVERNED _
+‘Agreement; or (5) I make any false, misleading or materially BY UTAH LAW, WITHOUT REGARD TO CONFLICT OF ps
+incomplete statement in applying for this Loan, or to you at any LAW RULES, except that Section P (Arbitration Agreement) is °
+time during the Repayment Period; or (6) I am declared legally governed by the Federal Arbitration Act and not by any state
+incompetent or incapacitated. If I default, you may add all Taw governing arbitration.
+accrued and unpaid interest and other amounts to the principal 2, I agree to update the information on my Application
+balance of my Loan upon such default as described in Section whenever you ask me to do so.
+D.2. If] default, I will be required to pay interest on this Loan 3, My fesponsibility for paying my Loan is unaffected by
+soarging fer default at the same rate of interest applicable to your failure to notify me that a required payment has not been
+this Loan prior to my default. made, You may delay, fail to exercise, or waive any of your :
+rights on any occasion without losing your entitlement to
+K. NOTICES exercise the right at any future time, or on any future occasion.
+1. will send written notice to you within ten (10) days after You will not be obligated to make any demand upon me, send
+any change in my name, address, e-mail address, telephone me any notice, present my Application to me for payment or
+number or employment status, I will send such written notice to make protest of non-payment to me before suing to collect my :
+SOFI BANK, N.A., 2750 East Cottonwood Pkwy, Suite 300, Loan if I am in default, and to the extent permitted by i
+Cottonwood Heights, UT 84121, or any future address or applicable law, Lhereby waive any right I might otherwise have i
+electronic method you provide me. to require such actions. Without losing any of your rights undes :
+2. Any communication between you and the Borrower or any this Agreement, you may accept late payments or ‘partial i
+Co-Borrower/Joint Applicant will be binding on the Borrower payments. I will not send you partial payments mifked i
+and any Co-Borrower/loint Applicant and all disclosures “paid in full?” “without recours@or witli offre, sitiilar i
+provided by you to the Borrower or Co-Borrower/Joint language unless those payménts ir@ymarked fo Feanent i
+Applicant will be deemed simultaneously received by all handling and sent togSOFI BANKANA) 275039 |
+patties, Any notice required to be given to me by you may be Cottonwood Pkwy, Suite 300, Cottonwepd’ Heights, U L
+given to the Borrower or any Co-Borrower/Joint Applicant and 84121, or to sgh other, addres$sa? electroniiapethod as T i
+shall be binding on, and deemed received by, the Borrower and may be gixgn ittthe fu yas” all |
+any Co-Borrower/Joint Applicant will be effective when mailed 4. TCPA Consent - Néyithstandinggeny current or prior :
+by first class mail to the latest address you have for me, or _clection tolopt in Or-Ogt ouk GE zeceifing telemarketing calls or i
+when transmitted by electronic communication to the latest e- ESMS mestigies (including YExGmessazes) from you, your :
+mail address you have for me. nughts, repieentativeSpfiiliates or anyone calling on your i
+a behalfel.expressly consent to be contacted by you, your agents, i
+L. CREDIT REPORTING AND INFORMATION | represehigtisgs, affiliates, or anyone calling on your behalf for i
+SHARING ae ff any end allpuitposes arising out of or relating to my Loan, at :
+1, You or your agents may report informatiorcaBout inty any telephone number, or physical or email or electronic i
+account to credit burcaus, Late paymefiispaitssed paymigutts address 1 provide or at which I may be reached. Telephone :
+or other defaults in my accoupfigmay be reflected in mys, numbers I provide include those 1 give to you, those from i
+credit report. Le ss eS which 1 or others contact you with regard to my account, or i
+2. Tumderstand that theeteporting Af infefinstion about my” which you obtain through other means. I agree you may contact :
+account to credit repiting apuiuies Iiydversely affect my me in any way, inclding SMS messages (including text i
+credit rating and mgability to get@ther Bedi. messages) calls using prerecorded messages or artificial voice, t
+3. Talso agree tiat you may report mysiame, the fact that I and calls and messages delivered using automatic telephone :
+hayestiieiea.Loagfrom SOFI BANK, NA; and information dialing systems (auto-dialer) or an automatic texting system. :
+akigut my paymen(shistory on Ay account, including if T ‘Antomated messages may be played when the telephone is :
+default, to investorsavha.qwfya participation interest or answered, whether by me or someone else. Jn the event that an E
+ther interest inafty Loain=— agent or representative calls, he or she may also leave a E
+= ES message on my answering machine, voice mail, or send one via i
+SSIOINT AND SEVERAL LIABILITY text. 1 consent to receive SMS messages (including text
+1, SEuEUability of any Co-Borrower/Joint Applicant to repay messages), calls and messages (including prerecorded and :
+this loan in full is in addition to and not in liea of the artificial voice and autodialed) from you, your agents, .
+obligations of the primary Borrower to repay the loan in full. representatives, affiliates or anyone calling on your belulf at the i
+The Co-Borrower/Joint Applicant agrees to abide by the terms specific number{s} I have provided to you, or nunabers you can
+and conditions of this Agreement or any other documents reasonably associate with my loan (through skip-trace, caller ID
+provided or executed as part of the application process as if an capture or other means), with information or questions about i
+original signatory. your application or loan. I certify, warrant and represent that the :
+2. Lender has sole discretion to proceed against both the telephone numbers that I have provided to you are my contact
+Borrower and any Co-Borrower/Joint Applicant to recover all numbers, Lrepresent that I am permitted to receive calls at each :
+the amounts due under this Loan Agreement. Further, you can of the telephone numbers I have provided to you. I agree to
+accept instructions from the Borrower or any promptly alert you whenever I stop using a particular telephone
+Co-Borrower/Joint Applicant. number. I also consent to you and your agents, represeatatives,
+= ae affiliates or anyone calling on your behalf to communicate with
+—-= fap ETTONAL AGREEMENTS: —"---- —-— ~~ +--+ ~any=persons=Tisted inmy_Application .0s_employment and LS
+1. I understand that you are located in Utah and that my personal references. YOU AND YOUR AGENTS, 7s
+Application will be entered into in the same state REPRESENTATIVES, AFFILIATES AND ANYONE
+CONSEQUENTLY, UNLESS PROHIBITED BY CALLING ON YOUR BEHALF MAY USE SUCH MEANS
+APPLICABLE LAW, THE PROVISIONS OF MY LOAN, OF COMMUNICATION DESCRIBED IN THIS SECTION
+Page 4/15
+Version Effective Date 5/11/2022
+
+. THIS IS A COPY
+DocuSign Envelope ID: 7DAE6E07-2CCA-41EE-B723-0A21148A9783 . This Is a copy view of the Authoritative Copy hetd
+by the designated custodian .
+EVEN IF I WILL INCUR COSTS TO RECEIVE SUCH transactions or accounts); and (4) any participation fee charged -
+PHONE MESSAGES, TEXT MESSAGES, E-MAILS OR (other than certain participation fees for a credit card account). -
+OTHER MEANS. To obtain an oral statement regarding the Military Annual
+5. Call Recording — I agree that you and your agents, Percentage Rate and a description of the payment obligation, I
+representatives, affiliates or anyone calling on your behalf may may call the following toll-free phone number: (855) 731-5709.
+contact me on a recorded line. 14. IfT sign this Loan Agreement electronically, then: (?) You
+6. I may not assign my Loan Agreement (including my agree to keep an electronic record of the signed Loan
+Application) or any of its benefits or obligations. You may ‘Agreement and provide a printed copy to me upon request, and
+assign my Loan Agreement (including my Application) at any i) 1 agree to download and print a copy of this Loan
+time. The terms and conditions of my Loan Agreement apply to, Agreement for my records when I sign it I understand and
+bind, and inure to the benefits of your successors and assigns. agree that my clectronic signature or a facsimile of my i
+7. f any provision of this Agreement is held invalid or signature will be just as valid as my handwritten signature on a
+unenforceable, that provision shall be considered omitted from paper document. :
+this Agreement without affecting the validity or enforcesbility 15. NOT NEGOTIABLE. This Loan Agreement is not a i
+of the remainder of this Agreement. promissory note or other “instrument” (as such term is defined i
+8. A provision of this Agreement may only be modified if in Article 9 of the Uniform Commercial Code). The delivery or i
+jointly agreed upon in writing by you and me. possession of this Loan Agreement shall not be effegiive to i
+9. All parties to this Loan Agreement agree to fully cooperate transfer any interest in the Lender’ rights under thiLoan :
+and adjust all typographical, computer, calculation, or clerical Agreement or to create or affect any priorityBi an intépeist in H
+errors discovered in any or all of the Joan documents including the Lender's rights under this Loan Agreeme Goer an Povher i
+the Loan Agreement and Disclosure Statement. In the event this interest in the Lender's rights underdis Loan Aeresment. Va i
+procedure is used, I will be notified and receive a corrected a > 2 Be i
+copy of the changed document. 0. CERTIFICATIONSZAND AUTHORIZATIONS? OF :
+10, All payments on my Loan will be made in United States BORROWER ‘ E ae |
+dollars, and if paid by check or draft, drawn upon a financial 1. I declare wider penalty of.oStjury underdic}laws of the i
+institution located in the United States. My obligation to make United States 0 ca dhaGhie following is trie’ and correct. :
+monthly payments in accordance with Section E.1 is not T certify tljat the GRformatign containgdgin my Application is i
+affected by any withholding taxes required to be paid under any _true, compiele andiubyrect Yahthe,biGSt'OF my knowledge and :
+foreign law, and notwithstanding any such law that requires belief and if fnade im cd falthesfecertfy that the loan proceeds |
+withholding taxes on my payments under my Loan, I agree to Wabgnly beused os ‘personal, family, or household L
+make all required payments under this Loan to you or aff expenses anhot for te, business purposes, investment, i
+subsequent holder. | purchasogiefisecurities, post-secondary education or short-term i
+11. My failure to receive a coupon book or statemer it whetfick bridge finatieng :
+electronically or by mail does not relieve me.of miy-abligatin 2. 1 authorize you or your agents to: (1) gather and share :
+to make any required loan paymentsig@isegudance Witizslie from time to time credit-related, employment and other :
+tems and conditions of this Agre aE ach Ss information about me (including avy information from the Loan :
+12. Limits on Interest, Foes, Chatéesor Costs 2's law which, Agreement or about this Loan or my payment history) from and i
+applies to this Loan and.whiah. sets maximuntfimits on interest,” with consumer reporting agencies, and others in accordance :
+fees, charges, or cosifeollected gr.to b sgpilected in connection with applicable law; (2) respond to inquiries from prior or L
+with this Loan exogéd permitted Tats, Hien: subsequent lenders or holders or loan servicers with respect to :
+(@) Any such inléfest, fees, charges or Wotts shall be reduced my Loan and related documents; and (3) release information
+by theamlins negessary to compliswith The permitted limits, and make inquiries to the persons 1 have listed in my i
+andp(b) any’ sumsualzeady collegigd from me which exceed Application as employers and references, My authorization F
+fefmitted limits will’tisrefand@ito me. You may choose to under this Section O applies to this Loan, any future loans that i
+tmuke the refunds educimgthe amounts I owe under this may be offered to me by you, any updates, renewals or t
+Kgreement. extensions of this Loan that may be offered to me, any hardship :
+GE MILITARS)LENDING ACT: If I am 2 member of the forbearance of this Loan or any future loans that may be :
+armsictitexscor a dependent of such member covered by the requested by me, and for any review or collection of this Loan
+federal Military Lending Act, then any provision of this Loan, or any future loans that may be offered to me. I understand that
+including the terms in this Agreement, that is not permitted or a.credit report is obtained for this loan request. Tf you agree to
+enforceable against me under the Military Lending Act shall not make this Loan to me, a consumer credit report may be
+apply to me. If I would like more information about whether I requested or used in connection with renewals or extensions of
+am covered by the Military Lending Act, I may contact you at any credit for which I have applied, reviewing my Loan, taking
+(855) 731-5709. IF 1 AM COVERED BY THE MILITARY collection action on my Loan, or legitimate purposes associated
+LENDING ACT, THEN THE FOLLOWING APPLIES: with my Loan. If I live in a community property state, I
+Federal Jaw provides important protections to members of the authorize you to gather credit- related information from others *
+‘Armed Forces and their dependents relating to extensions of about my spouse. If I ask you, you will tell me if you have
+consumer credit. In gencral, the cost of consumer credit to 3 requested information about me (or about my spouse if
+member of the Armed Forces and his or her dependents may not applicable) from a consumer reporting agency and provide me
+exceed an annual percentage rate of thirty-six percent (36%). -_with the name and address of any agency that furnished you
+= -- = = —- Tei Sane tite'ielude, as applicable tothe credit transaction or-- ~~~ -with wreport.=-— = ss
+account: (1) the costs associated with credit insurance 3. I authorize you and your agents to verify my Social ——
+premiums; (2) fees for ancillary products sold in connection Security number with the Social Security Administration (SSA)
+with the credit transaction; (3) any application fee charged and, if the number on my loan record is incomect, then 1
+(other than certain application fees for specified credit authorize SSA to disclose my correct social security number to
+Page S/1S
+‘Version Effective Date 5/11/2022
+
+i : = THIS IS A COPY
+DoouSign Envelope ID: 7D4E6EO7-2CCA-41EE-B723-0A21148A9783 cea le copy view of the Authorttatlve Copy held
+by the designated custodian .
+these persons. that disputes about the validity or enforceability of the Loan ~
+Agreement as a whole are for the arbitrator to decide. :
+THIS LOAN AGREEMENT CONTAINS AN ARBITRATION
+PROVISION: TO THE EXTENT PERMITTED UNDER RIGHT TO REJECT: I may reject this Arbitration
+FEDERAL LAW, YOU AND I AGREE THAT EITHER ‘Agreement by mailing a signed rejection notice to SOFI
+PARTY MAY ELECT TO ARBITRATE AND REQUIRE THE BANK, N.A. 2750 East Cottonwood Phary, Suite 300, i
+OTHER PARTY TO ARBITRATE ANY CLAIM UNDER THE Cottonwood Heights, UT 84121 within sixty (60) days after
+FOLLOWING TERMS AND CONDITIONS, WHICH ARE the first Disbursement Date. Any rejection nofice must
+PART OF THIS AGREEMENT. EFFECTIVE AS OF include my name, address, e-mail address, telephone :
+OCTOBER 3, 2016, THIS ARBITRATION AGREEMENT number and loan or account number. i
+DOES NOT APPLY If, | AM A MEMBER OF THE ARMED
+FORCES OR A DEPENDENT OF SUCH MEMBER IMPORTANT DISCLOSURE AND JURY TRIAL
+COVERED BY THE FEDERAL MILITARY LENDING ACT. WAIVER: IF EITHER YOU OR I CHOOSE ARBITRATION,
+IF I WOULD LIKE MORE INFORMATION ABOUT NEITHER PARTY WILL HAVE THE RIGHT TO A JURY i
+WHETHER I AM COVERED BY THE MILITARY LENDING TRIAL, TO ENGAGE IN DISCOVERY EXCEPT AS H
+ACT, IN WHICH CASE THIS ARBITRATION AGREEMENT PROVIDED IN THE APPLICABLE ARBITRATION RULES, i
+DOES NOT APPLY TO MB, 1 MAY CONTACT SOFI AT OR OTHERWISE TO LITIGATE THE DISPUTE ORGLAIM i
+“ (855) 456-7634. IN ANY COURT (OTHER THAN IN AN ACTIQM TO i
+ENFORCE THE ARBITRATION AGREEMENT Oj: THE \
+P. ARBITRATION AGREEMENT- Please read carefully. ARBITRATOR’S AWARD). FURTHER, ! Wi-EGNOT HAVE i
+Except as expressly provided below, I agree any claim, THE RIGHT TO PARTICIPATE #8.A R PRESENT ATIVE |
+dispute or controversy arising out of or related to (a) my OR MEMBER OF ANYZ{SLASHs OF F< AN i
+Loan, my Application, this Agreement, my acceptance of the PERTAINING TO ASI” CLAIMS, SUB ==TO |
+Loan, or my Disclosure Statement or (b) any relationship ARBITRATION. THES RBITRATOR'S DECI SQN WILL BE i
+resulting from my Loan, or any activities in connection with FINAL AND BINDING (CERESOR ANY’ APPEAL RIGHT i
+my Loan, or (c) the disclosures provided or required to be ‘UNDER THE GAA. OFHER-RIGHTS THAT-"YOU OR 1 H
+provided in connection with my Loan (including, without WOULD \HAVESIN EGURT ALS@, MAY NOT BE H
+limitation, the Disclosure Statement), or the underwriting, AVAILABIS: IN ARBITRATION. eo" {
+servieing or collection of my Loan, or (d) any insurance or Ge, LS eS :
+other service related to my Loan, or (e) any other agreement EGASS ACTION WAIVER: IF EITHER YOU OR I H
+related to my Loan or any such service, or (f) breach of thls ELECETOARBITRATE A CLAIM, NEITHER YOU NOR i
+Agreement or any other such agreement, whether based san I WILEGHAVE THE RIGHT TO PARTICIPATE IN A H
+- statute, contract, tort or any other legal theory-(collectively, CLASS AGHION, PRIVATE ATTORNEY GENERAL i
+any “Claim”) shall be, at my or your election, subibitted:Lo ACTION OR OTHER REPRESENTATIVE ACTION IN :
+and resolved on an individual basis.h@binting arbitratiin COURT OR IN ARBITRATION, EITHER AS A CLASS :
+under the Federal Arbitration Acti29°U.S.C. WG] et seq. the, REPRESENTATIVE OR CLASS MEMBER. Further, unless 1
+“FAA”) before the AmericaiigA tiga) Associatiowe’, both you and I agree otherwise in writing, the arbitrator may i
+(“AAA”) under its Consumer AtBitratiggrRules (“AAA™ not join or consolidate Claims with claims of any other persons. i
+Rules”) in effect gté#iie time:the arbitration is brought, or No arbitrator shall have authority to conduct any arbitration in i
+before any other/irty that youtand:aagree to in writing, violation of this provision or to issue any relief that applies to :
+provided that saéiiparty must ngfcb weap pace a formal or any person or entity except you and me individually. !
+inforsfialipalicy ‘iat is incon: isfent with or purports to i
+oygrtide the terms.of this Arbiteifion Agreement. The AAA PROCEDURES: If I reside in the U.S., any arbitration hearing i
+Riles are availableAnline-gf-www.adrorg, If the AAA shall take place within the federal judicial district in which 1 i
+Gahnot serve aggidministrator and we cannot agree on a reside. If I reside outside the United States, J agree that any i
+@lacement, a-fourt with jurisdiction will select the arbitration hearing shall take place in San Francisco, California. i
+digihistrator.dr-arbitrator. For purposes of this Section P, Each party will bear the expense of its own attorneys, experts .
+the teramtisoe” “your,” and “yours” and “Lender” include and witnesses, regardless of which party prevails, unless
+the Lender, any other subsequent holder of my Loan, and applicable law or this Agreement gives a right to recover any of
+all of Lender’s and thelr officers, directors, employees, those fees from the other party. If my Claim is for $10,000 or :
+affiliates, subsidiaries, parents, agents, and service less, you agree that I may choose whether the arbitration will be
+providers. These ferms also include any party named as a conducted solely on the basis of documents submitted to the :
+codefendant with you in a Claim asserted by me, such as arbitrator, through a telephonic hearing or by an in-person
+loan servicers or debt collectors. “Claim” has the broadest hearing as established by the AAA Rules. If my Claim exceeds :
+possible meaning, and includes initial claims, counterclaims, $10,000, the right to a hearing will be determined by the AAA :
+crossclaims and third-party claims. It includes disputes based Rules, All fees and expenses of the arbitrator and administrative
+upon contract, tort, consumer rights, fraud and other intentional fees and expenses of the arbitration shall be paid by the parties :
+torts, constitution, statute, regulation, ordinance, common law as provided by the AAA Rules governing the proceeding, or by
+and equity (including claims for injunctive or declaratory specific ruling by the arbitrator or by agreement of the parties. i
+= = relief), However, “Claim” does not include (A) any individual The arbitrator shall have the authority to award in favor of the :
+action brought by me in smell claims cout or my state's ~~~~~“individnal party seeking-relief “all, remedies _permitted—by- =
+equivalent court, unless such action is transferred, removed or applicable .substantive law, including, without limitation,
+appealed to a different court, or (B) disputes about the validity, compensatory, statutory and punitive damages (subject to t
+enforceability, coverage or scope of this Arbitration Agreement constitutional limits that would apply in court), and attomeys” :
+or any part thereof, which are for a court to decide, provided fees and costs. In addition, the arbitrator may award declaratory :
+Page 6/15
+Version Effective Date 5/11/2022
+
+‘i 7 THIS IS A COPY
+DocuSign Envelope ID: 7D4E6E07- 2CCA~41EE-B723-0A21148A9783 This Is a copy view of the Authoritative Copy held
+by the designated custoctian
+or injunctive relief but only in favor of the individual party the arbitrator from awarding relief on behalf of third parties are -
+seeking relief and only to the extent necessary to provide relief unenforceable with respect to such Claim (and that +
+warranted in that patty’s individual Claim. Upon the timely determination becomes final after all appeals have been
+request of either party, the arbitrator shall write a brief exhausted), the Claim for public injunctive relief will be
+explanation of the basis of his or ber award. Any court with determined in court and any individual Claims seeking
+jurisdiction may enter judgment upon the arbitrator's award. If monetary relief will be arbitrated. In such a case the parties i
+the arbitrator determines that any claim or defense is frivolous will request that the court stay the Claim for public. injunctive
+or wrongfully intended to oppress the other party, the arbitrator relief until the arbitration award pertaining to individual relict
+may award sanctions in the form of fees and expenses has been entered in court, In no event will a Claim for public :
+reasonably incurred by the other party (including arbitration injunctive relief be arbitrated. :
+administration fees, arbitrator’s fees, and attorney, expert and t
+witness fees), to the extent such fees and expenses could be Q. DISCLOSURE NOTICES
+imposed under Rule 11 of the Federal Rules of Civil Procedure. NOTICE TO CONSUMER. (For purposes of the following :
+No arbitration award involving the parties will have any notice, the word “you” refers to the Borrower not the Lender) 1. :
+preclusive effect as to issues or claims in any dispute involving DO NOT SIGN THE APPLICATION BEFORE YOU READ ;
+anyone who is not a party to the arbitration, nor will an THIS AGREEMENT. 2. YOU ARE ENTITLED TO A COPY i
+arbitration award in prior disputes involving other parties have OF THIS DOCUMENT. 3. YOU MAY PREPAY THE (PAID i
+reclusive effect in an arbitration between the parties to this BALANCE AT ANY TIME WITHOUT PENALTY AND2MAY :
+Asbitration Agreement. BE ENTITLED TO A REFUND OF UNEARMED CHARGES L
+IN ACCORDANCE WITH LAW. Be. |B i
+NON-WAIVER: Even if all parties bave opted to litigate a ne |
+Claim in court, you or I may elect arbitration with respect to Notice to Borrowers RegardingLonitQates ¥\ at H
+any Claim made by a new party or any Claim later asserted by a Tunderstand that you may@iiffransfer ov@sigriiny Agreetie :
+party in that or any related or unrelated Jawsuit (including a without my consen@Should ownershipsat uny Loan“be !
+Claim initially asserted on an individual basis but modified to transfered, 1 gull be hotifigh<at"tbe namie Bddress, ond i
+be asserted on a class, representative or multi-party basis). telephono jabmblgitof hhejfed@slender if the address to which T i
+Nothing in that litigation shall constitute a waiver of any rights rust make paymétdy changes, Sale or taSfer of my Loan does Hl
+under this Arbitration Agreement. For example, if you file a _ not affect iy rightand respphsbiltigs-inder this Agreement. I |
+lawsuit against me in court to recover amounts due under the “understand iat actinein the'gapacity of a non-fiduciary agent i
+Loan Agreement, [have the right to request arbitration, but if tebe, you val maintlima register to record the entitlement to i
+do not elect to request arbitration, you reserve and do not waite payhteits ofyprincipal and interest on my Agreement and that i
+the right to request arbitration of any Claim (including any beneficliltgyisership of such payments under my Agreement as :
+counterclaim) I later assert against you in that or any.ye lated Get reflected iit@ie register will be conclusive notwithstanding i
+unrelated lawsuit. This Arbitration Agreement will appigsto ally notice to the contrary. You will notify me of a change in i
+Claims, even ifthe facts and circumstagosSSiving tise tote | ownership reflected in the register if (1) this alters the address :
+Claims existed before the effective,dajeot this Arbitration “i to which I must make payments or (2) upon my reasonable i
+Agreement. von EB ea written request. Sale, assignment or transfer of my Agreement i
+aS A - or beneficial interest in payments of principal and interest on :
+GOVERNING LAWS This“Aghitratign=Agreement is made my Agreement does not affect my rights and responsibilities i
+pursuant to a transaction invol¥iig intestate commerce and under this Agreement. i
+shall be governed?by the EAA‘=ind nofby any state law j
+oncatigie@nbitration. If I have 4:duestiod”ubout the AAA, I CUSTOMER IDENTIFICATION POLICY NOTICE i
+aggcontact them ak fullows: Amefipan Arbitration Association, To help the government fight the funding of terrorism and H
+(38 Broadway, Floor 2h, News¥ork, N.Y. 10271, 212-716- money laundering activities, U.S. Federal law requires financial |
+800, mmadiog institutions to obtain, verify and record information that i
+= =] identifies each person (individuals and businesses) who opens i
+SURRIVAL, SEVERABILITY: This Arbitration Agreement ‘an account, What this means for you: (For purposes of the :
+hall SqaviyeUll payment of the Loan, your sale or transfer of following notice, the word “you” refers to the Borrower not the i
+the Loan, any bankruptcy or insolvency, any forbearance or Lender) When you open an account, we will ask for your :
+modification granted pursuant to this Agreement, any name, address, date of birth and other information that will
+cancellation or request for cancellation of the Agreement or any allow us to identify you. We may also ask to sce your i
+disbursements under the Agreement, If any part or parts of this driver’s license or other identifying documents. i
+Asbitration Agreement are found to be invalid or unenforceable i
+by a decision of a tribunal of competent jurisdiction, then such State Notices — I understand that the following notices are or i
+specific part or parts shall be ofno force and effect and shall be may be required by state Jaw and that these notices may not '
+severed, but the remainder of this Arbitration Agreement shall describe all of the rights that I have under state and federal law. :
+continue in full force and effect, except that: (A) If a Unless otherwise indicated, each notice applies or may apply to
+determination is made in a proceeding involving you and me borrowers and any Co-Borrower/Joint Applicant who live in the
+that the Class Action Waiver is invalid or unenforceable, only indicated state on the dates that they signed theix Applications
+this sentence of this Arbitration Agreement will remain in force and to borrowers and any Co-Borrower/Joint Applicant who are
+snd the veniainder of this Arbitration Agreement shall be-mull--— —residents-of that state ———— = == == as
+and void, provided that the determination conceming the Class
+‘Action Waiver shall be subject to appeal, and (B) If a Claim is FOR ALABAMA RESIDENTS: (For purposes of the following
+brought secking public injunctive relief and a court determines notice, the word “you” refers to the Borrower not the Lender)
+that the restrictions in this Arbitration Agreement prohibiting CAUTION - IT IS IMPORTANT THAT YOU THOROUGHLY
+Page 7/15
+Version Effective Date 5/11/2022
+
+i : -B723+ THIS IS ACOPY
+DocuSign Envelope ID: 7D4E6E07-2CCA-~41EE-B723-0A21148A9783 Fee ie avy view of the Authoritative Copy held
+by the designated custocfian
+READ THE CONTRACT BEFORE YOU SIGN IT. KANSAS RESIDENTS: NOTICE TO CONSUMER: 1. Do not -
+sign this agreement before you read it. 2. ‘You are entitled to a aa
+CALIFORNIA AND UTAH RESIDENTS: As required by copy of this agreement. 3. You may prepay the unpaid balance
+California and Utah law, I am notified that a negative credit at any time without penalty.
+report reflecting on my credit record may be submitted to a
+credit reporting agency if I fail to falfill my credit obligation KANSAS RESIDENTS: You and I agree that this Agreement is :
+tems. subject to the provisions of K.S.A 16a-1-101 through 162-9-102
+applying to consumer credit transactions.
+CALIFORNIA RESIDENTS: I have the right to probibit the :
+use of information contained in my credit file in connection MASSACHUSETTS RESIDENTS: Massachusetts law :
+with transactions not initiated by me, I may exercise this right prohibits discrimination based upon marital status or sexual ‘
+by notifying the consumer credit reporting agency. A married orientation.
+applicant may apply for a separate account. If you take any i
+adverse action as defined by Section 1785.3 of the California MISSOURI RESIDENTS: (For purposes of the following :
+Civil Code and the adverse action is based, in whole or in part, notice, the word “you” refers to the Borrower not the Lender). i]
+‘on any information contained in a consumer credit report, I Oral or unexecuted agreements or commitments to loan money, i
+have the right to obtain within sixty (60) days a free copy of my extend credit or to forbear from enforcing repayment ofa debt |
+consumer credit report from the consumer reporting agency including agreements to extend or renew such debt gig not i
+which furnished you my consumer credit report and from any enforceable, To protect you (borrower(s)) andai@xfereditolyifrom |
+other consumer credit reporting agency which compiles and misunderstanding or disappointment, any agreeiebts we\gach |
+maintains files on consumers on a nationwide basis. I have the covering such matters are containeddiishis wate, Wich Wghe |
+right as described by Section 1785.16 of the California Civil complete and exclusive statemedPof thelagreenjept belieeeru i
+Code to dispute the accuracy or completeness of any except as we may later aprégin writing tomodifyat. = “SE :
+information in a consumer credit report furnished by the eS aa | |
+consumer credit reporting agency. MAINE, NEWAORKERBODESSLAND ANDEVERMONT 1
+RESIDENGS: ASconstiiestereport (credit report) may be ‘|
+CALIFORNIA RESIDENTS: By signing this Agreement, I obtained figin a Sghsumétpporting agesizy (credit bureau) in i
+certify that I have not paid any loan broker or other person any connectionsatith thigcoan. WAI requgst(l) 1 will be informed :
+fee to obtain this loan from Lender. <Syhether offot consumer reps” were obtained, and (2) if |
+Teparts wertcobtainedstawillbe informed of the names and i
+IOWA RESIDENTS: If my Final Loan Amount is $20,000 add?esies of lle credit Blrtaus that furnished the reports. If you i
+more, then the following notice applies: IMPORTANT: READ agree tO@ak this Loan to me, a consumer credit report may be :
+BEFORE SIGNING. THE TERMS «OF THJS requested ofjsed in connection with renewals or extensions of |
+AGREEMENT SHOULD BE READ CARREULE} any credit for which I have applied, reviewing my Loan, taking i
+BECAUSE ONLY THOSE TERMSANAWRITING AU collection action on my Loan, or legitimate purposes associated i
+ENFORCEABLE. NO OTHERSTERMS (OR ORAL, with my Loan. i
+PROMISES NOT CONTAINED: HIG) WRITTEN 3, i
+CONTRACT MAY BE-LEGALLYENEQREED. YOU OR™” NEBRASKA RESIDENTS: (For purposes of the following i
+I MAY CHANGE Ajit TERMS O'fHIS AGREEMENT notice, “you” refers to the Borrower not the Lender). Oral |
+ONLY BY ANOTHER WRITTEN AGREEMENT, agreements or commitments to loan money, extend credit or :
+eS S SS to forbear from enforcing repayment of a debt including i
+JOWASSESIDEN 1: NOTICE TOONS! WIMER (For purposes agreements promise to extend or renew such debt are not i
+offic following ndtite, the wordsyou” refers to the Borrower enforceable. To protect yo (horrowerfs)) and ars (creditor), i
+df the Lender). 1. Déiot.signais paper before you read it. 2. from misunderstanding or disappointment, any agreements ;
+You are entitled tga copy-oFthis paper, 3. You may prepay the we reach covering such matters are contained in this i
+ijiaid balance afzany time without penalty and may be entitled writing, which is the complete and exclusive statement of
+to Yeezive a refuuby of uneamed charges in accordance with law. the agreement between us, except as we may later agree in i
+Ee writing to modify it. i
+MARYLAND RESIDENTS: You and I have agreed that this :
+Credit Agreement is governed by federal law and the laws of NEW HAMPSHIRE RESIDENTS: If you refer this Loan :
+Utah without regard to conflict of laws rules; if any court Agreement to an attorney for collection, I agree to pay your
+should nevertheless determine that this Agreement is subject to reasonable attorneys’ fees, However, if I prevail in (1) any :
+Maryland Jaws conceming credit, then only to the extent that action, suit, or proceeding you bring, or (2) an action brought :
+Maryland law applies, You and I agree and elect that this by me in connection with this Loan Agreement, reasonable :
+Agreement is made under and governed by Subtitle 10, Credit attorneys? fees shall be paid to me, If I successfully assert a
+Grantor Closed End Credit Provisions, of Title 123 of the partial defense or setoff, recoupment, or counterclaim to an j
+Commercial Law Article of the Annotated Code of Maryland, action brought by you, the court may withhold from you the :
+except as preempted by federal law including without entire amount or such portion of the attomeys’ fees as the court ;
+limitation, 12 U.S.C. § 18314. considers equitable. i
+=— =. =+—.NDIANA-AND'MAINE-RESIDENTS: The provisions-of this _ _-NEW_JERSEY. RESIDENTS: The section headings. of this...
+Loan Agreement regarding the payment of collection agency Agreement are a table of contents and not contract terms. 7
+costs and court costs and where lawsuits must be filed do not Portions of this Agreement with references to actions taken to
+apply to Maine and Indiana residents. the extent of applicable law apply to acts or practices that New
+Jersey law permits or requires. In this Agreement, acts or
+Page 8/15
+Version Effective Date 5/11/2022
+
+DocuSign Envelope 1D: 7D4E6EO7-2CCA-4 THIS IS A COPY
+in Em (0:74 72 EEB729-0A21 14800783 This is a copy view of the Autharitative Copy held
+by the designated custodian :
+
+practices (i) by you which are or may be pemmitted by Application confirms that this loan obligation is being incurred =
+“applicable law” are permitted by New Jersey law, and (ii) that in the interest of my marriage or family. No provision of any >
+may or will be taken by you unless prohibited by “applicable marital property agreement (pre-marital agreement), unilateral
+law” are permitted by New Jersey law, statement under Section 766.59, Wisconsin Statutes, or court
+
+decree under Section 766.70, Wisconsin Statutes, adversely ;
+OHIO RESIDENTS: The Ohio laws against discrimination affects the interest of the Lender unless the Lender, prior to the :
+require that all creditors make credit equally available to all time that the loan is approved, is furnished with a copy of the
+credit worthy customers, and that credit reporting agencies agreement, statement, or decree or has actual knowledge of the
+maintain separate credit histories on each individual upon adverse provision when the obligation to the Lender is incurred. 5
+request. The Ohio Civil Rights Commission administers ‘My spouse has actual knowledge that this credit is being :
+compliance with this law. extended to me. :
+UTAH RESIDENTS: This Agreement is the final expression of
+the agreement between me and you and it may not be By signing on the following signature page, I acknowledge :
+contradicted by evidence of an alleged oral agreement. my receipt of and my acceptance to the terms of this E
+
+‘Agreement. : i
+Married WISCONSIN RESIDENTS: My signature on my i
+
+Page 9/15
+: Version Effective Date 5/11/2022
+
+. ‘ THIS IS A COPY
+DocuSign Envelope ID: 7D4E6E07-2CCA-41EE-B723-0A21148A9783 cei ie copy view of the Authoritative Copy held
+by tho designated custodian
+Signature Page =
+By signing below, I acknowledge that I have received and read the Disclosure Statement and Loan Agreement
+applicable to this Loan and that I accept all of the terms and conditions of the Loan
+I declare that the information provided in connection with my application for this Loan is true and complete to .
+the best of my knowledge and belief. I have read this Loan Agreement and agree to the terms therein. I
+understand and agree that SOFI BANK, N.A. may obtain a consumer credit report in connection with this
+application and in connection with any updates, renewals or extensions of any credit as a result of this
+application.
+Agreement to pay: I agree to pay the lender or any other holder of this Loan all sums disbursed under the :
+terms of this Loan Agreement, any loan origination fee, plus interest and all other fees, charges, and costs H
+that may become due. The terms and conditions set forth in the Loan Agreement constitute the entire :
+agreement between us. & i
+CAUTION -IT 1s IMPORTANT TO THOROUGHLY READ THE CONTRACT BEFORE SIGNING.IT. 4 i
+or purposes of the following notice, the word “you” refers to the Borrower notte Lender) (@)QRO NOT SIGH j
+THIS BEFORE YOU READ THE LOAN AGREEMENT EVEN IF OTHERWISE ABS SED=@),DO NOT i
+. SIGN THIS IF IT CONTAINS ANY BLANK SPACES. (c) YOU ARB ENTERS AN EXACPCOPY OF }
+ANY AGREEMENT YOU SIGN. (4) YOU HAVE THE RIGHT ATA UIMEWO PAY JNADVANCE THE |
+UNPAID BALANCE UNDER THIS AGREEMENT AND YOU \MAY ‘BE ENELEGED TO A PARTIAL i
+BORROWER SIGNATURES, MYchosl Bb ihe :
+SIGNA Copy. SB 22/2023 i
+Peta ee to kee copy of this Loan Agreement and a copy of the Disclosure Statement for my own future :
+Page 10/15
+Version Effective Date 5/11/2022
+
+DocuSign Envelope ID: 7D4E6E07-2CCA-41 EE-B723-0A21148A9783 THIS IS A COPY
+‘This Is a copy view of the Authoritative Copy held
+by the designated custodian
+SoFi Bank, N.A. 7
+Your Credit Score and the Price You Pay for Credit .
+Your Credit Score i
+[Nour ereditsscore) | 774
+peor eat erent eee
+Pee es ass Source: TransUnion Date: 01/22/2023 i
+Understanding Your Credit Score i
+What you should now eccore , . 4
+labout eredit scores’ Your credit score is a number that reflects the information in your credit i
+ee report. PS 3
+ee e. |
+ee ‘Your credit report is a record of your credit history. ILincides inig) mation 3 |
+Ped about whether you pay your bills on time and hoygifich you Rowell creditels, i
+ae Your credit score can change, dependingson lgly youszs#lt histbty ehanges. |
+Pe aa Vor hl
+oo ‘Your credit score can affget whether gou catitget diganeditd’how much you i
+sores wilthavetopay forthatlogy, = NO ;
+Ee A BS
+The: Of: eas eI se Ea
+Seo Scores range frdin a low of 316 towdugh of 850, :
+fe _gSmally, thetkigher your score, the more likely you are to be offered better i
+ee ee ss.
+pa ya enoseo san anety Ces neRe) «TOT «BRAID :
+Page 11/15 :
+Version Effective Date 5/11/2022
+
+DocuSign Envelope ID: 7D4E6E07-2CCA-41EE-B723-0A21148AG783 THIS IS A COPY
+This Is a copy view of the Authoritative Copy held
+by the designated custoctian
+
+Checking Your Credit Report oe , -
+ie ‘You have a right to dispute any inaccurate information in your credit report. If
+fees | you find mistakes on your credit report, contact the consumer reporting
+
+ee ee i
+Ho e822) It isa good idea to check your credit report to make sure the information it
+
+Pa et contains is accurate. :
+Re Se Under federal law, you have the right to obtain a free copy of your credit
+
+eopyetve pereme from each of the nationwid Fj i :
+feporee nal report from of the nationwide consumer reporting agencies once a year.
+
+Be To order your free annual credit report-
+
+Pe ce ee x P 4
+ee € i
+i By telephone: Call toll-free: 1-877-322-8228 a :
+C On the web: Visit www.annualoreditreport.com V4“, V
+ee By mail: Mail your completed Annual gfedit Report Ren Forks H
+i web site at https:/wwiconstimensis Zov/articles/pa-0093- :
+— annual-report-req ect fetta nd Bw. i
+ee P.O. Box 106281 !
+oe [ Manta, GA 30588, 5281
+How cam you get more: For mibreiinfor riuation about credit reports and your rights under Federal law, i
+information? = ithe Consiger Financial Protection Bureau's Web site at i
+
+Page 12/15 ‘
+Version Effective Date 5/11/2022
+
+DocuSign Envelope ID: 7D4E6E07-20CA-41 EE-B723-0A24148A9783 THIS IS A COPY
+This Is a copy view of the Authoritative Copy held
+by the designated custodian
+Automatic Payment Authorization Form — You have the option to pay your Joan each v
+@e0 month using our Auto Payment option which will electronically debit payments from your bank
+account. Ifyou decide to use Auto Payments you must agree to the terms of this agreement. This
+@06 agreement can only be used for Auto Payments from a bank deposit accoust ofthe borrower. Ifyou
+chose the Auto Payment option, you will be entitled to have the interest rate on your loan reduced
+O@e by 0.25% APR reduction for all payments made using the Auto Payment feature, :
+° :
+Sofi By signing below, I authorize SoFi Bank, N.A. (‘SoF¥") to initiate monthly deductions from my
+le checking or savings account below in the amount equal tothe sum of my monthly scheduled loan
+payment, plus, if applicable, any additional amounts set forth below, and any late fees or other :
+mounts owed under the terms :
+27750 Rest Cottonwood Pkwy, Suite “™™° terms of my loan agreement :
+300 Cotionsood Heights, UT T understand and acknowledge that: i
+- * — SoFi will begin to deduct monthly payments from my account on the first paymentgiue Hy
+Toll Free 855-456-SOFI (7634) date after this authorization form has been approved by SoFi. ‘a
+«This agreement is not assignable by me, however SOF! may, al any time nsf thle |
+agreement and my authorization to a successor servicer or any other entitgawhtigh maya i
+aarti eae &, VA s, :
+© This cuthorization will remain in effect until terminated bysSoFi Wehy me #ith er Vea :
+by calling 855-456-7634 or in writing via Chat, by iG HERE “Gs, V\ Sec) |
++ Tn the event, I terminate this agreement, 1 undersf#isd that Soi ynay relies to 10 © i
+business days to process any termination orotheradjustmentderake to my2:ilito Payment . j
+instructions. I understand that I can stop aly specitte préguthorized electronle fund i
+transfer by providing oral or written liptice (@SoFi diay financial institution at least 3 :
+days before the scheduled date of the preaulhotzed cleetionic fiihas bansfe 1
+A > B F@uthorization is for which account :
+Name MICHAEL BLYTHE eS S16 type? i
+ey SS :
+2917 Long Avenue NE a = . |
+Address Canton, OH 44705 ae, ee Bi Checking Account |
+“a a Ss 1 Savings Account i
+Home Phone eK Mobile Phone oN :
+—- 4 i ‘Faster Repayment Option: :
+Email Address @ —_ 1 would like to pay more than my :
+a SS scheduled monthly payment amount :
+Fingg BEgintgnRoving Nus @ Please deduct an additional: :
+& Sy ) ae | Each month in addition to my :
+Fcancial Institytign ACtmber scheduled payment and apply it to my i
+Es seat —_____ am account i
+Se jig Oo) foray caine rong bead yor acoom munbex :
+Page 13/15
+Version Effective Date 5/11/2022
+
+, 1 TDAEGED? EE-B723-0A2 THIS IS A COPY
+DocuSign Envelope ID: 7D4E6E07-2CCA-41EE-B723-0A21148A9763 This Is @ copy view of the Authoritative Copy held
+by the designated custoctian :
+we x
+DATE
+PAY TO THE te
+‘9RDER oF i
+OR ———$——$— $e .
+BRPIFIITITS Fq79997 F997 :
+pate :
+Routing Number Account Number i
+Routing Number--The routing number is a nine-digit number that identifies your financial institution. Ttis usually between the 4 i
+characters specified below, however the placement, may vary. Some routing numbers are in the middle, instead of being on the left ide of :
+“Account Namber- The number of digits in your account number may vary, It is usually located to the right of fhe routi renieetbe . Tie |
+check number may sometimes follow the account number, but is not part of the account mumber. By signing beldiy I acknawlecesthes :
+have read, understand and agree to be bound by all ofthe terms and conditions of this Agreement, inclugise withou}dimitabyn, th ne |
+provisions of the Disclosure Statement for Recurring Automatic Payments below. EE" Se = i
+Your signature is required to draw funds from your account 2& Be SS i
+Borrower Signature: (” rorasranuse,. “Ss Bn SB ee :
+1/227R0e3 =, __ | SofiAccount Numba: CD :
+Disclosure Statement for Refirri ai to Paynieiits L
+1) The Type andaMiture of Alitomitic Payment :
+Bach Auto Pa)jent will be effective’bn the due date of your loan payment. The payment amount will be equal to (a) your monthly :
+ioan payment fhased on the ajlicable fepayment schedule), plus (b) any additional amounts you've authorized above to be :
+_APrUeSPand plied to your getount, lus (c) any tate fees or other amounts owed on your account pursuant to your loan agreement i
+Af to the extent pees iss ible undey applicable law. H
+{i}, In Case of Hfrors anid Questions About Your Automatic Payments i
+You undersffd that you have certain rights under the Electronic Funds Transfer Act and its implementing regulation (Regulation E) :
+“bith respegtto unauthorized Auto Payments andthe resolution of errors elated lo Auto Payments, If you sospect an error in any :
+Agi@BSyttent transaction, you must contact your financial institution to preserve those rights. This will not negate your i
+responsibility to make scheduled payments on your loan during the investigation by your financial institution. .
+3) Right to Terminate Anto Payments, Insufficient Funds. :
+SoFi or you may terminate this Agreement with or without cause. It may take SoFi up to 10 business days to process any request to :
+terminate this agreement. Please note that SoFi reserves the right to terminate this Agreement ifit receives two consecutive :
+insufficient fonds return. SoFi is also authorized under this Agreement to collect by Auto Payment any additional fees due under your :
+Ioan agreement, as well as fees charged by SoFi resulting from insufficient funds, to the extent permitted by law. You may also be :
+charged a return fee by your financial institution if sufficient funds are not available at the time of an Auto Payment In addition to :
+fees and possible termination of the Auto Payment feature, your loan will not receive the benefit of the 0.25% APR reduction on your
+interest rate for any Auto Payment which was not honored by your financial institution or any payment made by check, wire or other E
+‘means other than by Auto Payment. You may stop any specific preauthorized electronic fund transfer by providing timely notice to :
+__ .. _-_. __ SoFieither verbally by calling 855-456-7634 or in writing via Chat, by clicking HERE. Please note that SoFi must receive your }
+‘Verbal or written request af least 3 busitiess days Before the scheduled date of the preauthorized clectronic-fund transfer.-You are. — — — =
+responsible for making timely monthly payments on your loan(s) after you have terminated Auto Payments. Termination of this :
+‘Agreement will result in the loss of any interest rate discount offered while participating in the Auto Payment program and the
+amount of your monthly payments will increase. After any termination of this Agreement, you may reapply for Auto Pay the next
+month.
+Page 14/15
+Version Effective Date 5/11/2022
+
+q : THIS IS A COPY
+DocuSign Envelope ID: 7DAE6E07-2CCA-41EE-B723-0A21148A9783 This Is a copy view of the Authoritative Copy held
+by the designated custoctian :
+4) Assignment, Changes. =
+‘This Agreement is not assignable by you, however SoFi may, at any time, transfer this Agreement and your authorization to a
+aan eer ervicer or other entity which may purchase your loan. In addition, SoFi may assign or sell its rights and obligations under
+this Agreement toa third party at any ine, by executing tis agreement, you willbe deemed to have consented to any such, sale or
+assignment by SoFi of its rights and obligations hereunder to any third party. .
+YE Sofi initiates a change to your monthly loan payment amount, the new payment amount and any additional amount you previously
+requested to be deducted via Auto Payment, will continue to be deducted from your account. You have the right to receive notice at
+Teent 10 days in advance of any change to your Auto Payment amount. If you wish to change the monthly additional amount
+veethdiawn or make other changes to your Auto Payment directions , you will be required to submit a new Auto Payment :
+“Authorization Agreement to SoFi which will take up to 10 business days to process. :
+5) Resuming Automatic Payments After Deferment, Forbearance or Grace Period
+Ifyou are granted a forbearance or deferment on your loan after this Agreement is effective, the forbearance or deferment will not
+automatically terminate this Agreement, ‘and Auto Payments under this Agreement will resume with the first payment due following i
+the deferment, forbearance or grace period, unless you suspend Auto Payments or terminate this Agreement as described above., Any i
+interest rate reduction from Aufo Payments will not apply to interest accrued during any forbearance, deferment, or grace De iGtis in :
+which you do not make Auto Payments. ‘Automatic Payments will resume af the end of your ‘deferment, forbearance or grace petiod. i
+©) Confidentiality/Privacy ee }
+SoFi may disclose information to third parties regarding your bank account, your loan account and/or Aute@aymen feto Ohelaxteuh ;
+permitted by law, including but not limited to, the following circumstances: Ga a> BA Se 7
+b) To verify the existence and condition of your account for a credit bureau or merchant; “ Se wr 1
+) Tocomply with government agency requests, subpoenas, or orders, lawful discoxer mer fed ecalGretate ruleSeeeivil and i
+criminal procedure, cout orders, oras otherwise required by applicable laygor 2 ee = :
+4) Ifyou give SoFi written permission to do so. aA ae :
+7) Other Agreements and Regulations a Tw j
+SoFi reserves the right, upon notice to you, to make changes to the AUtBay menfieature as tequired to comply with changes to any i
+state or federal laws rules or regulations applicable to d 7 to accounts. SZ, 3) |
+8) Business Days re ig ap i
+For purposes of this Agreement, business days area opti through Friday, excluding bank holidays. }
+9) Auto PayStatements a ‘a ey i
+You will continue to receive a'taon chpnt statement ya email, from SoFi which reflects your Auto Payments. HA
+10) Interest Rate REMmuctioin ed Sal :
+Your loan wil entitled (8, 255€APR reduction on your Joan interest rate for all payments made through Auto Payments. Ifyou i
+enroll in AutG-Bayment durin the loagtepplication process, the reduction will apply effective the date the repayment schedule is i
+ESMEEAE thle preement is teginateFor Auto Pay is terminated, suspended, retumed for insufficient funds, or if you default on i
+Hoans ciolled Ato Pay, ysl lose the interest rate ‘eduction for all payments not made using Auto Payment. As noted above, :
+£7 you will also loseahe,inlergghtate reduction during any deferment, forbearance or grace periods. H
+=| — :
+‘pesintions i
+©). Loandaeans each loan issued by SoFi to Borrower under the Account Number listed on this Agreement.
+BJRexeAe Account means the deposit account of Borrower identified on the first page of this Agreement :
+c) “Borrower means the individual identified on the first page of this Agreement and on the signature Page hereof, who is also :
+referred to in this Agreement as “you” and with terms “your” and “yours.” z
+a Sof! shall include any purchaser of your loan, any successor servicer any agent retained by SoFi to conduct Auto Payments
+Page 15/15
+Version Effective Date 5/11/2022
+
+|
+ACOACCG Ge COUCUCUCODG nh ae | 2
+UEUPDEBTEEUEE PETE EPEEEDETEE ; Bit.
+
+ee ee ee
+i
+
+INSTRUCTIONS FOR SERVICE :
+TO THE CLERK OF COURTS: i
+Please serve the Defendant with a copy of the Summons, Complaint !
+and attachments by U.S. Certified Mail at the address shown in the i
+caption, return receipt requested. 1
+IF SERVICE OF PROCESS BY CERTIFIED MAIL IS RETURNED BY THE POSTAL i
+AUTHORITIES WITH AN ENDORSEMENT OF "REFUSED" OR "UNCLAIMED" AND IF H
+THE CERTIFICATE OF MAILING CAN BE DEEMED COMPLETE NOT LESS THAN SEVEN |
+(7) DAYS BEFORE ANY SCHEDULED HEARING, THE UNDERSIGNED WAIVES NOTICE i
+OF THE FAILURE OF SERVICE BY THE CLERK AND REQUESTS ORDINARY MAIL ‘ i
+SERVICE IN ACCORDANCE WITH CIVIL RULE 4.6(C) OR (D) AND O.R.C. 1923.06. i
+Shermeta Law Group, PLLC '
+py, Aandi wz A. Kamenee :
+TRICIA N. MACIEJEWSKI (OH SC#0083441) i
+TERRI P. GRUCA (OH SC#0084810) i
+MELINDA B. OVIATT (OH SC#0070631) Hl
+KIMBERLY A. KLEMENOK (OH SC#0069046) i
+Attorneys for Plaintiff H
+
+P.O. Box 5016, Rochester, MI 48308
+Ph. (800) 451-7992 Fax (248) 519-1701 :
+E-mail: ohlit@shermeta.com i
+; AUGUST 26, 2025 i
+0D/073096 :
+
+
+
+
+--- OCR PAGE-BY-PAGE BREAKDOWN ---
+--- PAGE 1 (OCR) ---
+i
+=e
+STR CECOURR
+IN THE STARK COUNTY COURT OF COMMON PLEAS “ATV OND ;
+Stark County, Ohio U5 Sep 2
+“e Py 2: :
+0 4
+2750 EAST COTTONWOOD PKWY, STE 300 CIVIL COMPLAINT
+COTTONWOOD HEIGHTS, UT 84121 FOR MONEY Hartnett
+PLAINTIFF
+vs.
+MICHAEL BLYTHE
+2917 LONG AVENUE NE
+CANTON, OH 44705
+DEFENDANT.
+1. The Defendant entered into a loan agreement with Plaintiff on January 23, 2023 with account
+number ***#*#*3060, a copy of which is attached hereto.
+2. Plaintiff completed performance under the terms and conditions of the agreement.
+3. Defendant defaulted on the terms of the loan agreement by failing to pay as promised.
+4, Although demand for payment has been made, Defendant has failed to liquidate the balance due
+and owing.
+5. There is presently due and owing the sum of $26,300.94.
+WHEREFORE, Plaintiff prays for Judgment in the amount of $26,300.94 plus costs and all other
+proper relief.
+Shermeta Law Group, PLLC
+Date: 26.2025 Ainbeoly A. Kaamenck
+Tricia N. Méciejewski (0083441)
+Terri P. Gruca (0084810)
+Melinda B. Oviatt (0070631)
+Kimberly A. Klemenok (0069046) .
+Attorneys for Plaintiff
+P.O. Box 5016
+Rochester, MI 48308-5016
+E-mail: ohlit@shermeta.com
+File #073096
+
+--- PAGE 2 (OCR) ---
+i 7 ze THIS IS A COPY
+DocuSign Envelope ID; 7D4E6E07-2CCA-41EE-B723-0A21148A9783 Faas scopy dew ofthe Authoritative Copy held
+by the designated custodian
+SOFI PERSONAL LOAN TRUTH IN LENDING ACT DISCLOSURE
+Date: January 22, 2023
+BORROWER: CREDITOR:
+MICHAEL BLYTHE SoFi Bank, N.A.
+2917 Long Avenue NE 2750 East Cottonwood Pkwy, Suite 300
+Canton, OH 44705 Cottonwood Heights, UT 84121
+Men ANNUAL] Soe
+ANNUAL E INANCE CHARGE | AMOUNT FINANCED TOTAL OF
+| PERCENTAGE RATE | | (0 PAYMENTS&
+Tig cost ofyour credit as ihe: jollar atnount the | The amount of credit The dollar ggqunt om
+| le ee |
+CS gas scheduled’, Sk,
+ee SL “iuleoo
+Prepayments: Le SO 2, Estimates: -
+If you pay the Joan off early;fo zit have to pay ‘All numerical calculations except for the AutoPay
+apenalty. cn Bae Discount are estimates. The Annual Percentage Rate
+a 4 calculation assumes a 12 month 360 day
+& = a year
+Fixed Interesf/Rate: Thisis atbixed Interest Rate although interest will accrue daily based on the actual
+transaéliog, Your Fixed Interest Rate is 10.13%. Your number of days in the calendar year.
+Hixed Interest Rate will ngfthange over the term of See your Joan agreement for any additional
+fe loan. < ‘Slax wad information about nonpayment, default, any required
+A E payment in full before the scheduled date and
+en gy prepayment refunds and penalties.
+AutoPay Discount: JTEMIZATION OF AMOUNT FINANCED
+If you make monthly principal and interest payments | Amount Given to You
+by an automatic, monthly deduction from a savings | Directly $35,000.00
+or checking account, the Fixed Interest Rate will be
+reduced by (0.25%) for so long as you continue to Amount paid to other(s) ;
+make such automatic, electronic monthly payments. on your behalf:
+Amount Financed
+ti Rm ie
+Prepaid finance charges
+oo = (Origination Fee) fF = $0.00)
+Page 1/15
+Version Effective Date 5/11/2022
+
+--- PAGE 3 (OCR) ---
+DocuSi : z B723-0A2" THIS IS A COPY
+ign Envelope ID: 7DAESED7-2CCA41EE 114849763 This is a copy view of the Authoritative Copy held
+by the designated custodian
+Lender: bat prior to disbursement, or (if) by refusing to disburse loan
+proceeds to the holders of my Prior Debts if doing so is
+SOFTBANK, N.A. prohibited by law.
+2150 East Cotfonond Pkwy, Suite 300 4 Upiated Fael ann pated payed ination
+[Cottonwood Heights, OT 84121 showing that additional amounts remain owing on the Prior
+www.sofi.com Debis I bave identified for payoff, I will promptly pay the
+holders of my Prior Debts the additional arsounts that remain
+Borrower Name: owing on my Prior Debts and you will not be responsible in any
+way for paying off those amounts.
+MICHAEL BLYTHE 3. HOW I AGREE TO THE TERMS OF THIS LOAN. If
+‘you agree to make a Loan to me, you will send me a Difelosure
+Statement under the Federal Truth in Lending AGH\ The
+Loan Agreement for SoFi Bank, N.A. Personal Loan Discl State will tell me the Total en Amo nh the
+« ‘i The Disek Statement is inéarporated "Nereitezby Wahi
+This Loan Agreement applies to, and is a part of, my ra sa My con cation Saahis ii "Ac esiat
+‘Application. My signature on the Application certifies that I ea when a ee eS
+have read undersan and agree to this Loan Agena holders of my Prior Duis. To the, gxtent any'talemmation in the
+"ne Fe ae wise indicated, Disclosure StatGinent TaiaflictsSowith the infoiyystion in this
+hereunder, including the Borrower and any Co-Borrower/Joint Loan Aspens the, Disclosure State
+Applicant, unless the language refers to only one or the other. govems. FN
+‘The words “you,” “Youn” “yours,” end “Lender” mem SOFI <@%_ puriiTIONSeA,
+BANK, N.A., Cottonwood Heights, Utah, its successors and Sa SSO SES nA oolicati .
+_ nd 2g pplisation” mégiy the Application, whether in paper ot
+assigns, and any other holder of my Loan. & elect, ofp, which Incorporates this Loan Agreement, by
+=] which I request that you make a Loan to me, and agree to repay
+A. AGREEMENT TO PAY =~ &- bat gree tc
+agree to pay you, or YOUR SUCCESSORS ORIASSIGNS, Seonuat a you make on the terms set forth in this Leen
+the sum of the total principal amognlelighe Loa 2. “Disbursement Date” means the date you issue money to
+includes an amount equal to the LaifrOriginalign Fee, if #6) tne or to the holders of my Prior Debts.
+desorbed in the Discos a ami under HS, 5° “pisclvare Statement” means te clas-end consumer
+ca in a Leonedeheiitll intetes@0N" the “Tl Mt oat credit disclosure statement as required by the federal Truth-in-
+‘Amount; interest pany unpaid a SP rest added to the Lending Act provided to me in connection with the Loan.
+seyany unpaeEee - 4. “Co-Borrower/Joint Applicant” means for purposes of
+Total Loan Ampiint; reasonable costs pf collection and this Agreement, a co-borrower or joint applicant.
+a ae fees, chafges andiposts as provided in 5. “Loan? means all sums disbursed to me or the holders of
+hig Hoan Abivemeee £ my Prior Debts, all amounts added to the principal balance,
+fe 5 tie including any loan origination fee, and all interest and other
+I, IMPORTANT -REABSTHIS CAREFULLY, amounts due as provided in this Loan Agreement
+14, By completfag and signing the Application, and submiiting 6. “Loan Amount Requested” means the dollar amount of
+it Tezyou, eithees eotly or through some other person, I am the Loan req a by me in my Application,
+req. esting tiihyou make @ Loan to me on the terms described 1 MA ” this Loan A\ ent setting the
+in this Loan Agreement and in an amount equal to all or part of terms applicat te to my Lom, ‘The Te 6 AY ” also
+the Loan Amount Requested. When you receive my includes the Application and the Disclosure Statement relating
+‘Application, you are not agreeing to Jend me money. You have to the Loan I obtain subject to the terms of this Ay t In
+the right not to make a Loan or to lend an amount less than the the event of any inco IE es bebween eis L
+Loan Amount Requested. If you decide to make a Loan to me, “Agreement and the Disclosure Statement, the terms of the
+you will disburse the Loan funds either @) directly to me Disclosure Statement shall govern.
+Zrectronically of by sending a check to me, or (b) directly to the ae oment Peri the petiod begiming on the
+eareie wepon anal debts as specified by me in Disbursement Date and continving for the number of scheduled
+my AP} ion ). * : "
+AE ee Tay application witht any fee or penalty installment payments as set forth in my Disclosure Statement.
+rior to funding of the loan, as long as 1 provide you with D. INTEREST
+______.__ifisfent advance natice to stop the loan funding. 7 ST soni . ;
++= ~3)"Desieasng the Total Lan Amoiunt~ You-can-decrease the=—-- 1 decease cx sieare tan anne oe
+Total Loan Amount (j) based on updated payof? information Disclosure Statement for the term of my Loan, on the principal
+you subsequently ose onthe PiorDebtsThavedeatfied in ange of my Loan oustanding fom tne to tne. Ire wil
+my Application, (i) if 1 ask you in writing to remove a Prior be calculated on a daily simple interest basis according to the
+Debt from this Loan afer I provide this signed Loan Agresmest ste oe aces each day during the tenn ofthe
+Page 2/15
+Version Effective Date 5/11/2022
+
+--- PAGE 4 (OCR) ---
+: € THIS IS A COPY
+DocuSign Envelope ID: 7D4E6E07-2CCA-41EE-B723-0A21148A9783 caisiee copy view of fhe Authorttative Copy eld
+by the designated custociian :
+Loan. The daily interest rate will be equal to the annual interest using periods in which I have enabled payroll direct deposits -
+rate in effect on that day, divided by the actual number of days of at Jeast $1,000/month to a Direct Deposit Account in -
+in that calendar year. accordance with SoFi’s reasonable procedures and requirements
+2. Capitalization —I agree that you may, at your option, and to be determined at SoFi’s sole discretion. This discount will be
+unless otherwise prohibited by applicable law, add all accrued ost during periods in which SoFi determines I have tuned off
+and unpaid interest to the principal balance of my Loan direct deposits to my Direct Deposit Account. 1 am not required i
+(“capitalized interest”) at the end of any authorized period of to enroll in direct deposits to receive a Loan.
+forbearance. In all cases, thereafter, interest will accrue on the
+new principal balance. In addition, to the extent permitted by F. ORIGINATION FEE i
+applicable law, if 1 am in default on my Loan, you may, at your ‘You may charge me a loan origination fee when loan proceeds i
+option, add all accrued and unpaid interest to the principal are disbursed. The total amount of the estimated loan '
+balance of my Loan upon such default. Thereafter, interest will origination fee, if any, will be disclosed to me on my Disclosure
+aceme on the new principal balance at the Fixed Interest Rate. Statement. The amount of the loan origination fee, if any, will :
+3. Calculation — The Fixed Interest Rate will be identified on ‘be deducted from my loan proceeds and paid to the Lender i
+the Disclosure Statement you send me. If my loan has a Fixed when my Loan is disbursed. If I prepay this Loan in full or in |
+Interest Rate it will not increase or decrease over the life of my part af any time, I understand that I will not be entitled to a j
+Loan. if at any time the Fixed Interest Rate as provided in this refund of any part of this loan origination fee unless requfired by i
+Section is not permitted by applicable law, interest will accrue law. S i
+at the highest rate allowed by applicable law. a © L
+G. RIGHT TO PREPAY ee, i
+E, TERMS OF REPAYMENT T have the right to prepay all or any gixt of my'Zipani“akanyetir L
+1. Repayment Poriod - The Repayment Period will begin on without penalty. Any partial pifimentepill be ipleditetegninst i
+the Disbursement Date and will continue for the period my Loan Balance as descx ed'in Sections, WA Ey i
+specified in the Disclosure Statement, The amounts shown on = a we . |
+my monthly statements will be consecutive monthly H. FORBEARANCES, Ps eS |
+installments of principal and interest in approximately equal ‘You may gis mea, forbegiadirin ‘three (3) monthrincrements if {
+amounts over the number of months in the Repayment Period. Jam tempOfarily Utable tamake my schéduled loan payments i
+Daring the Repayment Period, you will send me monthly _for unemplisjment “Gkguests far foybafatice must be submited ;
+statements electronically (showing Total Loan Amount and the iq accordance witli, you Gestonable procedures and i
+amount of my monthly payment that is due), I will make Teqiizements3 and fesdecision to grant my request for H
+monthly payments in the amounts and no Jater than the payméat forbeszance ‘Shall be solély at your discretion. During ony i
+due dates shown on my electronic billing statements until] period “tf, fatbearance, regularly scheduled payments of i
+| hhave paid all of the principal and interest and anyother charges pfincipal ofBiy Loan may be deferred to the extent permitted |
+| I may owe on my Loan. a, eRe, dy applicable law. Except as described above, I understand that i
+| 2. Amounts Owing at the End of theStepapment Pertgd; T will remain responsible for all interest accruing during any }
+| Since interest accrues daily upon.dk@Aitipaid piiiicipal balanee, period of forbearance and thet to the extent permitted by i
+of my Loan, if I make payments liek my payment due dates, 12 applicable law you may add any interest that 1 do not pay Hl
+may owe additional intergstelf I ha¥esnoL paid other fees and™” during any forbearance period to the principal balance as :
+charges, 1 will also,<iye additinital atglints for those fees and described in Section D.2. 1 understand that any periods of :
+charges. In such céfes you will iggreastithe amount of my last forbearance will extend my Repayment Period as defined in :
+monthly payment the amount eessaryete repay my Loan in Section E.1 unless prohibited by applicable law. |
+3Z Application OfRayments Fo the extent permitted by L_ COLLECTION COSTS :
+dpplicable law, payimebis..will@he applied first to fees and Unless prohibited by applicable law, I agree to pay you all i
+Gligrges, then tqfaccried Sinterest to the date payment is amounts, including reasonable attomeys’ fees, and collection i
+Egtived, and thelgany remainder to the principal balance of my agency, court and other collection costs that you incur in i
+ORE a collecting or enforcing the terms of my Loan (collectively, :
+4, “BatjgyfGe' Benefits — 1 may be entitled to the following “Collection Costs") to the extent permitted by applicable law. i
+borrower benefit by meeting the criteria listed below: The Collection Costs that I agree to pay may also include fees i
+Electronic Payment Benefit (AutoPay): If 1 agree to make and costs incurred in connection with any appellate or i
+monthly principal and interest payments by an automatic, bankruptcy proceedings to the extent permitted by applicable :
+monthly deduction from a savings or checking account and law. i
+follow your procedures to do so, my Fixed Interest Rate will be :
+reduced by 0.25% for so long as I continue to make such J. DEFAULT
+automatic, electronic monthly payments. This benefit will To the extent permitted by applicable Jaw, I will be in default
+discontinve and be lost for periods in which I do not pay by and you have the right to give me notice that the whole
+automatic deduction from my savings or checking account. This outstanding principal balance, accrued interest, and all other
+benefit is suspended during periods of forbearance. Direct amounts payable to you under this Agreement, are duc and
+Deposit Discount: To be eligible to potentially receive an payable at once (subject to any applicable law which may give
+___.. additional, 0.25% interest rate reduction for setting up direct me aright to cure my default) ift (1) I fail to make any monthly
+~~ —~Genosit with a SOFT Checking and Savinigs-account offered by---—— “payment to:you- within thirty (30).days-of-its.due date; or (Q)-Lo =
+SoFi Bank, N.A. or cligible cash management account offered fail to notify you in writing of a change in my name, address,
+by SoFi Securities, LLC (‘Direct Deposit Account”), I must telephone number, or employment status; or (3) I become the
+have an open Direct Deposit Account within 30 days of the subject of proceedings under the United States Bankruptcy
+funding of my Loan. Once eligible, I will receive this discount Code or assign my assets for the benefit of my creditors; or (4) 1
+Page 3/15
+Version Effective Date 5/11/2022
+|
+
+--- PAGE 5 (OCR) ---
+ic : 2CCA-4 THIS IS A COPY
+Doousign Envelope ID: 7D4ESEO7 NEE-E7ZS-0A21 140A8783 This is a copy view of the Authoritative Copy held
+by the designated custoctian .
+break any of my other agreements in my Application or this INCLUDING THIS AGREEMENT, WILL BE GOVERNED _
+‘Agreement; or (5) I make any false, misleading or materially BY UTAH LAW, WITHOUT REGARD TO CONFLICT OF ps
+incomplete statement in applying for this Loan, or to you at any LAW RULES, except that Section P (Arbitration Agreement) is °
+time during the Repayment Period; or (6) I am declared legally governed by the Federal Arbitration Act and not by any state
+incompetent or incapacitated. If I default, you may add all Taw governing arbitration.
+accrued and unpaid interest and other amounts to the principal 2, I agree to update the information on my Application
+balance of my Loan upon such default as described in Section whenever you ask me to do so.
+D.2. If] default, I will be required to pay interest on this Loan 3, My fesponsibility for paying my Loan is unaffected by
+soarging fer default at the same rate of interest applicable to your failure to notify me that a required payment has not been
+this Loan prior to my default. made, You may delay, fail to exercise, or waive any of your :
+rights on any occasion without losing your entitlement to
+K. NOTICES exercise the right at any future time, or on any future occasion.
+1. will send written notice to you within ten (10) days after You will not be obligated to make any demand upon me, send
+any change in my name, address, e-mail address, telephone me any notice, present my Application to me for payment or
+number or employment status, I will send such written notice to make protest of non-payment to me before suing to collect my :
+SOFI BANK, N.A., 2750 East Cottonwood Pkwy, Suite 300, Loan if I am in default, and to the extent permitted by i
+Cottonwood Heights, UT 84121, or any future address or applicable law, Lhereby waive any right I might otherwise have i
+electronic method you provide me. to require such actions. Without losing any of your rights undes :
+2. Any communication between you and the Borrower or any this Agreement, you may accept late payments or ‘partial i
+Co-Borrower/Joint Applicant will be binding on the Borrower payments. I will not send you partial payments mifked i
+and any Co-Borrower/loint Applicant and all disclosures “paid in full?” “without recours@or witli offre, sitiilar i
+provided by you to the Borrower or Co-Borrower/Joint language unless those payménts ir@ymarked fo Feanent i
+Applicant will be deemed simultaneously received by all handling and sent togSOFI BANKANA) 275039 |
+patties, Any notice required to be given to me by you may be Cottonwood Pkwy, Suite 300, Cottonwepd’ Heights, U L
+given to the Borrower or any Co-Borrower/Joint Applicant and 84121, or to sgh other, addres$sa? electroniiapethod as T i
+shall be binding on, and deemed received by, the Borrower and may be gixgn ittthe fu yas” all |
+any Co-Borrower/Joint Applicant will be effective when mailed 4. TCPA Consent - Néyithstandinggeny current or prior :
+by first class mail to the latest address you have for me, or _clection tolopt in Or-Ogt ouk GE zeceifing telemarketing calls or i
+when transmitted by electronic communication to the latest e- ESMS mestigies (including YExGmessazes) from you, your :
+mail address you have for me. nughts, repieentativeSpfiiliates or anyone calling on your i
+a behalfel.expressly consent to be contacted by you, your agents, i
+L. CREDIT REPORTING AND INFORMATION | represehigtisgs, affiliates, or anyone calling on your behalf for i
+SHARING ae ff any end allpuitposes arising out of or relating to my Loan, at :
+1, You or your agents may report informatiorcaBout inty any telephone number, or physical or email or electronic i
+account to credit burcaus, Late paymefiispaitssed paymigutts address 1 provide or at which I may be reached. Telephone :
+or other defaults in my accoupfigmay be reflected in mys, numbers I provide include those 1 give to you, those from i
+credit report. Le ss eS which 1 or others contact you with regard to my account, or i
+2. Tumderstand that theeteporting Af infefinstion about my” which you obtain through other means. I agree you may contact :
+account to credit repiting apuiuies Iiydversely affect my me in any way, inclding SMS messages (including text i
+credit rating and mgability to get@ther Bedi. messages) calls using prerecorded messages or artificial voice, t
+3. Talso agree tiat you may report mysiame, the fact that I and calls and messages delivered using automatic telephone :
+hayestiieiea.Loagfrom SOFI BANK, NA; and information dialing systems (auto-dialer) or an automatic texting system. :
+akigut my paymen(shistory on Ay account, including if T ‘Antomated messages may be played when the telephone is :
+default, to investorsavha.qwfya participation interest or answered, whether by me or someone else. Jn the event that an E
+ther interest inafty Loain=— agent or representative calls, he or she may also leave a E
+= ES message on my answering machine, voice mail, or send one via i
+SSIOINT AND SEVERAL LIABILITY text. 1 consent to receive SMS messages (including text
+1, SEuEUability of any Co-Borrower/Joint Applicant to repay messages), calls and messages (including prerecorded and :
+this loan in full is in addition to and not in liea of the artificial voice and autodialed) from you, your agents, .
+obligations of the primary Borrower to repay the loan in full. representatives, affiliates or anyone calling on your belulf at the i
+The Co-Borrower/Joint Applicant agrees to abide by the terms specific number{s} I have provided to you, or nunabers you can
+and conditions of this Agreement or any other documents reasonably associate with my loan (through skip-trace, caller ID
+provided or executed as part of the application process as if an capture or other means), with information or questions about i
+original signatory. your application or loan. I certify, warrant and represent that the :
+2. Lender has sole discretion to proceed against both the telephone numbers that I have provided to you are my contact
+Borrower and any Co-Borrower/Joint Applicant to recover all numbers, Lrepresent that I am permitted to receive calls at each :
+the amounts due under this Loan Agreement. Further, you can of the telephone numbers I have provided to you. I agree to
+accept instructions from the Borrower or any promptly alert you whenever I stop using a particular telephone
+Co-Borrower/Joint Applicant. number. I also consent to you and your agents, represeatatives,
+= ae affiliates or anyone calling on your behalf to communicate with
+—-= fap ETTONAL AGREEMENTS: —"---- —-— ~~ +--+ ~any=persons=Tisted inmy_Application .0s_employment and LS
+1. I understand that you are located in Utah and that my personal references. YOU AND YOUR AGENTS, 7s
+Application will be entered into in the same state REPRESENTATIVES, AFFILIATES AND ANYONE
+CONSEQUENTLY, UNLESS PROHIBITED BY CALLING ON YOUR BEHALF MAY USE SUCH MEANS
+APPLICABLE LAW, THE PROVISIONS OF MY LOAN, OF COMMUNICATION DESCRIBED IN THIS SECTION
+Page 4/15
+Version Effective Date 5/11/2022
+
+--- PAGE 6 (OCR) ---
+. THIS IS A COPY
+DocuSign Envelope ID: 7DAE6E07-2CCA-41EE-B723-0A21148A9783 . This Is a copy view of the Authoritative Copy hetd
+by the designated custodian .
+EVEN IF I WILL INCUR COSTS TO RECEIVE SUCH transactions or accounts); and (4) any participation fee charged -
+PHONE MESSAGES, TEXT MESSAGES, E-MAILS OR (other than certain participation fees for a credit card account). -
+OTHER MEANS. To obtain an oral statement regarding the Military Annual
+5. Call Recording — I agree that you and your agents, Percentage Rate and a description of the payment obligation, I
+representatives, affiliates or anyone calling on your behalf may may call the following toll-free phone number: (855) 731-5709.
+contact me on a recorded line. 14. IfT sign this Loan Agreement electronically, then: (?) You
+6. I may not assign my Loan Agreement (including my agree to keep an electronic record of the signed Loan
+Application) or any of its benefits or obligations. You may ‘Agreement and provide a printed copy to me upon request, and
+assign my Loan Agreement (including my Application) at any i) 1 agree to download and print a copy of this Loan
+time. The terms and conditions of my Loan Agreement apply to, Agreement for my records when I sign it I understand and
+bind, and inure to the benefits of your successors and assigns. agree that my clectronic signature or a facsimile of my i
+7. f any provision of this Agreement is held invalid or signature will be just as valid as my handwritten signature on a
+unenforceable, that provision shall be considered omitted from paper document. :
+this Agreement without affecting the validity or enforcesbility 15. NOT NEGOTIABLE. This Loan Agreement is not a i
+of the remainder of this Agreement. promissory note or other “instrument” (as such term is defined i
+8. A provision of this Agreement may only be modified if in Article 9 of the Uniform Commercial Code). The delivery or i
+jointly agreed upon in writing by you and me. possession of this Loan Agreement shall not be effegiive to i
+9. All parties to this Loan Agreement agree to fully cooperate transfer any interest in the Lender’ rights under thiLoan :
+and adjust all typographical, computer, calculation, or clerical Agreement or to create or affect any priorityBi an intépeist in H
+errors discovered in any or all of the Joan documents including the Lender's rights under this Loan Agreeme Goer an Povher i
+the Loan Agreement and Disclosure Statement. In the event this interest in the Lender's rights underdis Loan Aeresment. Va i
+procedure is used, I will be notified and receive a corrected a > 2 Be i
+copy of the changed document. 0. CERTIFICATIONSZAND AUTHORIZATIONS? OF :
+10, All payments on my Loan will be made in United States BORROWER ‘ E ae |
+dollars, and if paid by check or draft, drawn upon a financial 1. I declare wider penalty of.oStjury underdic}laws of the i
+institution located in the United States. My obligation to make United States 0 ca dhaGhie following is trie’ and correct. :
+monthly payments in accordance with Section E.1 is not T certify tljat the GRformatign containgdgin my Application is i
+affected by any withholding taxes required to be paid under any _true, compiele andiubyrect Yahthe,biGSt'OF my knowledge and :
+foreign law, and notwithstanding any such law that requires belief and if fnade im cd falthesfecertfy that the loan proceeds |
+withholding taxes on my payments under my Loan, I agree to Wabgnly beused os ‘personal, family, or household L
+make all required payments under this Loan to you or aff expenses anhot for te, business purposes, investment, i
+subsequent holder. | purchasogiefisecurities, post-secondary education or short-term i
+11. My failure to receive a coupon book or statemer it whetfick bridge finatieng :
+electronically or by mail does not relieve me.of miy-abligatin 2. 1 authorize you or your agents to: (1) gather and share :
+to make any required loan paymentsig@isegudance Witizslie from time to time credit-related, employment and other :
+tems and conditions of this Agre aE ach Ss information about me (including avy information from the Loan :
+12. Limits on Interest, Foes, Chatéesor Costs 2's law which, Agreement or about this Loan or my payment history) from and i
+applies to this Loan and.whiah. sets maximuntfimits on interest,” with consumer reporting agencies, and others in accordance :
+fees, charges, or cosifeollected gr.to b sgpilected in connection with applicable law; (2) respond to inquiries from prior or L
+with this Loan exogéd permitted Tats, Hien: subsequent lenders or holders or loan servicers with respect to :
+(@) Any such inléfest, fees, charges or Wotts shall be reduced my Loan and related documents; and (3) release information
+by theamlins negessary to compliswith The permitted limits, and make inquiries to the persons 1 have listed in my i
+andp(b) any’ sumsualzeady collegigd from me which exceed Application as employers and references, My authorization F
+fefmitted limits will’tisrefand@ito me. You may choose to under this Section O applies to this Loan, any future loans that i
+tmuke the refunds educimgthe amounts I owe under this may be offered to me by you, any updates, renewals or t
+Kgreement. extensions of this Loan that may be offered to me, any hardship :
+GE MILITARS)LENDING ACT: If I am 2 member of the forbearance of this Loan or any future loans that may be :
+armsictitexscor a dependent of such member covered by the requested by me, and for any review or collection of this Loan
+federal Military Lending Act, then any provision of this Loan, or any future loans that may be offered to me. I understand that
+including the terms in this Agreement, that is not permitted or a.credit report is obtained for this loan request. Tf you agree to
+enforceable against me under the Military Lending Act shall not make this Loan to me, a consumer credit report may be
+apply to me. If I would like more information about whether I requested or used in connection with renewals or extensions of
+am covered by the Military Lending Act, I may contact you at any credit for which I have applied, reviewing my Loan, taking
+(855) 731-5709. IF 1 AM COVERED BY THE MILITARY collection action on my Loan, or legitimate purposes associated
+LENDING ACT, THEN THE FOLLOWING APPLIES: with my Loan. If I live in a community property state, I
+Federal Jaw provides important protections to members of the authorize you to gather credit- related information from others *
+‘Armed Forces and their dependents relating to extensions of about my spouse. If I ask you, you will tell me if you have
+consumer credit. In gencral, the cost of consumer credit to 3 requested information about me (or about my spouse if
+member of the Armed Forces and his or her dependents may not applicable) from a consumer reporting agency and provide me
+exceed an annual percentage rate of thirty-six percent (36%). -_with the name and address of any agency that furnished you
+= -- = = —- Tei Sane tite'ielude, as applicable tothe credit transaction or-- ~~~ -with wreport.=-— = ss
+account: (1) the costs associated with credit insurance 3. I authorize you and your agents to verify my Social ——
+premiums; (2) fees for ancillary products sold in connection Security number with the Social Security Administration (SSA)
+with the credit transaction; (3) any application fee charged and, if the number on my loan record is incomect, then 1
+(other than certain application fees for specified credit authorize SSA to disclose my correct social security number to
+Page S/1S
+‘Version Effective Date 5/11/2022
+
+--- PAGE 7 (OCR) ---
+i : = THIS IS A COPY
+DoouSign Envelope ID: 7D4E6EO7-2CCA-41EE-B723-0A21148A9783 cea le copy view of the Authorttatlve Copy held
+by the designated custodian .
+these persons. that disputes about the validity or enforceability of the Loan ~
+Agreement as a whole are for the arbitrator to decide. :
+THIS LOAN AGREEMENT CONTAINS AN ARBITRATION
+PROVISION: TO THE EXTENT PERMITTED UNDER RIGHT TO REJECT: I may reject this Arbitration
+FEDERAL LAW, YOU AND I AGREE THAT EITHER ‘Agreement by mailing a signed rejection notice to SOFI
+PARTY MAY ELECT TO ARBITRATE AND REQUIRE THE BANK, N.A. 2750 East Cottonwood Phary, Suite 300, i
+OTHER PARTY TO ARBITRATE ANY CLAIM UNDER THE Cottonwood Heights, UT 84121 within sixty (60) days after
+FOLLOWING TERMS AND CONDITIONS, WHICH ARE the first Disbursement Date. Any rejection nofice must
+PART OF THIS AGREEMENT. EFFECTIVE AS OF include my name, address, e-mail address, telephone :
+OCTOBER 3, 2016, THIS ARBITRATION AGREEMENT number and loan or account number. i
+DOES NOT APPLY If, | AM A MEMBER OF THE ARMED
+FORCES OR A DEPENDENT OF SUCH MEMBER IMPORTANT DISCLOSURE AND JURY TRIAL
+COVERED BY THE FEDERAL MILITARY LENDING ACT. WAIVER: IF EITHER YOU OR I CHOOSE ARBITRATION,
+IF I WOULD LIKE MORE INFORMATION ABOUT NEITHER PARTY WILL HAVE THE RIGHT TO A JURY i
+WHETHER I AM COVERED BY THE MILITARY LENDING TRIAL, TO ENGAGE IN DISCOVERY EXCEPT AS H
+ACT, IN WHICH CASE THIS ARBITRATION AGREEMENT PROVIDED IN THE APPLICABLE ARBITRATION RULES, i
+DOES NOT APPLY TO MB, 1 MAY CONTACT SOFI AT OR OTHERWISE TO LITIGATE THE DISPUTE ORGLAIM i
+“ (855) 456-7634. IN ANY COURT (OTHER THAN IN AN ACTIQM TO i
+ENFORCE THE ARBITRATION AGREEMENT Oj: THE \
+P. ARBITRATION AGREEMENT- Please read carefully. ARBITRATOR’S AWARD). FURTHER, ! Wi-EGNOT HAVE i
+Except as expressly provided below, I agree any claim, THE RIGHT TO PARTICIPATE #8.A R PRESENT ATIVE |
+dispute or controversy arising out of or related to (a) my OR MEMBER OF ANYZ{SLASHs OF F< AN i
+Loan, my Application, this Agreement, my acceptance of the PERTAINING TO ASI” CLAIMS, SUB ==TO |
+Loan, or my Disclosure Statement or (b) any relationship ARBITRATION. THES RBITRATOR'S DECI SQN WILL BE i
+resulting from my Loan, or any activities in connection with FINAL AND BINDING (CERESOR ANY’ APPEAL RIGHT i
+my Loan, or (c) the disclosures provided or required to be ‘UNDER THE GAA. OFHER-RIGHTS THAT-"YOU OR 1 H
+provided in connection with my Loan (including, without WOULD \HAVESIN EGURT ALS@, MAY NOT BE H
+limitation, the Disclosure Statement), or the underwriting, AVAILABIS: IN ARBITRATION. eo" {
+servieing or collection of my Loan, or (d) any insurance or Ge, LS eS :
+other service related to my Loan, or (e) any other agreement EGASS ACTION WAIVER: IF EITHER YOU OR I H
+related to my Loan or any such service, or (f) breach of thls ELECETOARBITRATE A CLAIM, NEITHER YOU NOR i
+Agreement or any other such agreement, whether based san I WILEGHAVE THE RIGHT TO PARTICIPATE IN A H
+- statute, contract, tort or any other legal theory-(collectively, CLASS AGHION, PRIVATE ATTORNEY GENERAL i
+any “Claim”) shall be, at my or your election, subibitted:Lo ACTION OR OTHER REPRESENTATIVE ACTION IN :
+and resolved on an individual basis.h@binting arbitratiin COURT OR IN ARBITRATION, EITHER AS A CLASS :
+under the Federal Arbitration Acti29°U.S.C. WG] et seq. the, REPRESENTATIVE OR CLASS MEMBER. Further, unless 1
+“FAA”) before the AmericaiigA tiga) Associatiowe’, both you and I agree otherwise in writing, the arbitrator may i
+(“AAA”) under its Consumer AtBitratiggrRules (“AAA™ not join or consolidate Claims with claims of any other persons. i
+Rules”) in effect gté#iie time:the arbitration is brought, or No arbitrator shall have authority to conduct any arbitration in i
+before any other/irty that youtand:aagree to in writing, violation of this provision or to issue any relief that applies to :
+provided that saéiiparty must ngfcb weap pace a formal or any person or entity except you and me individually. !
+inforsfialipalicy ‘iat is incon: isfent with or purports to i
+oygrtide the terms.of this Arbiteifion Agreement. The AAA PROCEDURES: If I reside in the U.S., any arbitration hearing i
+Riles are availableAnline-gf-www.adrorg, If the AAA shall take place within the federal judicial district in which 1 i
+Gahnot serve aggidministrator and we cannot agree on a reside. If I reside outside the United States, J agree that any i
+@lacement, a-fourt with jurisdiction will select the arbitration hearing shall take place in San Francisco, California. i
+digihistrator.dr-arbitrator. For purposes of this Section P, Each party will bear the expense of its own attorneys, experts .
+the teramtisoe” “your,” and “yours” and “Lender” include and witnesses, regardless of which party prevails, unless
+the Lender, any other subsequent holder of my Loan, and applicable law or this Agreement gives a right to recover any of
+all of Lender’s and thelr officers, directors, employees, those fees from the other party. If my Claim is for $10,000 or :
+affiliates, subsidiaries, parents, agents, and service less, you agree that I may choose whether the arbitration will be
+providers. These ferms also include any party named as a conducted solely on the basis of documents submitted to the :
+codefendant with you in a Claim asserted by me, such as arbitrator, through a telephonic hearing or by an in-person
+loan servicers or debt collectors. “Claim” has the broadest hearing as established by the AAA Rules. If my Claim exceeds :
+possible meaning, and includes initial claims, counterclaims, $10,000, the right to a hearing will be determined by the AAA :
+crossclaims and third-party claims. It includes disputes based Rules, All fees and expenses of the arbitrator and administrative
+upon contract, tort, consumer rights, fraud and other intentional fees and expenses of the arbitration shall be paid by the parties :
+torts, constitution, statute, regulation, ordinance, common law as provided by the AAA Rules governing the proceeding, or by
+and equity (including claims for injunctive or declaratory specific ruling by the arbitrator or by agreement of the parties. i
+= = relief), However, “Claim” does not include (A) any individual The arbitrator shall have the authority to award in favor of the :
+action brought by me in smell claims cout or my state's ~~~~~“individnal party seeking-relief “all, remedies _permitted—by- =
+equivalent court, unless such action is transferred, removed or applicable .substantive law, including, without limitation,
+appealed to a different court, or (B) disputes about the validity, compensatory, statutory and punitive damages (subject to t
+enforceability, coverage or scope of this Arbitration Agreement constitutional limits that would apply in court), and attomeys” :
+or any part thereof, which are for a court to decide, provided fees and costs. In addition, the arbitrator may award declaratory :
+Page 6/15
+Version Effective Date 5/11/2022
+
+--- PAGE 8 (OCR) ---
+‘i 7 THIS IS A COPY
+DocuSign Envelope ID: 7D4E6E07- 2CCA~41EE-B723-0A21148A9783 This Is a copy view of the Authoritative Copy held
+by the designated custoctian
+or injunctive relief but only in favor of the individual party the arbitrator from awarding relief on behalf of third parties are -
+seeking relief and only to the extent necessary to provide relief unenforceable with respect to such Claim (and that +
+warranted in that patty’s individual Claim. Upon the timely determination becomes final after all appeals have been
+request of either party, the arbitrator shall write a brief exhausted), the Claim for public injunctive relief will be
+explanation of the basis of his or ber award. Any court with determined in court and any individual Claims seeking
+jurisdiction may enter judgment upon the arbitrator's award. If monetary relief will be arbitrated. In such a case the parties i
+the arbitrator determines that any claim or defense is frivolous will request that the court stay the Claim for public. injunctive
+or wrongfully intended to oppress the other party, the arbitrator relief until the arbitration award pertaining to individual relict
+may award sanctions in the form of fees and expenses has been entered in court, In no event will a Claim for public :
+reasonably incurred by the other party (including arbitration injunctive relief be arbitrated. :
+administration fees, arbitrator’s fees, and attorney, expert and t
+witness fees), to the extent such fees and expenses could be Q. DISCLOSURE NOTICES
+imposed under Rule 11 of the Federal Rules of Civil Procedure. NOTICE TO CONSUMER. (For purposes of the following :
+No arbitration award involving the parties will have any notice, the word “you” refers to the Borrower not the Lender) 1. :
+preclusive effect as to issues or claims in any dispute involving DO NOT SIGN THE APPLICATION BEFORE YOU READ ;
+anyone who is not a party to the arbitration, nor will an THIS AGREEMENT. 2. YOU ARE ENTITLED TO A COPY i
+arbitration award in prior disputes involving other parties have OF THIS DOCUMENT. 3. YOU MAY PREPAY THE (PAID i
+reclusive effect in an arbitration between the parties to this BALANCE AT ANY TIME WITHOUT PENALTY AND2MAY :
+Asbitration Agreement. BE ENTITLED TO A REFUND OF UNEARMED CHARGES L
+IN ACCORDANCE WITH LAW. Be. |B i
+NON-WAIVER: Even if all parties bave opted to litigate a ne |
+Claim in court, you or I may elect arbitration with respect to Notice to Borrowers RegardingLonitQates ¥\ at H
+any Claim made by a new party or any Claim later asserted by a Tunderstand that you may@iiffransfer ov@sigriiny Agreetie :
+party in that or any related or unrelated Jawsuit (including a without my consen@Should ownershipsat uny Loan“be !
+Claim initially asserted on an individual basis but modified to transfered, 1 gull be hotifigh<at"tbe namie Bddress, ond i
+be asserted on a class, representative or multi-party basis). telephono jabmblgitof hhejfed@slender if the address to which T i
+Nothing in that litigation shall constitute a waiver of any rights rust make paymétdy changes, Sale or taSfer of my Loan does Hl
+under this Arbitration Agreement. For example, if you file a _ not affect iy rightand respphsbiltigs-inder this Agreement. I |
+lawsuit against me in court to recover amounts due under the “understand iat actinein the'gapacity of a non-fiduciary agent i
+Loan Agreement, [have the right to request arbitration, but if tebe, you val maintlima register to record the entitlement to i
+do not elect to request arbitration, you reserve and do not waite payhteits ofyprincipal and interest on my Agreement and that i
+the right to request arbitration of any Claim (including any beneficliltgyisership of such payments under my Agreement as :
+counterclaim) I later assert against you in that or any.ye lated Get reflected iit@ie register will be conclusive notwithstanding i
+unrelated lawsuit. This Arbitration Agreement will appigsto ally notice to the contrary. You will notify me of a change in i
+Claims, even ifthe facts and circumstagosSSiving tise tote | ownership reflected in the register if (1) this alters the address :
+Claims existed before the effective,dajeot this Arbitration “i to which I must make payments or (2) upon my reasonable i
+Agreement. von EB ea written request. Sale, assignment or transfer of my Agreement i
+aS A - or beneficial interest in payments of principal and interest on :
+GOVERNING LAWS This“Aghitratign=Agreement is made my Agreement does not affect my rights and responsibilities i
+pursuant to a transaction invol¥iig intestate commerce and under this Agreement. i
+shall be governed?by the EAA‘=ind nofby any state law j
+oncatigie@nbitration. If I have 4:duestiod”ubout the AAA, I CUSTOMER IDENTIFICATION POLICY NOTICE i
+aggcontact them ak fullows: Amefipan Arbitration Association, To help the government fight the funding of terrorism and H
+(38 Broadway, Floor 2h, News¥ork, N.Y. 10271, 212-716- money laundering activities, U.S. Federal law requires financial |
+800, mmadiog institutions to obtain, verify and record information that i
+= =] identifies each person (individuals and businesses) who opens i
+SURRIVAL, SEVERABILITY: This Arbitration Agreement ‘an account, What this means for you: (For purposes of the :
+hall SqaviyeUll payment of the Loan, your sale or transfer of following notice, the word “you” refers to the Borrower not the i
+the Loan, any bankruptcy or insolvency, any forbearance or Lender) When you open an account, we will ask for your :
+modification granted pursuant to this Agreement, any name, address, date of birth and other information that will
+cancellation or request for cancellation of the Agreement or any allow us to identify you. We may also ask to sce your i
+disbursements under the Agreement, If any part or parts of this driver’s license or other identifying documents. i
+Asbitration Agreement are found to be invalid or unenforceable i
+by a decision of a tribunal of competent jurisdiction, then such State Notices — I understand that the following notices are or i
+specific part or parts shall be ofno force and effect and shall be may be required by state Jaw and that these notices may not '
+severed, but the remainder of this Arbitration Agreement shall describe all of the rights that I have under state and federal law. :
+continue in full force and effect, except that: (A) If a Unless otherwise indicated, each notice applies or may apply to
+determination is made in a proceeding involving you and me borrowers and any Co-Borrower/Joint Applicant who live in the
+that the Class Action Waiver is invalid or unenforceable, only indicated state on the dates that they signed theix Applications
+this sentence of this Arbitration Agreement will remain in force and to borrowers and any Co-Borrower/Joint Applicant who are
+snd the veniainder of this Arbitration Agreement shall be-mull--— —residents-of that state ———— = == == as
+and void, provided that the determination conceming the Class
+‘Action Waiver shall be subject to appeal, and (B) If a Claim is FOR ALABAMA RESIDENTS: (For purposes of the following
+brought secking public injunctive relief and a court determines notice, the word “you” refers to the Borrower not the Lender)
+that the restrictions in this Arbitration Agreement prohibiting CAUTION - IT IS IMPORTANT THAT YOU THOROUGHLY
+Page 7/15
+Version Effective Date 5/11/2022
+
+--- PAGE 9 (OCR) ---
+i : -B723+ THIS IS ACOPY
+DocuSign Envelope ID: 7D4E6E07-2CCA-~41EE-B723-0A21148A9783 Fee ie avy view of the Authoritative Copy held
+by the designated custocfian
+READ THE CONTRACT BEFORE YOU SIGN IT. KANSAS RESIDENTS: NOTICE TO CONSUMER: 1. Do not -
+sign this agreement before you read it. 2. ‘You are entitled to a aa
+CALIFORNIA AND UTAH RESIDENTS: As required by copy of this agreement. 3. You may prepay the unpaid balance
+California and Utah law, I am notified that a negative credit at any time without penalty.
+report reflecting on my credit record may be submitted to a
+credit reporting agency if I fail to falfill my credit obligation KANSAS RESIDENTS: You and I agree that this Agreement is :
+tems. subject to the provisions of K.S.A 16a-1-101 through 162-9-102
+applying to consumer credit transactions.
+CALIFORNIA RESIDENTS: I have the right to probibit the :
+use of information contained in my credit file in connection MASSACHUSETTS RESIDENTS: Massachusetts law :
+with transactions not initiated by me, I may exercise this right prohibits discrimination based upon marital status or sexual ‘
+by notifying the consumer credit reporting agency. A married orientation.
+applicant may apply for a separate account. If you take any i
+adverse action as defined by Section 1785.3 of the California MISSOURI RESIDENTS: (For purposes of the following :
+Civil Code and the adverse action is based, in whole or in part, notice, the word “you” refers to the Borrower not the Lender). i]
+‘on any information contained in a consumer credit report, I Oral or unexecuted agreements or commitments to loan money, i
+have the right to obtain within sixty (60) days a free copy of my extend credit or to forbear from enforcing repayment ofa debt |
+consumer credit report from the consumer reporting agency including agreements to extend or renew such debt gig not i
+which furnished you my consumer credit report and from any enforceable, To protect you (borrower(s)) andai@xfereditolyifrom |
+other consumer credit reporting agency which compiles and misunderstanding or disappointment, any agreeiebts we\gach |
+maintains files on consumers on a nationwide basis. I have the covering such matters are containeddiishis wate, Wich Wghe |
+right as described by Section 1785.16 of the California Civil complete and exclusive statemedPof thelagreenjept belieeeru i
+Code to dispute the accuracy or completeness of any except as we may later aprégin writing tomodifyat. = “SE :
+information in a consumer credit report furnished by the eS aa | |
+consumer credit reporting agency. MAINE, NEWAORKERBODESSLAND ANDEVERMONT 1
+RESIDENGS: ASconstiiestereport (credit report) may be ‘|
+CALIFORNIA RESIDENTS: By signing this Agreement, I obtained figin a Sghsumétpporting agesizy (credit bureau) in i
+certify that I have not paid any loan broker or other person any connectionsatith thigcoan. WAI requgst(l) 1 will be informed :
+fee to obtain this loan from Lender. <Syhether offot consumer reps” were obtained, and (2) if |
+Teparts wertcobtainedstawillbe informed of the names and i
+IOWA RESIDENTS: If my Final Loan Amount is $20,000 add?esies of lle credit Blrtaus that furnished the reports. If you i
+more, then the following notice applies: IMPORTANT: READ agree tO@ak this Loan to me, a consumer credit report may be :
+BEFORE SIGNING. THE TERMS «OF THJS requested ofjsed in connection with renewals or extensions of |
+AGREEMENT SHOULD BE READ CARREULE} any credit for which I have applied, reviewing my Loan, taking i
+BECAUSE ONLY THOSE TERMSANAWRITING AU collection action on my Loan, or legitimate purposes associated i
+ENFORCEABLE. NO OTHERSTERMS (OR ORAL, with my Loan. i
+PROMISES NOT CONTAINED: HIG) WRITTEN 3, i
+CONTRACT MAY BE-LEGALLYENEQREED. YOU OR™” NEBRASKA RESIDENTS: (For purposes of the following i
+I MAY CHANGE Ajit TERMS O'fHIS AGREEMENT notice, “you” refers to the Borrower not the Lender). Oral |
+ONLY BY ANOTHER WRITTEN AGREEMENT, agreements or commitments to loan money, extend credit or :
+eS S SS to forbear from enforcing repayment of a debt including i
+JOWASSESIDEN 1: NOTICE TOONS! WIMER (For purposes agreements promise to extend or renew such debt are not i
+offic following ndtite, the wordsyou” refers to the Borrower enforceable. To protect yo (horrowerfs)) and ars (creditor), i
+df the Lender). 1. Déiot.signais paper before you read it. 2. from misunderstanding or disappointment, any agreements ;
+You are entitled tga copy-oFthis paper, 3. You may prepay the we reach covering such matters are contained in this i
+ijiaid balance afzany time without penalty and may be entitled writing, which is the complete and exclusive statement of
+to Yeezive a refuuby of uneamed charges in accordance with law. the agreement between us, except as we may later agree in i
+Ee writing to modify it. i
+MARYLAND RESIDENTS: You and I have agreed that this :
+Credit Agreement is governed by federal law and the laws of NEW HAMPSHIRE RESIDENTS: If you refer this Loan :
+Utah without regard to conflict of laws rules; if any court Agreement to an attorney for collection, I agree to pay your
+should nevertheless determine that this Agreement is subject to reasonable attorneys’ fees, However, if I prevail in (1) any :
+Maryland Jaws conceming credit, then only to the extent that action, suit, or proceeding you bring, or (2) an action brought :
+Maryland law applies, You and I agree and elect that this by me in connection with this Loan Agreement, reasonable :
+Agreement is made under and governed by Subtitle 10, Credit attorneys? fees shall be paid to me, If I successfully assert a
+Grantor Closed End Credit Provisions, of Title 123 of the partial defense or setoff, recoupment, or counterclaim to an j
+Commercial Law Article of the Annotated Code of Maryland, action brought by you, the court may withhold from you the :
+except as preempted by federal law including without entire amount or such portion of the attomeys’ fees as the court ;
+limitation, 12 U.S.C. § 18314. considers equitable. i
+=— =. =+—.NDIANA-AND'MAINE-RESIDENTS: The provisions-of this _ _-NEW_JERSEY. RESIDENTS: The section headings. of this...
+Loan Agreement regarding the payment of collection agency Agreement are a table of contents and not contract terms. 7
+costs and court costs and where lawsuits must be filed do not Portions of this Agreement with references to actions taken to
+apply to Maine and Indiana residents. the extent of applicable law apply to acts or practices that New
+Jersey law permits or requires. In this Agreement, acts or
+Page 8/15
+Version Effective Date 5/11/2022
+
+--- PAGE 10 (OCR) ---
+DocuSign Envelope 1D: 7D4E6EO7-2CCA-4 THIS IS A COPY
+in Em (0:74 72 EEB729-0A21 14800783 This is a copy view of the Autharitative Copy held
+by the designated custodian :
+
+practices (i) by you which are or may be pemmitted by Application confirms that this loan obligation is being incurred =
+“applicable law” are permitted by New Jersey law, and (ii) that in the interest of my marriage or family. No provision of any >
+may or will be taken by you unless prohibited by “applicable marital property agreement (pre-marital agreement), unilateral
+law” are permitted by New Jersey law, statement under Section 766.59, Wisconsin Statutes, or court
+
+decree under Section 766.70, Wisconsin Statutes, adversely ;
+OHIO RESIDENTS: The Ohio laws against discrimination affects the interest of the Lender unless the Lender, prior to the :
+require that all creditors make credit equally available to all time that the loan is approved, is furnished with a copy of the
+credit worthy customers, and that credit reporting agencies agreement, statement, or decree or has actual knowledge of the
+maintain separate credit histories on each individual upon adverse provision when the obligation to the Lender is incurred. 5
+request. The Ohio Civil Rights Commission administers ‘My spouse has actual knowledge that this credit is being :
+compliance with this law. extended to me. :
+UTAH RESIDENTS: This Agreement is the final expression of
+the agreement between me and you and it may not be By signing on the following signature page, I acknowledge :
+contradicted by evidence of an alleged oral agreement. my receipt of and my acceptance to the terms of this E
+
+‘Agreement. : i
+Married WISCONSIN RESIDENTS: My signature on my i
+
+Page 9/15
+: Version Effective Date 5/11/2022
+
+--- PAGE 11 (OCR) ---
+. ‘ THIS IS A COPY
+DocuSign Envelope ID: 7D4E6E07-2CCA-41EE-B723-0A21148A9783 cei ie copy view of the Authoritative Copy held
+by tho designated custodian
+Signature Page =
+By signing below, I acknowledge that I have received and read the Disclosure Statement and Loan Agreement
+applicable to this Loan and that I accept all of the terms and conditions of the Loan
+I declare that the information provided in connection with my application for this Loan is true and complete to .
+the best of my knowledge and belief. I have read this Loan Agreement and agree to the terms therein. I
+understand and agree that SOFI BANK, N.A. may obtain a consumer credit report in connection with this
+application and in connection with any updates, renewals or extensions of any credit as a result of this
+application.
+Agreement to pay: I agree to pay the lender or any other holder of this Loan all sums disbursed under the :
+terms of this Loan Agreement, any loan origination fee, plus interest and all other fees, charges, and costs H
+that may become due. The terms and conditions set forth in the Loan Agreement constitute the entire :
+agreement between us. & i
+CAUTION -IT 1s IMPORTANT TO THOROUGHLY READ THE CONTRACT BEFORE SIGNING.IT. 4 i
+or purposes of the following notice, the word “you” refers to the Borrower notte Lender) (@)QRO NOT SIGH j
+THIS BEFORE YOU READ THE LOAN AGREEMENT EVEN IF OTHERWISE ABS SED=@),DO NOT i
+. SIGN THIS IF IT CONTAINS ANY BLANK SPACES. (c) YOU ARB ENTERS AN EXACPCOPY OF }
+ANY AGREEMENT YOU SIGN. (4) YOU HAVE THE RIGHT ATA UIMEWO PAY JNADVANCE THE |
+UNPAID BALANCE UNDER THIS AGREEMENT AND YOU \MAY ‘BE ENELEGED TO A PARTIAL i
+BORROWER SIGNATURES, MYchosl Bb ihe :
+SIGNA Copy. SB 22/2023 i
+Peta ee to kee copy of this Loan Agreement and a copy of the Disclosure Statement for my own future :
+Page 10/15
+Version Effective Date 5/11/2022
+
+--- PAGE 12 (OCR) ---
+DocuSign Envelope ID: 7D4E6E07-2CCA-41 EE-B723-0A21148A9783 THIS IS A COPY
+‘This Is a copy view of the Authoritative Copy held
+by the designated custodian
+SoFi Bank, N.A. 7
+Your Credit Score and the Price You Pay for Credit .
+Your Credit Score i
+[Nour ereditsscore) | 774
+peor eat erent eee
+Pee es ass Source: TransUnion Date: 01/22/2023 i
+Understanding Your Credit Score i
+What you should now eccore , . 4
+labout eredit scores’ Your credit score is a number that reflects the information in your credit i
+ee report. PS 3
+ee e. |
+ee ‘Your credit report is a record of your credit history. ILincides inig) mation 3 |
+Ped about whether you pay your bills on time and hoygifich you Rowell creditels, i
+ae Your credit score can change, dependingson lgly youszs#lt histbty ehanges. |
+Pe aa Vor hl
+oo ‘Your credit score can affget whether gou catitget diganeditd’how much you i
+sores wilthavetopay forthatlogy, = NO ;
+Ee A BS
+The: Of: eas eI se Ea
+Seo Scores range frdin a low of 316 towdugh of 850, :
+fe _gSmally, thetkigher your score, the more likely you are to be offered better i
+ee ee ss.
+pa ya enoseo san anety Ces neRe) «TOT «BRAID :
+Page 11/15 :
+Version Effective Date 5/11/2022
+
+--- PAGE 13 (OCR) ---
+DocuSign Envelope ID: 7D4E6E07-2CCA-41EE-B723-0A21148AG783 THIS IS A COPY
+This Is a copy view of the Authoritative Copy held
+by the designated custoctian
+
+Checking Your Credit Report oe , -
+ie ‘You have a right to dispute any inaccurate information in your credit report. If
+fees | you find mistakes on your credit report, contact the consumer reporting
+
+ee ee i
+Ho e822) It isa good idea to check your credit report to make sure the information it
+
+Pa et contains is accurate. :
+Re Se Under federal law, you have the right to obtain a free copy of your credit
+
+eopyetve pereme from each of the nationwid Fj i :
+feporee nal report from of the nationwide consumer reporting agencies once a year.
+
+Be To order your free annual credit report-
+
+Pe ce ee x P 4
+ee € i
+i By telephone: Call toll-free: 1-877-322-8228 a :
+C On the web: Visit www.annualoreditreport.com V4“, V
+ee By mail: Mail your completed Annual gfedit Report Ren Forks H
+i web site at https:/wwiconstimensis Zov/articles/pa-0093- :
+— annual-report-req ect fetta nd Bw. i
+ee P.O. Box 106281 !
+oe [ Manta, GA 30588, 5281
+How cam you get more: For mibreiinfor riuation about credit reports and your rights under Federal law, i
+information? = ithe Consiger Financial Protection Bureau's Web site at i
+
+Page 12/15 ‘
+Version Effective Date 5/11/2022
+
+--- PAGE 14 (OCR) ---
+DocuSign Envelope ID: 7D4E6E07-20CA-41 EE-B723-0A24148A9783 THIS IS A COPY
+This Is a copy view of the Authoritative Copy held
+by the designated custodian
+Automatic Payment Authorization Form — You have the option to pay your Joan each v
+@e0 month using our Auto Payment option which will electronically debit payments from your bank
+account. Ifyou decide to use Auto Payments you must agree to the terms of this agreement. This
+@06 agreement can only be used for Auto Payments from a bank deposit accoust ofthe borrower. Ifyou
+chose the Auto Payment option, you will be entitled to have the interest rate on your loan reduced
+O@e by 0.25% APR reduction for all payments made using the Auto Payment feature, :
+° :
+Sofi By signing below, I authorize SoFi Bank, N.A. (‘SoF¥") to initiate monthly deductions from my
+le checking or savings account below in the amount equal tothe sum of my monthly scheduled loan
+payment, plus, if applicable, any additional amounts set forth below, and any late fees or other :
+mounts owed under the terms :
+27750 Rest Cottonwood Pkwy, Suite “™™° terms of my loan agreement :
+300 Cotionsood Heights, UT T understand and acknowledge that: i
+- * — SoFi will begin to deduct monthly payments from my account on the first paymentgiue Hy
+Toll Free 855-456-SOFI (7634) date after this authorization form has been approved by SoFi. ‘a
+«This agreement is not assignable by me, however SOF! may, al any time nsf thle |
+agreement and my authorization to a successor servicer or any other entitgawhtigh maya i
+aarti eae &, VA s, :
+© This cuthorization will remain in effect until terminated bysSoFi Wehy me #ith er Vea :
+by calling 855-456-7634 or in writing via Chat, by iG HERE “Gs, V\ Sec) |
++ Tn the event, I terminate this agreement, 1 undersf#isd that Soi ynay relies to 10 © i
+business days to process any termination orotheradjustmentderake to my2:ilito Payment . j
+instructions. I understand that I can stop aly specitte préguthorized electronle fund i
+transfer by providing oral or written liptice (@SoFi diay financial institution at least 3 :
+days before the scheduled date of the preaulhotzed cleetionic fiihas bansfe 1
+A > B F@uthorization is for which account :
+Name MICHAEL BLYTHE eS S16 type? i
+ey SS :
+2917 Long Avenue NE a = . |
+Address Canton, OH 44705 ae, ee Bi Checking Account |
+“a a Ss 1 Savings Account i
+Home Phone eK Mobile Phone oN :
+—- 4 i ‘Faster Repayment Option: :
+Email Address @ —_ 1 would like to pay more than my :
+a SS scheduled monthly payment amount :
+Fingg BEgintgnRoving Nus @ Please deduct an additional: :
+& Sy ) ae | Each month in addition to my :
+Fcancial Institytign ACtmber scheduled payment and apply it to my i
+Es seat —_____ am account i
+Se jig Oo) foray caine rong bead yor acoom munbex :
+Page 13/15
+Version Effective Date 5/11/2022
+
+--- PAGE 15 (OCR) ---
+, 1 TDAEGED? EE-B723-0A2 THIS IS A COPY
+DocuSign Envelope ID: 7D4E6E07-2CCA-41EE-B723-0A21148A9763 This Is @ copy view of the Authoritative Copy held
+by the designated custoctian :
+we x
+DATE
+PAY TO THE te
+‘9RDER oF i
+OR ———$——$— $e .
+BRPIFIITITS Fq79997 F997 :
+pate :
+Routing Number Account Number i
+Routing Number--The routing number is a nine-digit number that identifies your financial institution. Ttis usually between the 4 i
+characters specified below, however the placement, may vary. Some routing numbers are in the middle, instead of being on the left ide of :
+“Account Namber- The number of digits in your account number may vary, It is usually located to the right of fhe routi renieetbe . Tie |
+check number may sometimes follow the account number, but is not part of the account mumber. By signing beldiy I acknawlecesthes :
+have read, understand and agree to be bound by all ofthe terms and conditions of this Agreement, inclugise withou}dimitabyn, th ne |
+provisions of the Disclosure Statement for Recurring Automatic Payments below. EE" Se = i
+Your signature is required to draw funds from your account 2& Be SS i
+Borrower Signature: (” rorasranuse,. “Ss Bn SB ee :
+1/227R0e3 =, __ | SofiAccount Numba: CD :
+Disclosure Statement for Refirri ai to Paynieiits L
+1) The Type andaMiture of Alitomitic Payment :
+Bach Auto Pa)jent will be effective’bn the due date of your loan payment. The payment amount will be equal to (a) your monthly :
+ioan payment fhased on the ajlicable fepayment schedule), plus (b) any additional amounts you've authorized above to be :
+_APrUeSPand plied to your getount, lus (c) any tate fees or other amounts owed on your account pursuant to your loan agreement i
+Af to the extent pees iss ible undey applicable law. H
+{i}, In Case of Hfrors anid Questions About Your Automatic Payments i
+You undersffd that you have certain rights under the Electronic Funds Transfer Act and its implementing regulation (Regulation E) :
+“bith respegtto unauthorized Auto Payments andthe resolution of errors elated lo Auto Payments, If you sospect an error in any :
+Agi@BSyttent transaction, you must contact your financial institution to preserve those rights. This will not negate your i
+responsibility to make scheduled payments on your loan during the investigation by your financial institution. .
+3) Right to Terminate Anto Payments, Insufficient Funds. :
+SoFi or you may terminate this Agreement with or without cause. It may take SoFi up to 10 business days to process any request to :
+terminate this agreement. Please note that SoFi reserves the right to terminate this Agreement ifit receives two consecutive :
+insufficient fonds return. SoFi is also authorized under this Agreement to collect by Auto Payment any additional fees due under your :
+Ioan agreement, as well as fees charged by SoFi resulting from insufficient funds, to the extent permitted by law. You may also be :
+charged a return fee by your financial institution if sufficient funds are not available at the time of an Auto Payment In addition to :
+fees and possible termination of the Auto Payment feature, your loan will not receive the benefit of the 0.25% APR reduction on your
+interest rate for any Auto Payment which was not honored by your financial institution or any payment made by check, wire or other E
+‘means other than by Auto Payment. You may stop any specific preauthorized electronic fund transfer by providing timely notice to :
+__ .. _-_. __ SoFieither verbally by calling 855-456-7634 or in writing via Chat, by clicking HERE. Please note that SoFi must receive your }
+‘Verbal or written request af least 3 busitiess days Before the scheduled date of the preauthorized clectronic-fund transfer.-You are. — — — =
+responsible for making timely monthly payments on your loan(s) after you have terminated Auto Payments. Termination of this :
+‘Agreement will result in the loss of any interest rate discount offered while participating in the Auto Payment program and the
+amount of your monthly payments will increase. After any termination of this Agreement, you may reapply for Auto Pay the next
+month.
+Page 14/15
+Version Effective Date 5/11/2022
+
+--- PAGE 16 (OCR) ---
+q : THIS IS A COPY
+DocuSign Envelope ID: 7DAE6E07-2CCA-41EE-B723-0A21148A9783 This Is a copy view of the Authoritative Copy held
+by the designated custoctian :
+4) Assignment, Changes. =
+‘This Agreement is not assignable by you, however SoFi may, at any time, transfer this Agreement and your authorization to a
+aan eer ervicer or other entity which may purchase your loan. In addition, SoFi may assign or sell its rights and obligations under
+this Agreement toa third party at any ine, by executing tis agreement, you willbe deemed to have consented to any such, sale or
+assignment by SoFi of its rights and obligations hereunder to any third party. .
+YE Sofi initiates a change to your monthly loan payment amount, the new payment amount and any additional amount you previously
+requested to be deducted via Auto Payment, will continue to be deducted from your account. You have the right to receive notice at
+Teent 10 days in advance of any change to your Auto Payment amount. If you wish to change the monthly additional amount
+veethdiawn or make other changes to your Auto Payment directions , you will be required to submit a new Auto Payment :
+“Authorization Agreement to SoFi which will take up to 10 business days to process. :
+5) Resuming Automatic Payments After Deferment, Forbearance or Grace Period
+Ifyou are granted a forbearance or deferment on your loan after this Agreement is effective, the forbearance or deferment will not
+automatically terminate this Agreement, ‘and Auto Payments under this Agreement will resume with the first payment due following i
+the deferment, forbearance or grace period, unless you suspend Auto Payments or terminate this Agreement as described above., Any i
+interest rate reduction from Aufo Payments will not apply to interest accrued during any forbearance, deferment, or grace De iGtis in :
+which you do not make Auto Payments. ‘Automatic Payments will resume af the end of your ‘deferment, forbearance or grace petiod. i
+©) Confidentiality/Privacy ee }
+SoFi may disclose information to third parties regarding your bank account, your loan account and/or Aute@aymen feto Ohelaxteuh ;
+permitted by law, including but not limited to, the following circumstances: Ga a> BA Se 7
+b) To verify the existence and condition of your account for a credit bureau or merchant; “ Se wr 1
+) Tocomply with government agency requests, subpoenas, or orders, lawful discoxer mer fed ecalGretate ruleSeeeivil and i
+criminal procedure, cout orders, oras otherwise required by applicable laygor 2 ee = :
+4) Ifyou give SoFi written permission to do so. aA ae :
+7) Other Agreements and Regulations a Tw j
+SoFi reserves the right, upon notice to you, to make changes to the AUtBay menfieature as tequired to comply with changes to any i
+state or federal laws rules or regulations applicable to d 7 to accounts. SZ, 3) |
+8) Business Days re ig ap i
+For purposes of this Agreement, business days area opti through Friday, excluding bank holidays. }
+9) Auto PayStatements a ‘a ey i
+You will continue to receive a'taon chpnt statement ya email, from SoFi which reflects your Auto Payments. HA
+10) Interest Rate REMmuctioin ed Sal :
+Your loan wil entitled (8, 255€APR reduction on your Joan interest rate for all payments made through Auto Payments. Ifyou i
+enroll in AutG-Bayment durin the loagtepplication process, the reduction will apply effective the date the repayment schedule is i
+ESMEEAE thle preement is teginateFor Auto Pay is terminated, suspended, retumed for insufficient funds, or if you default on i
+Hoans ciolled Ato Pay, ysl lose the interest rate ‘eduction for all payments not made using Auto Payment. As noted above, :
+£7 you will also loseahe,inlergghtate reduction during any deferment, forbearance or grace periods. H
+=| — :
+‘pesintions i
+©). Loandaeans each loan issued by SoFi to Borrower under the Account Number listed on this Agreement.
+BJRexeAe Account means the deposit account of Borrower identified on the first page of this Agreement :
+c) “Borrower means the individual identified on the first page of this Agreement and on the signature Page hereof, who is also :
+referred to in this Agreement as “you” and with terms “your” and “yours.” z
+a Sof! shall include any purchaser of your loan, any successor servicer any agent retained by SoFi to conduct Auto Payments
+Page 15/15
+Version Effective Date 5/11/2022
+
+--- PAGE 17 (OCR) ---
+|
+ACOACCG Ge COUCUCUCODG nh ae | 2
+UEUPDEBTEEUEE PETE EPEEEDETEE ; Bit.
+
+--- PAGE 18 (OCR) ---
+ee ee ee
+i
+
+--- PAGE 19 (OCR) ---
+INSTRUCTIONS FOR SERVICE :
+TO THE CLERK OF COURTS: i
+Please serve the Defendant with a copy of the Summons, Complaint !
+and attachments by U.S. Certified Mail at the address shown in the i
+caption, return receipt requested. 1
+IF SERVICE OF PROCESS BY CERTIFIED MAIL IS RETURNED BY THE POSTAL i
+AUTHORITIES WITH AN ENDORSEMENT OF "REFUSED" OR "UNCLAIMED" AND IF H
+THE CERTIFICATE OF MAILING CAN BE DEEMED COMPLETE NOT LESS THAN SEVEN |
+(7) DAYS BEFORE ANY SCHEDULED HEARING, THE UNDERSIGNED WAIVES NOTICE i
+OF THE FAILURE OF SERVICE BY THE CLERK AND REQUESTS ORDINARY MAIL ‘ i
+SERVICE IN ACCORDANCE WITH CIVIL RULE 4.6(C) OR (D) AND O.R.C. 1923.06. i
+Shermeta Law Group, PLLC '
+py, Aandi wz A. Kamenee :
+TRICIA N. MACIEJEWSKI (OH SC#0083441) i
+TERRI P. GRUCA (OH SC#0084810) i
+MELINDA B. OVIATT (OH SC#0070631) Hl
+KIMBERLY A. KLEMENOK (OH SC#0069046) i
+Attorneys for Plaintiff H
+
+P.O. Box 5016, Rochester, MI 48308
+Ph. (800) 451-7992 Fax (248) 519-1701 :
+E-mail: ohlit@shermeta.com i
+; AUGUST 26, 2025 i
+0D/073096 :
